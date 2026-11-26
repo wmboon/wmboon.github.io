@@ -9,6 +9,9 @@ tags:
     - Biot
 doi: 10.3997/2214-4609.202637080
 open_access: false
+related:
+  - slug: TPSA_OPM
+    note: "couples TPSA to OPM Flow for Biot poroelasticity on corner-point grids."
 ---
 
 {% include paper-links.html %}
@@ -22,5 +25,4 @@ We compare the TPSA finite volume method to the virtual element method, in the c
 - Both geomechanics solvers are coupled to the open-source reservoir simulator OPM Flow, giving a uniform framework for reservoir simulation with and without mechanical effects.
 - Numerical experiments on injection scenarios with high temperature gradients, where thermal-induced geomechanical effects are predominant.
 
-**Related:**
-- [Coupling OPM Flow with TPSA](/papers/TPSA_OPM/): couples TPSA to OPM Flow for Biot poroelasticity on corner-point grids.
+{% include related.html %}

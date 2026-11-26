@@ -10,6 +10,9 @@ tags:
 doi: 10.1016/j.advwatres.2020.103759
 arxiv: 2002.07005
 open_access: false
+related:
+  - slug: benchmark2D
+    note: "the 2D predecessor."
 ---
 
 {% include paper-links.html %}
@@ -20,5 +23,4 @@ We present four benchmark cases for single-phase flow in three-dimensional fract
 - Results from 17 numerical methods, collected through an open call for participation.
 - The underlying mathematical model, an overview of the participating methods, and their performance on the benchmark cases.
 
-**Related:**
-- [Benchmarks for single-phase flow in fractured porous media](/papers/benchmark2D/): the 2D predecessor.
+{% include related.html %}

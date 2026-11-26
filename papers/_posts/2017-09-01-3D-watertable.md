@@ -8,6 +8,9 @@ tags:
     - water table
 doi: 10.1016/j.jhydrol.2017.06.042
 open_access: false
+related:
+  - slug: efficientwatertable
+    note: "water table evolution modeling."
 ---
 
 {% include paper-links.html %}
@@ -20,5 +23,4 @@ We use a 3D groundwater flow model to investigate the impact of meandering strea
 - Regional groundwater flow can either enhance or smooth the effect of a meander bend, depending on its direction.
 - A field site model of a stream in Grindsted, Denmark, shows that real meander geometries have similar effects, and that the spatial pattern of flow is almost constant in time for a gaining stream.
 
-**Related:**
-- [Modeling water table evolution](/papers/efficientwatertable/): water table evolution modeling.
+{% include related.html %}

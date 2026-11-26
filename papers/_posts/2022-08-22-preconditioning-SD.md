@@ -10,6 +10,11 @@ tags:
 doi: 10.1137/21M1452974
 arxiv: 2110.07486
 open_access: false
+related:
+  - slug: StokesDarcy_nofrac
+    note: "parameter-robust Stokes-Darcy preconditioners without fractional operators."
+  - slug: preconditioning-Biot-Stokes
+    note: "robust preconditioners with fractional interface operators for the Biot-Stokes coupling."
 ---
 
 {% include paper-links.html %}
@@ -21,6 +26,4 @@ We construct mesh-independent and parameter-robust monolithic solvers for the co
 - Robust preconditioners for each case, derived in a unified theoretical framework and using operators in fractional Sobolev spaces.
 - Numerical experiments confirming parameter-robustness.
 
-**Related:**
-- [Preconditioning Stokes-Darcy without fractional operators](/papers/StokesDarcy_nofrac/): parameter-robust Stokes-Darcy preconditioners without fractional operators.
-- [Norm-equivalent preconditioners for Biot-Stokes](/papers/preconditioning-Biot-Stokes/): robust preconditioners with fractional interface operators for the Biot-Stokes coupling.
+{% include related.html %}

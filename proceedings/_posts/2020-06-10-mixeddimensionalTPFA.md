@@ -8,6 +8,10 @@ tags:
     - mixed-dimensional
 doi: 10.1007/978-3-030-43651-3_40
 open_access: false
+related:
+  - slug: mvfem_Stokes
+    note: "also obtains a low-order scheme by applying a quadrature rule to mixed finite elements, for Stokes flow."
+    oneway: true
 ---
 
 {% include paper-links.html %}
@@ -18,5 +22,4 @@ We consider a two-point flux approximation (TPFA) finite volume method for mixed
 - A concise argument showing linear convergence.
 - A numerical experiment confirming the theory.
 
-**Related:**
-- [Multipoint MFEM for Stokes flow](/papers/mvfem_Stokes/): also obtains a low-order scheme by applying a quadrature rule to mixed finite elements, for Stokes flow.
+{% include related.html %}

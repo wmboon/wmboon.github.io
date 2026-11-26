@@ -14,6 +14,11 @@ tags:
 doi: 10.1007/s10596-023-10267-6
 arxiv: 2402.10615
 open_access: false
+related:
+  - slug: conservative_Stokes_Darcy
+    note: "an iterative Stokes-Darcy solver with the normal flux as interface variable."
+  - slug: staggered_Stokes_Darcy
+    note: "couples a staggered-grid scheme for Stokes with an MPFA finite volume method for Darcy."
 ---
 
 {% include paper-links.html %}
@@ -25,6 +30,4 @@ We discretize the Stokes equations with the Marker-and-Cell (MAC) method and Dar
 - We show that the discrete system is well-posed and provide a priori error estimates.
 - The analytical results are validated by three numerical test cases.
 
-**Related:**
-- [A mass conservative iterative solver for Stokes-Darcy](/papers/conservative_Stokes_Darcy/): an iterative Stokes-Darcy solver with the normal flux as interface variable.
-- [Coupling staggered-grid and MPFA for Stokes-Darcy problems](/papers/staggered_Stokes_Darcy/): couples a staggered-grid scheme for Stokes with an MPFA finite volume method for Darcy.
+{% include related.html %}

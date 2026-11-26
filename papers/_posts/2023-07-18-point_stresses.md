@@ -11,6 +11,9 @@ tags:
     - wound healing
 doi: 10.1051/m2an/2023055
 open_access: true
+related:
+  - slug: woundcontraction
+    note: "an earlier, cell-based model of wound contraction."
 ---
 
 {% include paper-links.html %}
@@ -21,8 +24,7 @@ We model the contractive effects of fibroblasts on dermal tissue using point sou
 - The equations are analyzed using weighted Sobolev spaces.
 - Two finite element methods are proposed.
 
-**Related:**
-- [A cell-based model for wound contraction](/papers/woundcontraction/): an earlier, cell-based model of wound contraction.
+{% include related.html %}
 
 ### Corrigendum
 

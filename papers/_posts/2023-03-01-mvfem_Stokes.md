@@ -13,6 +13,9 @@ tags:
   - multipoint MFEM
 doi: 10.1016/j.aml.2022.108498
 open_access: true
+related:
+  - slug: mfem_Biot
+    note: "the same structure-preserving quadrature technique, applied to Biot poroelasticity."
 ---
 
 {% include paper-links.html %}
@@ -29,5 +32,4 @@ We rewrite the Stokes equations as a vector Laplacian and reformulate the equati
 
 {% include figure image_path="/assets/images/midirom_papers/Picture3.png" caption="Stokes flow calculated using the multipoint vorticity method with a rotational forcing term. The velocity is superimposed on the vorticity on the left and the right shows the pressure." %}
 
-**Related:**
-- [Multipoint MFEM for Biot poroelasticity](/papers/mfem_Biot/): the same structure-preserving quadrature technique, applied to Biot poroelasticity.
+{% include related.html %}

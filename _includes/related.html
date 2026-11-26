@@ -1,0 +1,40 @@
+{%- comment -%}
+  Renders the "Related" list of a post.
+  Front matter of a post:
+    related:
+      - slug: fluxmortars                        (file name without date and .md)
+        note: "extends the method to ..."        (optional, shown after the title)
+        oneway: true                             (optional: no automatic link back)
+  Links back are added automatically: if post A lists post B (without oneway),
+  then B shows A as well, unless B already lists A itself.
+  Usage in a post: {% include related.html %}
+{%- endcomment -%}
+{%- assign p = include.post | default: page -%}
+{%- capture items -%}
+  {%- for r in p.related -%}
+    {%- assign q = site.posts | where: "slug", r.slug | first -%}
+    {%- if q -%}
+<li><a href="{{ q.url | relative_url }}">{{ q.title }}</a>{% if r.note %}: {{ r.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}{% endif %}</li>
+    {%- endif -%}
+  {%- endfor -%}
+  {%- for q in site.posts -%}
+    {%- for r in q.related -%}
+      {%- if r.slug == p.slug and r.oneway != true -%}
+        {%- assign listed = false -%}
+        {%- for own in p.related -%}
+          {%- if own.slug == q.slug -%}{%- assign listed = true -%}{%- endif -%}
+        {%- endfor -%}
+        {%- unless listed -%}
+<li><a href="{{ q.url | relative_url }}">{{ q.title }}</a></li>
+        {%- endunless -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- assign items = items | strip -%}
+{%- if items != "" -%}
+<p><strong>Related:</strong></p>
+<ul>
+{{ items }}
+</ul>
+{%- endif -%}

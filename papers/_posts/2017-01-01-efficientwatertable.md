@@ -8,6 +8,11 @@ tags:
     - water table
 doi: 10.1007/s10596-016-9597-9
 open_access: false
+related:
+  - slug: 3D-watertable
+    note: "a 3D study of groundwater discharge."
+  - slug: Robin_DD_Richards
+    note: "domain decomposition for Richards' equation."
 ---
 
 {% include paper-links.html %}
@@ -19,6 +24,4 @@ We consider the evolution of the water table in an unconfined aquifer. This nonl
 - A stable and convergent discretization scheme.
 - Numerical results supporting the theory.
 
-**Related:**
-- [A 3D study on groundwater discharge to a gaining stream](/papers/3D-watertable/): a 3D study of groundwater discharge.
-- [Domain Decomposition for Richards' flow in mixed form](/preprints/Robin_DD_Richards/): domain decomposition for Richards' equation.
+{% include related.html %}

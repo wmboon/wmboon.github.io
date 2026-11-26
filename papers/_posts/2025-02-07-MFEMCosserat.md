@@ -13,6 +13,11 @@ tags:
 doi: 10.1137/24M1648387
 arxiv: 2403.15136
 open_access: true
+related:
+  - slug: multipoint_Cosserat
+    note: "multipoint stress variants of these methods."
+  - slug: TPSA_Cosserat
+    note: "compares mixed finite elements and TPSA for Cosserat materials."
 ---
 
 {% include paper-links.html %}
@@ -25,6 +30,4 @@ Cosserat materials form an extension of linearized elasticity by relaxing the sy
   * The *weakly coupled* spaces can be used if the equations degenerate to linearized elasticity. They utilize tuples of $\mathbb{RT}_0$ for the stress tensors.
 - Optimal convergence is shown theoretically and numerically for both families.
 
-**Related:**
-- [Multipoint stress MFEM for Cosserat](/papers/multipoint_Cosserat/): multipoint stress variants of these methods.
-- [MFEM and TPSA Finite Volume Methods for Linearized Elasticity and Cosserat Materials](/proceedings/TPSA_Cosserat/): compares mixed finite elements and TPSA for Cosserat materials.
+{% include related.html %}

@@ -9,6 +9,9 @@ tags:
 doi: 10.1016/j.jcp.2019.109012
 arxiv: 1902.02568
 open_access: false
+related:
+  - slug: mortar_Stokes_Darcy
+    note: "couples the MAC (staggered-grid) scheme for Stokes with mixed finite elements for Darcy."
 ---
 
 {% include paper-links.html %}
@@ -19,5 +22,4 @@ We propose a discretization for models that couple free flow with porous medium 
 - After a single refinement in the free-flow domain, the degrees of freedom are located such that the two schemes couple naturally.
 - Numerical experiments showing stability in the presence of anisotropy and good agreement with existing methods.
 
-**Related:**
-- [A mortar method for Stokes-Darcy problems](/papers/mortar_Stokes_Darcy/): couples the MAC (staggered-grid) scheme for Stokes with mixed finite elements for Darcy.
+{% include related.html %}

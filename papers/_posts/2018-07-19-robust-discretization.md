@@ -10,6 +10,11 @@ tags:
 doi: 10.1137/17M1139102
 arxiv: 1601.06977
 open_access: false
+related:
+  - slug: unified-approach
+    note: "generalizes this method to arbitrary discretization methods."
+  - slug: fluxmortars
+    note: "the normal flux as mortar variable in a general domain decomposition setting."
 ---
 
 {% include paper-links.html %}
@@ -21,6 +26,4 @@ Flow in fractured porous media is challenging to discretize because of the dispa
 - Handles complex, non-matching grids, fracture intersections and terminations, and spatially varying apertures, in both 2D and 3D.
 - A priori analysis showing optimal convergence with respect to the chosen mixed finite element spaces, confirmed by numerical examples.
 
-**Related:**
-- [A unified approach to discretizing flow in fractured porous media](/papers/unified-approach/): generalizes this method to arbitrary discretization methods.
-- [The flux-mortar mixed finite element method](/papers/fluxmortars/): the normal flux as mortar variable in a general domain decomposition setting.
+{% include related.html %}

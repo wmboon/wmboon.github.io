@@ -10,6 +10,11 @@ tags:
 doi: 10.1016/j.jcp.2022.111464
 arxiv: 2111.05653
 open_access: false
+related:
+  - slug: perturbedsaddlepoints
+    note: "robust preconditioners for the total pressure formulation of Biot's equations."
+  - slug: preconditioning-SD
+    note: "robust preconditioners with fractional interface operators for Stokes-Darcy."
 ---
 
 {% include paper-links.html %}
@@ -21,6 +26,4 @@ We consider the monolithic coupling between the free flow of a viscous fluid and
 - Robust preconditioners using weighted operators in fractional Sobolev spaces at the interface.
 - Test cases including interfacial flow in the brain.
 
-**Related:**
-- [Preconditioners for perturbed saddle-point problems](/papers/perturbedsaddlepoints/): robust preconditioners for the total pressure formulation of Biot's equations.
-- [Norm-equivalent preconditioners for Stokes-Darcy](/papers/preconditioning-SD/): robust preconditioners with fractional interface operators for Stokes-Darcy.
+{% include related.html %}

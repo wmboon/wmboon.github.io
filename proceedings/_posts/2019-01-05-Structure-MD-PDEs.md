@@ -9,6 +9,9 @@ tags:
 doi: 10.1007/978-3-319-93873-8_7
 arxiv: 1705.06876
 open_access: false
+related:
+  - slug: MDexteriorcalculus
+    note: "the functional analysis of differential forms on mixed-dimensional geometries."
 ---
 
 {% include paper-links.html %}
@@ -19,5 +22,4 @@ We survey the structure of mixed-dimensional partial differential equations, whi
 - An introduction to mixed-dimensional problems arising from conservation laws, covering the mathematical modeling, differential geometry, and discretization.
 - Sub-manifolds are a single dimension lower than the full domain, and intersections lead to a hierarchy of successively lower-dimensional sub-manifolds.
 
-**Related:**
-- [Mixed-dimensional exterior calculus](/papers/MDexteriorcalculus/): the functional analysis of differential forms on mixed-dimensional geometries.
+{% include related.html %}

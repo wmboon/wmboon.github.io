@@ -13,6 +13,9 @@ tags:
 doi: 10.1137/25M1724821
 arxiv: 2501.06369
 open_access: false
+related:
+  - slug: preconditioning-SD
+    note: "parameter-robust Stokes-Darcy preconditioners using fractional operators on the interface."
 ---
 
 {% include paper-links.html %}
@@ -24,5 +27,4 @@ We consider a mixed formulation for the coupled Stokes-Darcy problem, without in
 - In case of essential boundary conditions in one of the subdomains, the inf-sup constant becomes parameter-dependent. However, this is due to only one parameter-dependent eigenvalue in the system.
 - A norm-equivalent preconditioner is proposed and we show that the effective condition number of the preconditioned system is independent of material and discretization parameters.
 
-**Related:**
-- [Norm-equivalent preconditioners for Stokes-Darcy](/papers/preconditioning-SD/): parameter-robust Stokes-Darcy preconditioners using fractional operators on the interface.
+{% include related.html %}

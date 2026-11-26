@@ -13,6 +13,11 @@ tags:
     - preconditioners
 doi: 10.1051/m2an/2024081
 open_access: true
+related:
+  - slug: MD_aux_precond
+    note: "Hiptmair-Xu auxiliary space preconditioners for mixed-dimensional problems."
+  - slug: Poincare
+    note: "auxiliary space preconditioners based on spanning tree decompositions."
 ---
 
 {% include paper-links.html %}
@@ -25,6 +30,4 @@ In short, we generalize the Hiptmair-Xu auxiliary space preconditioner to the Vi
 - We show theoretically and numerically that the preconditioner is robust with respect to the mesh size $h$.
 - Numerical experiments show that the preconditioner is robust with respect to large aspect ratios. It therefore shows potential for problems in which the mesh is naively adapted to conform to interfaces or inclusions.
 
-**Related:**
-- [Mixed-dimensional auxiliary space preconditioners](/papers/MD_aux_precond/): Hiptmair-Xu auxiliary space preconditioners for mixed-dimensional problems.
-- [Poincaré operators based on spanning trees](/preprints/Poincare/): auxiliary space preconditioners based on spanning tree decompositions.
+{% include related.html %}

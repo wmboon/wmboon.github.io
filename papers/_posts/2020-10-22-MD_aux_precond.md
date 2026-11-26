@@ -11,6 +11,11 @@ tags:
 doi: 10.1137/19M1292618
 arxiv: 1910.04704
 open_access: false
+related:
+  - slug: MDexteriorcalculus
+    note: "the analysis of differential forms on mixed-dimensional geometries."
+  - slug: AuxPrecond_VEM
+    note: "Hiptmair-Xu auxiliary space preconditioners for virtual elements on polyhedral grids."
 ---
 
 {% include paper-links.html %}
@@ -22,6 +27,4 @@ We introduce nodal auxiliary space preconditioners for discretizations of mixed-
 - Nodal preconditioners analogous to the auxiliary space preconditioners of Hiptmair and Xu (2007).
 - Numerical experiments showing their performance for flow in fractured porous media.
 
-**Related:**
-- [Mixed-dimensional exterior calculus](/papers/MDexteriorcalculus/): the analysis of differential forms on mixed-dimensional geometries.
-- [Auxiliary space preconditioners for Virtual Elements](/papers/AuxPrecond_VEM/): Hiptmair-Xu auxiliary space preconditioners for virtual elements on polyhedral grids.
+{% include related.html %}

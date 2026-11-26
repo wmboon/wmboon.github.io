@@ -14,6 +14,11 @@ tags:
 doi: 10.1016/j.cma.2025.117759
 arxiv: 2410.06975
 open_access: true
+related:
+  - slug: ConservativeML
+    note: "applies the same particular/homogeneous splitting to mass conservation in Darcy flow."
+  - slug: Poincare
+    note: "generalizes the spanning tree construction to Hilbert complexes."
 ---
 
 {% include paper-links.html %}
@@ -29,6 +34,4 @@ We consider the Arnold-Falk-Winther finite element triplet to discretize the str
   In both cases, we have $B\sigma = B\sigma_f$ and thus it conserves linear and angular momentum.
 - The Corrected approach is found to be more reliable overall.
 
-**Related:**
-- [Conservative neural network solvers for Darcy flow](/papers/ConservativeML/): applies the same particular/homogeneous splitting to mass conservation in Darcy flow.
-- [Poincaré operators based on spanning trees](/preprints/Poincare/): generalizes the spanning tree construction to Hilbert complexes.
+{% include related.html %}

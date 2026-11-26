@@ -10,6 +10,9 @@ tags:
 doi: 10.21136/AM.2025.0185-25
 arxiv: 2507.23586
 open_access: true
+related:
+  - slug: perturbedsaddlepoints
+    note: "robust preconditioners for perturbed saddle-point problems."
 ---
 
 {% include paper-links.html %}
@@ -45,5 +48,4 @@ $$
 
 - Numerical experiments in 2D and 3D confirm that the preconditioner is robust with respect to $h$ and $\alpha$. 
 
-**Related:**
-- [Preconditioners for perturbed saddle-point problems](/papers/perturbedsaddlepoints/): robust preconditioners for perturbed saddle-point problems.
+{% include related.html %}
