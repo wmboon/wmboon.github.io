@@ -19,3 +19,6 @@ We introduce the mLRDD-scheme, a new domain decomposition scheme for Richards' e
 **Contributions**
 - Under mild conditions on the timestep, stabilization parameter, and Robin parameter, we show convergence of flux, saturation, and pressure, with continuity of flux and pressure recovered across interfaces in the limit.
 - 2D and 3D tests (including a realistic multi-material benchmark) confirm first-order convergence and show the mLRDD-scheme is more robust than monolithic Newton/Picard methods, with parallelization giving substantial runtime savings on larger, more heterogeneous problems.
+
+**Related:**
+- [Modeling water table evolution](/papers/efficientwatertable/): water table evolution modeling.

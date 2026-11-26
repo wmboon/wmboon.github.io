@@ -20,3 +20,7 @@ We consider the monolithic coupling between the free flow of a viscous fluid and
 - Inf-sup conditions and stability that are robust in all material parameters.
 - Robust preconditioners using weighted operators in fractional Sobolev spaces at the interface.
 - Test cases including interfacial flow in the brain.
+
+**Related:**
+- [Preconditioners for perturbed saddle-point problems](/papers/perturbedsaddlepoints/): robust preconditioners for the total pressure formulation of Biot's equations.
+- [Norm-equivalent preconditioners for Stokes-Darcy](/papers/preconditioning-SD/): robust preconditioners with fractional interface operators for Stokes-Darcy.

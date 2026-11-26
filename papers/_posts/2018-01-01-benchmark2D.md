@@ -22,4 +22,5 @@ We present several test cases intended as benchmarks for numerical schemes for s
 - For each method: the number of unknowns, the approximation errors in the matrix and the fractures, and the sparsity and condition number of the linear system.
 - All data and meshes are publicly available for further comparisons.
 
-**Related:** the 3D follow-up, [Verification benchmarks for single-phase flow in three-dimensional fractured porous media](/papers/benchmark3D/).
+**Related:**
+- [3D verification benchmarks for discretizations of fracture flow](/papers/benchmark3D/): the 3D follow-up.

@@ -21,4 +21,5 @@ We consider a formulation for the Stokes problem in which the velocity is sought
 - The discrete problem is analyzed using a curl-preserving lifting operator and we derive a priori error estimates for the discrete solution.
 - Numerical results validate the predicted convergence rates.
 
-**Related:** the companion study on no-slip conditions, [No-slip boundary conditions for H(curl)-based Stokes](/papers/StokesHCurlNoSlip/).
+**Related:**
+- [No-slip boundary conditions for H(curl)-based Stokes](/papers/StokesHCurlNoSlip/): the companion study on no-slip conditions.

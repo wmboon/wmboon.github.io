@@ -21,3 +21,6 @@ We consider the mechanics of composite materials in which thin inclusions are mo
 - Well-posedness of the mixed-dimensional system with respect to appropriately weighted norms.
 - Discretizations using well-known mixed finite elements in all dimensions, which conserve linear momentum locally while relaxing the symmetry condition on the stress tensor.
 - Stability and convergence through a priori error estimates.
+
+**Related:**
+- [Mixed-dimensional exterior calculus](/papers/MDexteriorcalculus/): the functional analysis of mixed-dimensional differential operators.

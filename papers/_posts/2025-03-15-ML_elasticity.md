@@ -25,3 +25,7 @@ We consider the Arnold-Falk-Winther finite element triplet to discretize the str
     $$ \sigma = \sigma_f + (I - SB) (\hat{\sigma} - \sigma_f)$$
   In both cases, we have $B\sigma = B\sigma_f$ and thus it conserves linear and angular momentum.
 - The Corrected approach is found to be more reliable overall.
+
+**Related:**
+- [Conservative neural network solvers for Darcy flow](/papers/ConservativeML/): applies the same particular/homogeneous splitting to mass conservation in Darcy flow.
+- [Poincaré operators based on spanning trees](/preprints/Poincare/): generalizes the spanning tree construction to Hilbert complexes.

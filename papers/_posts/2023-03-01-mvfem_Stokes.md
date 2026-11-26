@@ -25,3 +25,6 @@ We rewrite the Stokes equations as a vector Laplacian and reformulate the equati
 - The flow field is pointwise solenoidal and the method is pressure robust.
 
 {% include figure image_path="/assets/images/midirom_papers/Picture3.png" caption="Stokes flow calculated using the multipoint vorticity method with a rotational forcing term. The velocity is superimposed on the vorticity on the left and the right shows the pressure." %}
+
+**Related:**
+- [Multipoint MFEM for Biot poroelasticity](/papers/mfem_Biot/): the same structure-preserving quadrature technique, applied to Biot poroelasticity.

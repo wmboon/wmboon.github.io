@@ -22,4 +22,5 @@ We develop the flux-mortar mixed finite element method for Darcy flow, using the
 - A non-overlapping domain decomposition algorithm that reduces the system to an interface problem for the flux-mortar, with an efficient interface preconditioner.
 - Numerical experiments on general grids, including flow in complex porous media.
 
-**Related:** builds on [The flux-mortar mixed finite element method](/papers/fluxmortars/).
+**Related:**
+- [The flux-mortar mixed finite element method](/papers/fluxmortars/): the general method that this work builds on.

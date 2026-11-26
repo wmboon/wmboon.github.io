@@ -20,4 +20,5 @@ We introduce a mortar-based approach to discretizing flow in fractured porous me
 - An abstract stability theory that gives explicit guidance on the grids used for the fractures and the porous medium, depending on the chosen discretization methods.
 - Numerical examples in 2D and 3D with two-point and multipoint flux finite volumes, Lagrangian, mixed, and virtual elements, all giving stable and convergent schemes.
 
-**Related:** this generalizes the mortar method from [A finite element method for flow in fractured porous media](/papers/robust-discretization/), which uses mixed finite elements.
+**Related:**
+- [A finite element method for flow in fractured porous media](/papers/robust-discretization/): the mortar method, using mixed finite elements, that this work generalizes.

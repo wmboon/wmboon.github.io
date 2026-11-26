@@ -27,3 +27,7 @@ The difference between two locally conservative flux fields is solenoidal and th
 $$\nabla \cdot q = \nabla \cdot q_f + \nabla \cdot (\nabla \times r) = \nabla \cdot q_f = f.$$
 - The original saddle point problem is reduced to three smaller, symmetric positive definite systems.
 - The procedure is valid for mixed-dimensional fracture flow by using the mixed-dimensional curl operator.
+
+**Related:**
+- [Conservative neural network solvers for Darcy flow](/papers/ConservativeML/): the same splitting, with a neural network instead of a reduced basis method for the homogeneous part.
+- [Mixed-dimensional exterior calculus](/papers/MDexteriorcalculus/): mixed-dimensional differential operators, including the curl.

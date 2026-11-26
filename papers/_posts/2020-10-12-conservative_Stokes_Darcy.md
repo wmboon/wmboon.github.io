@@ -20,3 +20,7 @@ We consider coupled Stokes-Darcy flow in which the coupling is enforced by intro
 - Well-posedness of the reduced interface problem in appropriately weighted norms.
 - A preconditioner based on these weighted norms, making the iterative scheme robust with respect to material and discretization parameters.
 - Applicable to a wide range of locally conservative discretizations, illustrated with mixed finite element methods.
+
+**Related:**
+- [The flux-mortar mixed finite element method](/papers/fluxmortars/): the normal flux as mortar variable in a general domain decomposition setting.
+- [A mortar method for Stokes-Darcy problems](/papers/mortar_Stokes_Darcy/): a Stokes-Darcy coupling through an interface flux variable, using MAC and Raviart-Thomas.

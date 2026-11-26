@@ -24,3 +24,8 @@ We propose a reduced order modeling strategy for parametrized PDEs with linear c
 - Reduced order neural network models that satisfy the linear constraint exactly, i.e. mass is conserved locally.
 - Three approaches with different potential spaces, from empirical ones based on Proper Orthogonal Decomposition to ones based on differential complexes.
 - Numerical experiments, from mixed-dimensional problems to nonlinear systems, showing the advantages over black-box approaches.
+
+**Related:**
+- [Momentum preserving neural network solvers for elasticity](/papers/ML_elasticity/): applies the same strategy to linear and angular momentum in elasticity.
+- [Reduced Basis Methods with local mass conservation](/papers/conservative_RBM/): uses the same splitting, with a reduced basis method instead of a neural network for the homogeneous part.
+- [Poincaré operators based on spanning trees](/preprints/Poincare/): generalizes the spanning tree construction to Hilbert complexes.

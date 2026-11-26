@@ -23,3 +23,6 @@ We consider a poro-mechanics system in fractured media with frictional contact a
   * Finite strain theory
   * Mixed-dimensional exterior calculus
   * Evolutionary equations
+
+**Related:**
+- [Mixed-dimensional exterior calculus](/papers/MDexteriorcalculus/): the mixed-dimensional exterior calculus used in this work.

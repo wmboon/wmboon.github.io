@@ -20,4 +20,5 @@ We present four benchmark cases for single-phase flow in three-dimensional fract
 - Results from 17 numerical methods, collected through an open call for participation.
 - The underlying mathematical model, an overview of the participating methods, and their performance on the benchmark cases.
 
-**Related:** the 2D predecessor, [Benchmarks for single-phase flow in fractured porous media](/papers/benchmark2D/).
+**Related:**
+- [Benchmarks for single-phase flow in fractured porous media](/papers/benchmark2D/): the 2D predecessor.

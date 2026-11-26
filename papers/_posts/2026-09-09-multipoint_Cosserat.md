@@ -22,4 +22,5 @@ We propose four multipoint stress mixed finite element methods for the linear Co
 - For the methods based on $RT_1$ elements, we show quadratic convergence in some of the variables.
 - Numerical experiments in 2D and 3D confirm the theoretical findings and we even observe higher orders of convergence than expected.
 
-**Related:** builds on [Mixed finite element methods for linear Cosserat equations](/papers/MFEMCosserat/).
+**Related:**
+- [Mixed finite element methods for linear Cosserat equations](/papers/MFEMCosserat/): the mixed finite element methods that this work builds on.

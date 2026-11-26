@@ -21,3 +21,7 @@ We discretize the Stokes equations with the Marker-and-Cell (MAC) method and Dar
 - We analyze the MAC scheme by interpreting it as a conforming mixed finite element method on a staggered grid.
 - We show that the discrete system is well-posed and provide a priori error estimates.
 - The analytical results are validated by three numerical test cases.
+
+**Related:**
+- [A mass conservative iterative solver for Stokes-Darcy](/papers/conservative_Stokes_Darcy/): an iterative Stokes-Darcy solver with the normal flux as interface variable.
+- [Coupling staggered-grid and MPFA for Stokes-Darcy problems](/papers/staggered_Stokes_Darcy/): couples a staggered-grid scheme for Stokes with an MPFA finite volume method for Darcy.

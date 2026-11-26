@@ -12,3 +12,6 @@ tags:
 
 [Published version](https://doi.org/10.1016/j.jhydrol.2017.06.042){: .btn .btn--info}
 <!-- [ArXiv (open access)](){: .btn .btn--success} -->
+
+**Related:**
+- [Modeling water table evolution](/papers/efficientwatertable/): water table evolution modeling.

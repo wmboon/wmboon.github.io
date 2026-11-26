@@ -19,6 +19,9 @@ We model the contractive effects of fibroblasts on dermal tissue using point sou
 - The equations are analyzed using weighted Sobolev spaces.
 - Two finite element methods are proposed.
 
+**Related:**
+- [A cell-based model for wound contraction](/papers/woundcontraction/): an earlier, cell-based model of wound contraction.
+
 ### Corrigendum
 
 It has been pointed out in [this article](https://doi.org/10.1016/j.aml.2024.109258) by Allendes et al. that there is a mistake in the proofs of Lemma 3.2 and Theorems 3.3 & 3.4. The interested reader is referred to that paper for a rectification of the error.

@@ -20,3 +20,7 @@ We construct mesh-independent and parameter-robust monolithic solvers for the co
 - Three formulations, discretized with conforming and non-conforming finite element methods and finite volume methods.
 - Robust preconditioners for each case, derived in a unified theoretical framework and using operators in fractional Sobolev spaces.
 - Numerical experiments confirming parameter-robustness.
+
+**Related:**
+- [Preconditioning Stokes-Darcy without fractional operators](/papers/StokesDarcy_nofrac/): parameter-robust Stokes-Darcy preconditioners without fractional operators.
+- [Norm-equivalent preconditioners for Biot-Stokes](/papers/preconditioning-Biot-Stokes/): robust preconditioners with fractional interface operators for the Biot-Stokes coupling.

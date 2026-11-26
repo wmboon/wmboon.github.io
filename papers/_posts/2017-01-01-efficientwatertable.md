@@ -12,3 +12,7 @@ tags:
 
 [Published version](https://doi.org/10.1007/s10596-016-9597-9){: .btn .btn--info}
 <!-- [ArXiv (open access)](){: .btn .btn--success} -->
+
+**Related:**
+- [A 3D study on groundwater discharge to a gaining stream](/papers/3D-watertable/): a 3D study of groundwater discharge.
+- [Domain Decomposition for Richards' flow in mixed form](/preprints/Robin_DD_Richards/): domain decomposition for Richards' equation.

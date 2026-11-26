@@ -18,3 +18,6 @@ We propose a discretization for models that couple free flow with porous medium 
 **Contributions**
 - After a single refinement in the free-flow domain, the degrees of freedom are located such that the two schemes couple naturally.
 - Numerical experiments showing stability in the presence of anisotropy and good agreement with existing methods.
+
+**Related:**
+- [A mortar method for Stokes-Darcy problems](/papers/mortar_Stokes_Darcy/): couples the MAC (staggered-grid) scheme for Stokes with mixed finite elements for Darcy.

@@ -20,3 +20,6 @@ We consider a mixed formulation for the coupled Stokes-Darcy problem, without in
 - Two finite element discretizations are considered, one based on Raviart-Thomas ($\mathbb{RT}_0$) and one based on Crouzeix-Raviart ($\mathbb{CR}_0$).
 - In case of essential boundary conditions in one of the subdomains, the inf-sup constant becomes parameter-dependent. However, this is due to only one parameter-dependent eigenvalue in the system.
 - A norm-equivalent preconditioner is proposed and we show that the effective condition number of the preconditioned system is independent of material and discretization parameters.
+
+**Related:**
+- [Norm-equivalent preconditioners for Stokes-Darcy](/papers/preconditioning-SD/): parameter-robust Stokes-Darcy preconditioners using fractional operators on the interface.

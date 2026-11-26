@@ -22,3 +22,7 @@ In short, we generalize the Hiptmair-Xu auxiliary space preconditioner to the Vi
 - We derive a regular decomposition of the edge and face Virtual Element spaces in terms of the nodal space and high-frequency terms, from which we construct an auxiliary space preconditioner.
 - We show theoretically and numerically that the preconditioner is robust with respect to the mesh size $h$.
 - Numerical experiments show that the preconditioner is robust with respect to large aspect ratios. It therefore shows potential for problems in which the mesh is naively adapted to conform to interfaces or inclusions.
+
+**Related:**
+- [Mixed-dimensional auxiliary space preconditioners](/papers/MD_aux_precond/): Hiptmair-Xu auxiliary space preconditioners for mixed-dimensional problems.
+- [Poincaré operators based on spanning trees](/preprints/Poincare/): auxiliary space preconditioners based on spanning tree decompositions.

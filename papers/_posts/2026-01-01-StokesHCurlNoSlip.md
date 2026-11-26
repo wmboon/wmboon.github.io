@@ -23,4 +23,5 @@ Instead, we propose to impose the no-slip condition weakly using Nitsche's metho
 - The optimal convergence of the velocity is shown both theoretically and numerically.
 - The pressure, on the other hand, exhibits a half order convergence loss, in agreement with the theoretical estimates.
 
-**Related:** a closely related study concerning Navier-slip conditions can be found [here](/StokesHcurlSlip).
+**Related:**
+- [Slip boundary conditions for H(curl)-based Stokes](/StokesHcurlSlip): the companion study on Navier-slip conditions.

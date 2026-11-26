@@ -15,3 +15,7 @@ tags:
 [ArXiv (open access)](https://arxiv.org/abs/2409.13273){: .btn .btn--success}
 
 In this paper, we compare the performance of a TPSA finite volume method and a low-order mixed finite element method, to a multi-point stress finite volume method.
+
+**Related:**
+- [Mixed finite element methods for linear Cosserat equations](/papers/MFEMCosserat/): mixed finite element methods for linear Cosserat equations.
+- [Coupling OPM Flow with TPSA](/papers/TPSA_OPM/): couples TPSA to OPM Flow for Biot poroelasticity.

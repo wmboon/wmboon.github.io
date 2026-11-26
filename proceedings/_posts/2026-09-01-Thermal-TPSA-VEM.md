@@ -15,3 +15,6 @@ tags:
 <!-- [ArXiv (open access)](https://arxiv.org/abs/2409.13273){: .btn .btn--success} -->
 
 We compare the TPSA finite volume method to the virtual element method, in the context of thermal fluid flow on corner-point grids.
+
+**Related:**
+- [Coupling OPM Flow with TPSA](/papers/TPSA_OPM/): couples TPSA to OPM Flow for Biot poroelasticity on corner-point grids.

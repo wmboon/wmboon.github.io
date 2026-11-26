@@ -44,3 +44,6 @@ $$
 $$
 
 - Numerical experiments in 2D and 3D confirm that the preconditioner is robust with respect to $h$ and $\alpha$. 
+
+**Related:**
+- [Preconditioners for perturbed saddle-point problems](/papers/perturbedsaddlepoints/): robust preconditioners for perturbed saddle-point problems.

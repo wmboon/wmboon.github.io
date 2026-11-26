@@ -19,3 +19,9 @@ We study differential forms on mixed-dimensional geometries: hierarchical collec
 **Contributions**
 - Analytical tools for the mixed-dimensional setting: inner products, differential and codifferential operators, a Poincaré lemma, and a Poincaré-Friedrichs inequality.
 - Well-posedness of the mixed-dimensional Hodge-Laplacian.
+
+**Related:**
+- [Mixed-dimensional poromechanics](/papers/MD-poromechanics/): applies mixed-dimensional exterior calculus to poromechanics in fractured media.
+- [MFEM for mixed-dimensional elasticity](/papers/elasticity-inclusions/): semi-discrete differential operators on mixed-dimensional geometries, applied to elasticity.
+- [Mixed-dimensional auxiliary space preconditioners](/papers/MD_aux_precond/): preconditioners for mixed-dimensional problems.
+- [Reduced Basis Methods with local mass conservation](/papers/conservative_RBM/): uses the mixed-dimensional curl operator for fracture flow.

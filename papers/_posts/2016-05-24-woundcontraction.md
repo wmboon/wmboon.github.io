@@ -12,3 +12,6 @@ tags:
 
 [Published version](https://doi.org/10.1016/j.jbiomech.2015.11.058){: .btn .btn--info}
 <!-- [ArXiv (open access)](){: .btn .btn--success} -->
+
+**Related:**
+- [Elasticity with point sources](/papers/point_stresses/): models the contractive effects of fibroblasts using point sources in an elastic medium.
