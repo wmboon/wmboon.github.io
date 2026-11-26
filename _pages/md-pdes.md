@@ -8,6 +8,8 @@ sort_by: date
 sort_order: reverse
 ---
 
-<!-- Below is a collection of papers related to mixed-dimensional PDEs. -->
+Many physical systems contain thin features, such as fractures, thin inclusions, wells, and roots, which are naturally modeled as lower-dimensional manifolds embedded in the full domain.
+The resulting mixed-dimensional PDEs couple equations posed on domains of different dimensions.
+Our work covers their modeling and analysis using mixed-dimensional exterior calculus, as well as conservative discretizations and solvers.
 
 ## Relevant papers

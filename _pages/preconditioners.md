@@ -8,6 +8,7 @@ sort_by: date
 sort_order: reverse
 ---
 
-<!-- Below is a collection of papers related to mixed-dimensional PDEs. -->
+Coupled problems often depend on material parameters that vary over many orders of magnitude, such as permeabilities and elastic moduli.
+We construct preconditioners whose performance is robust with respect to these parameters and the mesh size, by analyzing the problems in carefully weighted norms.
 
 ## Relevant papers

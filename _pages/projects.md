@@ -14,9 +14,18 @@ Deep learning enhanced numerical simulations of mixed-dimensional models for sub
 
 ### [Mixed-dimensional partial differential equations](/md-pdes/)
 
+### [Differential complexes](/differential-complexes/)
+
 ### [Robust preconditioning](/preconditioners/)
 
 ### [Discretizations and solvers for Stokes-Darcy systems](/Stokes-Darcy/)
+
+### [Cosserat materials](/cosserat/)
+
+### [Two-point stress approximation (TPSA)](/tpsa/)
+
+### [Spanning trees](/spanning-trees/)
+
 <!-- 
 
 ### Benchmarks for flow in fractured porous media -->
