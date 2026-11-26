@@ -12,5 +12,11 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1016/j.jcp.2022.111464){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/2111.05653){: .btn .btn--success}
 
+We consider the monolithic coupling between the free flow of a viscous fluid and a deformable porous medium, separated by an interface. We propose a finite element scheme for the five-field formulation of the coupled Stokes-Biot problem. The coupling is done without Lagrange multipliers.
+
+**Contributions**
+- Inf-sup conditions and stability that are robust in all material parameters.
+- Robust preconditioners using weighted operators in fractional Sobolev spaces at the interface.
+- Test cases including interfacial flow in the brain.

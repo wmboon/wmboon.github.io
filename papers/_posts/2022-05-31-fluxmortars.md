@@ -11,4 +11,13 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1137/20M1361407){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/2008.09372){: .btn .btn--success}
+
+We investigate a domain decomposition technique for mixed finite element methods on non-matching grids, in which the flux is chosen as the mortar variable.
+
+**Contributions**
+- Well-posedness and error analysis in an abstract setting, with the flux-mortar incorporated through a discrete extension operator.
+- A non-overlapping domain decomposition algorithm that reduces the problem to a positive definite interface problem.
+- Applications to Darcy flow, with the normal flux as mortar variable, and to Stokes flow, with the velocity as mortar variable.
+
+**Related:** extended to multipoint flux approximations in [Flux-mortars with MPFA](/papers/mortar_MPFA/).

@@ -14,13 +14,12 @@ tags:
 [Published version (open access)](https://doi.org/10.1137/24M1648387){: .btn .btn--success}
 [ArXiv](https://arxiv.org/abs/2403.15136){: .btn .btn--success}
 
-## Key ideas
-- Cosserat materials form an extension of linearized elasticity by relaxing the symmetry condition on the stress tensor. 
-- With the additional rotation and couple stress variables, the Cosserat equations form a saddle point problem in four variables.
-- The Cosserat equations correspond to a well-posed Hodge-Laplace problem on the Cosserat complex.
+Cosserat materials form an extension of linearized elasticity by relaxing the symmetry condition on the stress tensor. With the additional rotation and couple stress variables, the Cosserat equations form a saddle point problem in four variables, which corresponds to a well-posed Hodge-Laplace problem on the Cosserat complex.
 
-## Main findings
+**Contributions**
 - Two families of mixed finite element discretizations are proposed:
   * The *strongly coupled* spaces form a subcomplex of the Cosserat complex.
   * The *weakly coupled* spaces can be used if the equations degenerate to linearized elasticity. They utilize tuples of $\mathbb{RT}_0$ for the stress tensors.
 - Optimal convergence is shown theoretically and numerically for both families.
+
+**Related:** multipoint stress variants in [the multipoint Cosserat paper](/papers/multipoint_Cosserat/).

@@ -12,4 +12,11 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1051/m2an/2020035){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/2209.13421){: .btn .btn--success}
+
+We consider coupled Stokes-Darcy flow in which the coupling is enforced by introducing a single interface variable representing the normal flux. The problem is reduced to an interface problem in terms of this flux, which we solve iteratively such that mass is conserved at each iteration.
+
+**Contributions**
+- Well-posedness of the reduced interface problem in appropriately weighted norms.
+- A preconditioner based on these weighted norms, making the iterative scheme robust with respect to material and discretization parameters.
+- Applicable to a wide range of locally conservative discretizations, illustrated with mixed finite element methods.

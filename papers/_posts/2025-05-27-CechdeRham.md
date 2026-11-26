@@ -15,15 +15,10 @@ tags:
 [Published version (open access)](https://doi.org/10.1016/j.jmaa.2025.129692){: .btn .btn--success}
 <!-- [ArXiv (open access)](https://arxiv.org/abs/2211.04556){: .btn .btn--success} -->
 
-## Key ideas
-- We consider functions defined on an open cover of a domain.
-- The Čech-de Rham complex is obtained by combining
-    * differential operators such as the gradient, curl, and divergence.
-    * differences of functions on the overlaps.
-- We endow this double complex with a Hilbert space structure to create the $L^2$ Čech-de Rham complex.
+We consider functions defined on an open cover of a domain. Combining differential operators such as the gradient, curl, and divergence with differences of functions on the overlaps gives the Čech-de Rham complex, which we endow with a Hilbert space structure to create the $L^2$ Čech-de Rham complex.
 
-## Main findings
-- The $L^2$ Čech-de Rham complex is a closed Hilbert complex and a Fredholm complex. 
+**Contributions**
+- The $L^2$ Čech-de Rham complex is a closed Hilbert complex and a Fredholm complex.
 - In turn, the Hodge-Laplace problems on the Čech-de Rham complex are well-posed.
 - Depending on the choice of open cover, the Hodge-Laplace problem corresponds to certain coupled problems, including:
     * (1D-1D) elastically attached strings.

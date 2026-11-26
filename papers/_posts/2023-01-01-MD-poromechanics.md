@@ -18,7 +18,8 @@ tags:
 
 We consider a poro-mechanics system in fractured media with frictional contact and show that the problem is well-posed.
 
-This work effectively combines three fields of study:
-- Finite strain theory
-- Mixed-dimensional exterior calculus 
-- Evolutionary equations
+**Contributions**
+- This work effectively combines three fields of study:
+  * Finite strain theory
+  * Mixed-dimensional exterior calculus
+  * Evolutionary equations

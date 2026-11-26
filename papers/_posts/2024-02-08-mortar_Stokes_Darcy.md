@@ -15,9 +15,9 @@ tags:
 [Published version](https://doi.org/10.1007/s10596-023-10267-6){: .btn .btn--info}
 [ArXiv (open access)](https://arxiv.org/abs/2402.10615){: .btn .btn--success}
 
-## Summary
-- We discretize the Stokes equations with the Marker-and-Cell (MAC) method and Darcy flow using the Raviart-Thomas pair.
+We discretize the Stokes equations with the Marker-and-Cell (MAC) method and Darcy flow using the Raviart-Thomas pair, and couple the two schemes through a Lagrange multiplier on the Stokes-Darcy interface that enforces flux continuity.
+
+**Contributions**
 - We analyze the MAC scheme by interpreting it as a conforming mixed finite element method on a staggered grid.
-- The two schemes are coupled by introducing a Lagrange multiplier on the Stokes-Darcy interface that enforces flux continuity.
 - We show that the discrete system is well-posed and provide a priori error estimates.
 - The analytical results are validated by three numerical test cases.

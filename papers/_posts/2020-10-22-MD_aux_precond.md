@@ -13,4 +13,11 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1137/19M1292618){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/1910.04704){: .btn .btn--success}
+
+We introduce nodal auxiliary space preconditioners for discretizations of mixed-dimensional partial differential equations.
+
+**Contributions**
+- A generalization of the regular decomposition to the mixed-dimensional setting, first in the continuous case and then, using conforming mixed finite element spaces, in terms of nodal Lagrange elements.
+- Nodal preconditioners analogous to the auxiliary space preconditioners of Hiptmair and Xu (2007).
+- Numerical experiments showing their performance for flow in fractured porous media.

@@ -13,10 +13,11 @@ tags:
 [Published version (open access)](https://doi.org/10.1051/m2an/2023055){: .btn .btn--success}
 <!-- [ArXiv (open access)](https://arxiv.org/abs/2402.10615){: .btn .btn--success} -->
 
-## Summary
+We model the contractive effects of fibroblasts on dermal tissue using point sources in an elastic medium.
 
-- We model the contractive effects of fibroblasts on dermal tissue using point sources in an elastic medium. 
-- The equations are analyzed using weighted Sobolev spaces and two finite element methods are proposed.
+**Contributions**
+- The equations are analyzed using weighted Sobolev spaces.
+- Two finite element methods are proposed.
 
 ### Corrigendum
 

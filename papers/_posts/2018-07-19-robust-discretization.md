@@ -12,4 +12,13 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1137/17M1139102){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/1601.06977){: .btn .btn--success}
+
+Flow in fractured porous media is challenging to discretize because of the disparate scales and complex geometry. We propose a discretization based on the mixed finite element method and mortar methods, in which the normal fluxes are the mortar variable.
+
+**Contributions**
+- A mixed finite element formulation that couples the flow in the fractures with the surrounding domain with a strong notion of mass conservation.
+- Handles complex, non-matching grids, fracture intersections and terminations, and spatially varying apertures, in both 2D and 3D.
+- A priori analysis showing optimal convergence with respect to the chosen mixed finite element spaces, confirmed by numerical examples.
+
+**Related:** generalized to arbitrary discretization methods in [A unified approach to discretizing flow in fractured porous media](/papers/unified-approach/).

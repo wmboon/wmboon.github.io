@@ -15,13 +15,10 @@ tags:
 <!-- [Published version](){: .btn .btn--info} -->
 [Published version](https://doi.org/10.1051/m2an/2024081){: .btn .btn--success}
 
-In short, we generalized the Hiptmair-Xu auxiliary space preconditioner to the Virtual Element Method on polyhedral grids. 
+In short, we generalize the Hiptmair-Xu auxiliary space preconditioner to the Virtual Element Method on polyhedral grids.
 
-## Key ideas
+**Contributions**
 - The Virtual Element spaces form a discrete differential complex.
-- We derive a regular decomposition of the edge and face Virtual element spaces in terms of the nodal space and high-frequency terms.
-- From the regular decomposition, we construct an auxiliary space preconditioner.
-
-## Main findings
+- We derive a regular decomposition of the edge and face Virtual Element spaces in terms of the nodal space and high-frequency terms, from which we construct an auxiliary space preconditioner.
 - We show theoretically and numerically that the preconditioner is robust with respect to the mesh size $h$.
 - Numerical experiments show that the preconditioner is robust with respect to large aspect ratios. It therefore shows potential for problems in which the mesh is naively adapted to conform to interfaces or inclusions.

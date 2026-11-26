@@ -12,4 +12,10 @@ tags:
 ---
 
 [Published version (open access)](https://doi.org/10.1007/s10231-020-01013-1){: .btn .btn--success}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/1710.00556){: .btn .btn--success}
+
+We study differential forms on mixed-dimensional geometries: hierarchical collections of manifolds in which each $d$-dimensional manifold lies on the boundary of one or more $(d+1)$-dimensional manifolds. Differential operators tangent to each manifold are combined with jumps normal to it, giving a semi-discrete differential operator that couples manifolds of different dimensions.
+
+**Contributions**
+- Analytical tools for the mixed-dimensional setting: inner products, differential and codifferential operators, a Poincaré lemma, and a Poincaré-Friedrichs inequality.
+- Well-posedness of the mixed-dimensional Hodge-Laplacian.
