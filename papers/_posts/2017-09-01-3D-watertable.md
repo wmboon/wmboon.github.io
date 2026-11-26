@@ -11,7 +11,6 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1016/j.jhydrol.2017.06.042){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
 
 We use a 3D groundwater flow model to investigate the impact of meandering stream geometries on groundwater discharge to streams in an unconfined, homogeneous sandy aquifer at the reach scale (10–200 m). The simulation of multiple scenarios is made possible by a computationally efficient coordinate transform method.
 

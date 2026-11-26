@@ -14,7 +14,7 @@ tags:
 ---
 
 [Published version (open access)](https://doi.org/10.1007/s00707-022-03378-1){: .btn .btn--success}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/2112.05038){: .btn .btn--success}
 
 We consider a poro-mechanics system in fractured media with frictional contact and show that the problem is well-posed.
 

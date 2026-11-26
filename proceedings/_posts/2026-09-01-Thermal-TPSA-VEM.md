@@ -12,7 +12,6 @@ tags:
 ---
 
 [Published version](https://doi.org/10.3997/2214-4609.202637080){: .btn .btn--info}
-<!-- [ArXiv (open access)](https://arxiv.org/abs/2409.13273){: .btn .btn--success} -->
 
 We compare the TPSA finite volume method to the virtual element method, in the context of thermal fluid flow on corner-point grids. In applications such as cold CO2 injection or thermal effects in petroleum reservoirs, thermal fluid flow can induce significant stress and displacement effects, which require a coupled fluid and geomechanics simulator on complex reservoir grids.
 

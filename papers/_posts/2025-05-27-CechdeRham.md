@@ -13,7 +13,7 @@ tags:
 ---
 
 [Published version (open access)](https://doi.org/10.1016/j.jmaa.2025.129692){: .btn .btn--success}
-<!-- [ArXiv (open access)](https://arxiv.org/abs/2211.04556){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/2211.04556){: .btn .btn--success}
 
 We consider functions defined on an open cover of a domain. Combining differential operators such as the gradient, curl, and divergence with differences of functions on the overlaps gives the Čech-de Rham complex, which we endow with a Hilbert space structure to create the $L^2$ Čech-de Rham complex.
 

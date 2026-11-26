@@ -11,7 +11,6 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1016/j.jbiomech.2015.11.058){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
 
 We present a mathematical model for wound contraction, based on a cell-based formalism that takes fibroblasts, myofibroblasts, and the immune reaction into account.
 

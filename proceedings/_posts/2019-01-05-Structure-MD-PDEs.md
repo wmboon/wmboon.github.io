@@ -11,7 +11,7 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1007/978-3-319-93873-8_7){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
+[ArXiv (open access)](https://arxiv.org/abs/1705.06876){: .btn .btn--success}
 
 We survey the structure of mixed-dimensional partial differential equations, which arise when parts of the domain have extreme aspect ratios and are modeled as lower-dimensional manifolds. Examples are fractured and composite materials, wells, plant roots, and arteries and veins.
 

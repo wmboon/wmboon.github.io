@@ -11,7 +11,6 @@ tags:
 ---
 
 [Published version](https://doi.org/10.1007/978-3-030-43651-3_40){: .btn .btn--info}
-<!-- [ArXiv (open access)](){: .btn .btn--success} -->
 
 We consider a two-point flux approximation (TPFA) finite volume method for mixed-dimensional fracture flow problems. Its construction is based on applying a face-based quadrature rule to a conforming, lowest-order mixed finite element scheme.
 
