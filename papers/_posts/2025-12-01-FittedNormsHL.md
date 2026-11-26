@@ -1,7 +1,7 @@
 ---
 title: Fitted norm preconditioners for the Hodge Laplacian
 full_title: "Fitted norm preconditioners for the Hodge-Laplacian in mixed form"
-excerpt: "We derive parameter-robust preconditioners for the Hodge-Laplace problem in mixed form."
+excerpt: "We derive parameter-robust preconditioners for the Hodge-Laplace problem in mixed form based on fitted norms."
 authors: W.M. Boon, J. Kraus, T. Luber, M. Lymbery
 journal: Applications of Mathematics 70, 907-927
 tags: 

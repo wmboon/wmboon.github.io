@@ -1,7 +1,7 @@
 ---
 title: A finite element method for flow in fractured porous media
 full_title: "Robust discretization of flow in fractured porous media"
-excerpt: "We propose a discretization of flow in fractured porous media based on the mixed finite element method and mortar methods, in which the normal fluxes are the mortar variable."
+excerpt: "We propose a discretization of flow in fractured porous media based on the mixed finite element method and mortar methods."
 authors: W.M. Boon, J.M. Nordbotten, I. Yotov
 journal: SIAM Journal on Numerical Analysis 56(4), 2203-2233
 tags: 
