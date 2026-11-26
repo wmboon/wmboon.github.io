@@ -25,3 +25,4 @@ We study differential forms on mixed-dimensional geometries: hierarchical collec
 - [MFEM for mixed-dimensional elasticity](/papers/elasticity-inclusions/): semi-discrete differential operators on mixed-dimensional geometries, applied to elasticity.
 - [Mixed-dimensional auxiliary space preconditioners](/papers/MD_aux_precond/): preconditioners for mixed-dimensional problems.
 - [Reduced Basis Methods with local mass conservation](/papers/conservative_RBM/): uses the mixed-dimensional curl operator for fracture flow.
+- [Structure of Mixed-Dimensional Partial Differential Equations](/proceedings/Structure-MD-PDEs/): an introductory survey of mixed-dimensional PDEs.
