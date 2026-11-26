@@ -13,7 +13,7 @@ classes: wide
       {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
       <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
       ({{ post.date | date: '%Y' }})
-      {% include paper-links.html post=post class="btn--x-small" short=true %}
+      {% include paper-links.html post=post class="btn--pub" short=true %}
     </li>
   {% endfor %}
 </ul>
@@ -35,7 +35,7 @@ classes: wide
         {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
         <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
         <em>{{ post.journal }}.</em>
-        {% include paper-links.html post=post class="btn--x-small" short=true %}
+        {% include paper-links.html post=post class="btn--pub" short=true %}
       </li>
     {% endfor %}
   </ul>
@@ -56,7 +56,7 @@ classes: wide
         {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
         <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
         <em>{{ post.journal }}.</em>
-        {% include paper-links.html post=post class="btn--x-small" short=true %}
+        {% include paper-links.html post=post class="btn--pub" short=true %}
       </li>
     {% endfor %}
   </ul>

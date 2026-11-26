@@ -3,7 +3,8 @@ permalink: /projects/
 title: "Projects"
 ---
 
-<!-- ### [PyGeoN](/pygeon/) -->
+### [PyGeoN](/pygeon/)
+A Python package for Geo-Numerics: our open-source software on [GitHub](https://github.com/compgeo-mox/pygeon).
 
 
 ### [MiDiROM](/midirom/)

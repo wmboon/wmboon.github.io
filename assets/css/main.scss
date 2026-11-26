@@ -11,3 +11,11 @@ search: false
 .header-link {
     display: none;
   }
+// Compact link badges in the publication list (see _includes/paper-links.html)
+.btn.btn--pub {
+    font-size: 0.6em;
+    padding: 0.15em 0.5em;
+    margin-bottom: 0;
+    border-radius: 3px;
+    vertical-align: 0.1em;
+  }

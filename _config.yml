@@ -19,6 +19,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   Wietse M. Boon's personal homepage
 twitter_username: username
 github_username: wmboon
+locale: "en-US"
 minimal_mistakes_skin: air
 search: true
 masthead_title: "Personal homepage"
@@ -59,8 +60,12 @@ plugins:
 author:
   name   : "Wietse M. Boon"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Mathematician"
+  bio    : "Junior Professor<br>Numerical Analysis"
+  location: "Essen, Germany"
   links:
+    - label: "Workgroup at UDE"
+      icon: "fas fa-fw fa-university"
+      url: "https://www.uni-due.de/mathematik/agboon/"
     - label: "Scholar"
       icon: "fab fa-fw fa-google"
       url: "https://scholar.google.com/citations?user=L1kfNQ0AAAAJ&hl=en"

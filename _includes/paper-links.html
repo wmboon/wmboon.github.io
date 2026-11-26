@@ -6,7 +6,7 @@
   Button colors: green = open access, blue = not open access. arXiv is always green.
   Usage:
     in a post:       {% include paper-links.html %}
-    in a list:       {% include paper-links.html post=post class="btn--x-small" short=true %}
+    in a list:       {% include paper-links.html post=post class="btn--pub" short=true %}
   With short=true, the published version button is labeled "Journal".
 {%- endcomment -%}
 {%- assign p = include.post | default: page -%}
