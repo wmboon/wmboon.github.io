@@ -1,6 +1,7 @@
 ---
 title: 3D verification benchmarks for discretizations of fracture flow
-excerpt: Verification benchmarks for single-phase flow in three-dimensional fractured porous media
+full_title: "Verification benchmarks for single-phase flow in three-dimensional fractured porous media"
+excerpt: "We present four benchmark cases for single-phase flow in three-dimensional fractured porous media, designed to test how well numerical methods handle the geometric complexities common in fracture networks."
 authors: I. Berre, W.M. Boon, B. Flemisch, A. Fumagalli, D. Gläser, E. Keilegavlen, A. Scotti, I. Stefansson, A. Tatomir, et al
 journal: Advances in Water Resources 147, 103759
 tags: 

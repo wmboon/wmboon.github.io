@@ -1,6 +1,7 @@
 ---
 title: Benchmarks for single-phase flow in fractured porous media
-excerpt: Benchmarks for Single-Phase Flow in Fractured Porous Media
+full_title: "Benchmarks for single-phase flow in fractured porous media"
+excerpt: "We present several test cases intended as benchmarks for numerical schemes for single-phase flow in fractured porous media, and use them to compare a number of solution strategies."
 authors: B. Flemisch, I. Berre, W.M. Boon, A. Fumagalli, N. Schwenck, A. Scotti, I. Stefansson, A. Tatomir
 journal: Adv. in Water Resources 111, 239-258
 tags: 

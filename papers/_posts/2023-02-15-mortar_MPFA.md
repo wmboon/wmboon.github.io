@@ -1,6 +1,7 @@
 ---
 title: Flux-mortars with MPFA
-excerpt: Flux-mortar mixed finite element methods with multipoint flux approximation
+full_title: "Flux-mortar mixed finite element methods with multipoint flux approximation"
+excerpt: "We develop the flux-mortar mixed finite element method for Darcy flow, using the multipoint flux approximation (MPFA) on each subdomain."
 authors: W.M. Boon, D. Gläser, R. Helmig, I. Yotov
 journal: Computer Methods in Applied Mechanics and Engineering 405, 115870
 tags: 

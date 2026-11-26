@@ -1,6 +1,7 @@
 ---
 title: MFEM and TPSA Finite Volume Methods for Linearized Elasticity and Cosserat Materials
-excerpt: Mixed Finite Element and TPSA Finite Volume Methods for Linearized Elasticity and Cosserat Materials
+full_title: "Mixed finite element and TPSA finite volume methods for linearized elasticity and Cosserat materials"
+excerpt: "We compare the performance of a TPSA finite volume method and a low-order mixed finite element method to a multi-point stress finite volume method."
 authors:  J.M. Nordbotten, W.M. Boon, O. Durán and E. Keilegavlen
 journal: ECMOR 2024, European Association of Geoscientists & Engineers
 tags: 

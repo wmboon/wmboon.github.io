@@ -1,6 +1,7 @@
 ---
 title: Modeling thermal-induced effects using coupled geomechanics-fluid flow simulators
-excerpt: Modeling thermal-induced effects using coupled geomechanics-fluid flow simulators
+full_title: "Modeling thermal-induced effects using coupled geomechanics-fluid flow simulators"
+excerpt: "We compare the TPSA finite volume method to the virtual element method, in the context of thermal fluid flow on corner-point grids."
 authors: S. Tveit, W.M. Boon, H.M. Nilsen, and T.H. Sandve
 journal: ECMOR 2026, European Association of Geoscientists & Engineers
 tags: 

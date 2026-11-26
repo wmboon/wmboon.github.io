@@ -1,10 +1,11 @@
 ---
 title: Slip boundary conditions for H(curl)-based Stokes
+full_title: "H(curl)-based approximation of the Stokes problem with slip boundary conditions"
 permalink: /StokesHcurlSlip
 header: 
   teaser: /assets/images/papers/LidDrivenCavity2D.png
   overlay_image: /assets/images/papers/LidDrivenCavity2D.png
-excerpt: H(curl)-based approximation of the Stokes problem with slip boundary conditions
+excerpt: "We enforce Navier-slip boundary conditions for a formulation of the Stokes problem with the velocity in H(curl), by treating them as a Robin boundary condition."
 authors: W.M. Boon, R. Hiptmair, W. Tonnon, E. Zampa
 journal: 
 tags: 

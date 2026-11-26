@@ -1,9 +1,10 @@
 ---
 title: Domain Decomposition for Richards' flow in mixed form
+full_title: "Linear Robin-type domain decomposition scheme for mixed formulation of Richards' equation"
 header: 
   teaser: /assets/images/papers/watertable_T_0.22.png
   overlay_image: /assets/images/papers/watertable_T_0.22.png
-excerpt: Linear Robin-type Domain Decomposition scheme for Mixed Formulation of Richards' Equation
+excerpt: "We introduce the mLRDD-scheme, a new domain decomposition scheme for Richards' equation in heterogeneous media."
 authors: Å.v.B. Synnevåg, W.M. Boon, F.A. Radu, S.E. Gasda
 journal: 
 tags: 

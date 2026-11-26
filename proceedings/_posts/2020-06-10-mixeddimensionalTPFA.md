@@ -1,6 +1,7 @@
 ---
 title: TPFA for mixed-dimensional flow
-excerpt: Convergence of a TPFA Finite Volume Scheme for Mixed-Dimensional Flow Problems
+full_title: "Convergence of a TPFA finite volume scheme for mixed-dimensional flow problems"
+excerpt: "We consider a two-point flux approximation (TPFA) finite volume method for mixed-dimensional fracture flow problems."
 authors: W.M. Boon, J.M. Nordbotten
 journal: Finite Volumes for Complex Applications IX 435-444
 tags: 

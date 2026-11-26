@@ -1,9 +1,10 @@
 ---
 title: Conservative neural network solvers for Darcy flow
+full_title: "Deep learning-based reduced-order modeling of Darcy-flow systems with local mass conservation"
 header: 
   teaser: /assets/images/papers/spanningtree.png
   overlay_image: /assets/images/papers/spanningtree.png
-excerpt: Deep learning based reduced order modeling of Darcy flow systems with local mass conservation
+excerpt: "We propose a reduced order modeling strategy for parametrized PDEs with linear constraints, such as Darcy flow, where the constraint is mass conservation."
 authors: W.M. Boon, N.R. Franco, A. Fumagalli, P. Zunino
 journal: International Journal for Numerical Methods in Engineering 126(24), e70188
 tags: 

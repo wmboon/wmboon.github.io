@@ -1,6 +1,7 @@
 ---
 title: Structure of Mixed-Dimensional Partial Differential Equations
-excerpt: Modeling, Structure and Discretization of Hierarchical Mixed-Dimensional Partial Differential Equations
+full_title: "Modeling, structure and discretization of hierarchical mixed-dimensional partial differential equations"
+excerpt: "We survey the structure of mixed-dimensional partial differential equations, which arise when parts of the domain have extreme aspect ratios and are modeled as lower-dimensional manifolds."
 authors: J.M. Nordbotten, W.M. Boon
 journal: International Conference on Domain Decomposition Methods 87-101
 tags: 

@@ -1,6 +1,7 @@
 ---
 title: Coupling staggered-grid and MPFA for Stokes-Darcy problems
-excerpt: Coupling staggered-grid and MPFA finite volume methods for free flow/porous-medium flow problems
+full_title: "Coupling staggered-grid and MPFA finite volume methods for free flow/porous-medium flow problems"
+excerpt: "We propose a discretization for models that couple free flow with porous medium flow."
 authors: M. Schneider, K. Weishaupt, D. Gläser, W.M. Boon, and R. Helmig
 journal: Journal of Computational Physics 401, 109012
 tags: 

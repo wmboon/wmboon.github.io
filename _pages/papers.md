@@ -11,9 +11,9 @@ classes: wide
   {% for post in preprint_posts %}
     <li>
       {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
-      <a href='{{ post.url }}'>{{ post.excerpt }}</a>.
+      <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
       ({{ post.date | date: '%Y' }})
-      <br>{% include paper-links.html post=post class="btn--small" %}
+      {% include paper-links.html post=post class="btn--small" %}
     </li>
   {% endfor %}
 </ul>
@@ -33,9 +33,9 @@ classes: wide
     {% for post in year.items %}
       <li>
         {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
-        <a href='{{ post.url }}'>{{ post.excerpt }}</a>.
+        <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
         <em>{{ post.journal }}.</em>
-        <br>{% include paper-links.html post=post class="btn--small" %}
+        {% include paper-links.html post=post class="btn--small" %}
       </li>
     {% endfor %}
   </ul>
@@ -54,9 +54,9 @@ classes: wide
     {% for post in year.items %}
       <li>
         {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
-        <a href='{{ post.url }}'>{{ post.excerpt }}</a>.
+        <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
         <em>{{ post.journal }}.</em>
-        <br>{% include paper-links.html post=post class="btn--small" %}
+        {% include paper-links.html post=post class="btn--small" %}
       </li>
     {% endfor %}
   </ul>

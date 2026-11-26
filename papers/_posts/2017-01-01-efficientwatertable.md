@@ -1,6 +1,7 @@
 ---
 title: Modeling water table evolution
-excerpt: Efficient Water Table Evolution Discretization using Domain Transformation
+full_title: "Efficient water table evolution discretization using domain transformation"
+excerpt: "We consider the evolution of the water table in an unconfined aquifer."
 authors: W.M. Boon, N. Balbarini, P.J. Binning, J.M. Nordbotten
 journal: Computational Geosciences 21(1), 3-11
 tags: 

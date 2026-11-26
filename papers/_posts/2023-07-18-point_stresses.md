@@ -1,9 +1,10 @@
 ---
 title: Elasticity with point sources
+full_title: "Analysis of linearized elasticity models with point sources in weighted Sobolev spaces: applications in tissue contraction"
 header: 
   teaser: /assets/images/papers/point_stresses.png
   overlay_image: /assets/images/papers/point_stresses.png
-excerpt: "Analysis of Linearized Elasticity Models with Point Sources in Weighted Sobolev Spaces: Applications in Tissue Contraction"
+excerpt: "We model the contractive effects of fibroblasts on dermal tissue using point sources in an elastic medium."
 authors: W.M. Boon, F.J. Vermolen
 journal: "ESAIM: Mathematical Modelling and Numerical Analysis 57(4), 2349-2370"
 tags: 

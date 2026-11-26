@@ -1,9 +1,10 @@
 ---
 title: Preconditioning Stokes-Darcy without fractional operators
+full_title: "Parameter-robust preconditioners for the Stokes–Darcy coupled problem without fractional operators"
 header: 
   teaser: /assets/images/papers/RT0-CR0.png
   overlay_image: /assets/images/papers/RT0-CR0.png
-excerpt: Parameter-robust Preconditioners for the Stokes-Darcy Coupled Problem without Fractional Operators
+excerpt: "We consider a mixed formulation for the coupled Stokes-Darcy problem, without introducing an interface variable."
 authors: W.M. Boon, X. Hu, X. Wang
 journal: SIAM Journal on Scientific Computing, 48(4), A2206-A2232
 tags: 

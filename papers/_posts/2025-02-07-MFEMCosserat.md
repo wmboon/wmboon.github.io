@@ -1,9 +1,10 @@
 ---
 title: Mixed finite element methods for linear Cosserat equations
+full_title: "Mixed finite element methods for linear Cosserat equations"
 header: 
   teaser: /assets/images/papers/superconvergence_k1_example_1.png
   overlay_image: /assets/images/papers/superconvergence_k1_example_1.png
-excerpt: Mixed finite element methods for linear Cosserat equations
+excerpt: "We propose two families of mixed finite element discretizations for the linear Cosserat equations."
 authors: W.M. Boon, O. Durán, J.M. Nordbotten
 journal: SIAM Journal on Numerical Analysis 63(1), 306-333
 tags: 

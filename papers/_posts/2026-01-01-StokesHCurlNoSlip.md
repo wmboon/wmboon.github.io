@@ -1,9 +1,10 @@
 ---
 title: No-slip boundary conditions for H(curl)-based Stokes
+full_title: "H(curl)-based approximation of the Stokes problem with weakly enforced no-slip boundary conditions"
 header: 
   teaser: /assets/images/papers/nitscheFlowAroundCylinder1.png
   overlay_image: /assets/images/papers/nitscheFlowAroundCylinder1.png
-excerpt: H(curl)-based approximation of the Stokes problem with weakly enforced no-slip boundary conditions
+excerpt: "We impose no-slip boundary conditions weakly, using Nitsche's method, for a formulation of the Stokes problem with the velocity in H(curl)."
 authors: W.M. Boon, W. Tonnon, E. Zampa
 journal: Computer Methods in Applied Mechanics and Engineering 448, 118484
 tags: 

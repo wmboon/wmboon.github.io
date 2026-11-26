@@ -1,6 +1,7 @@
 ---
 title: A cell-based model for wound contraction
-excerpt: A Multi-Agent Cell-Based Model for Wound Contraction
+full_title: "A multi-agent cell-based model for wound contraction"
+excerpt: "We present a mathematical model for wound contraction, based on a cell-based formalism that takes fibroblasts, myofibroblasts, and the immune reaction into account."
 authors: W.M. Boon, D.C. Koppenol, F.J. Vermolen
 journal: Journal of Biomechanics 49(8), 1388-1401
 tags: 

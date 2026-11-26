@@ -1,9 +1,10 @@
 ---
 title: Momentum preserving neural network solvers for elasticity
+full_title: "Neural network solvers for parametrized elasticity problems that conserve linear and angular momentum"
 header: 
   teaser: /assets/images/papers/quiver2j0_splitted_3.png
   overlay_image: /assets/images/papers/quiver2j0_splitted_3.png
-excerpt: Neural network solvers for parametrized elasticity problems that conserve linear and angular momentum
+excerpt: "We propose neural network solvers for elasticity that conserve linear and angular momentum, using a spanning tree to construct a particular solution."
 authors: W.M. Boon, N.R. Franco, A. Fumagalli
 journal: Computer Methods in Applied Mechanics and Engineering, 437, 117759
 tags: 

@@ -1,6 +1,7 @@
 ---
 title: An Adaptive Penalty Method for Inequality Constrained Minimization Problems
-excerpt: An Adaptive Penalty Method for Inequality Constrained Minimization Problems
+full_title: "An adaptive penalty method for inequality constrained minimization problems"
+excerpt: "We propose an adaptive penalty method that gradually becomes the primal-dual active set method as the residual of the iterate decreases."
 authors: W.M. Boon, J.M. Nordbotten
 journal: Numerical Mathematics and Advanced Applications ENUMATH 2019 Springer, Cham, 155-164
 doi: 10.1007/978-3-030-55874-1_14

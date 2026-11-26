@@ -1,9 +1,10 @@
 ---
 title: Multipoint MFEM for Stokes flow
+full_title: "A multipoint vorticity mixed finite element method for incompressible Stokes flow"
 header: 
   teaser: /assets/images/midirom_papers/Picture2.png
   overlay_image: /assets/images/midirom_papers/Picture2.png
-excerpt: A multipoint vorticity mixed finite element method for incompressible Stokes flow
+excerpt: "We rewrite the Stokes equations as a vector Laplacian and reformulate the equations in terms of vorticity, velocity, and pressure."
 authors: W.M. Boon, A. Fumagalli
 journal: Applied Mathematics Letters 137, 108498
 tags: 

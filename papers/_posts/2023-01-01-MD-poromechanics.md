@@ -1,9 +1,10 @@
 ---
 title: Mixed-dimensional poromechanics
+full_title: "Mixed-dimensional poromechanical models of fractured porous media"
 header: 
   teaser: /assets/images/papers/Biot_coupling.png
   overlay_image: /assets/images/papers/Biot_coupling.png
-excerpt: Mixed-dimensional poromechanical models of fractured porous media
+excerpt: "We consider a poro-mechanics system in fractured media with frictional contact and show that the problem is well-posed."
 authors: W.M. Boon, J.M. Nordbotten
 journal: Acta Mechanica 234(3), 1121-1168
 tags: 

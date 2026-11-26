@@ -1,9 +1,10 @@
 ---
 title: The Hodge-Laplacian on the Čech-de Rham complex
+full_title: "The Hodge-Laplacian on the Čech-de Rham complex governs coupled problems"
 header: 
   teaser: /assets/images/papers/CechdeRham.png
   overlay_image: /assets/images/papers/CechdeRham.png
-excerpt: The Hodge-Laplacian on the Čech-de Rham complex governs coupled problems
+excerpt: "We consider functions defined on an open cover of a domain and show that the Hodge-Laplace problems on the resulting Čech-de Rham complex are well-posed."
 authors: W.M. Boon, D.F. Holmen, J.M. Nordbotten, J.E. Vatne
 journal: Journal of Mathematical Analysis and Applications, 129692
 tags: 

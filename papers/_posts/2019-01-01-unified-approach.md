@@ -1,6 +1,7 @@
 ---
 title: A unified approach to discretizing flow in fractured porous media
-excerpt: Unified Approach to Discretization of Flow in Fractured Porous Media
+full_title: "Unified approach to discretization of flow in fractured porous media"
+excerpt: "We introduce a mortar-based approach to discretizing flow in fractured porous media, the *mixed-dimensional flux coupling scheme*."
 authors: J.M. Nordbotten, W.M. Boon, A. Fumagalli, E. Keilegavlen
 journal: Computational Geosciences 23(1), 225-237
 tags: 

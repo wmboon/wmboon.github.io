@@ -1,9 +1,10 @@
 ---
 title: Auxiliary space preconditioners for Virtual Elements
+full_title: "Nodal auxiliary space preconditioners for mixed virtual element methods"
 header: 
   teaser: /assets/images/papers/DeRhamDodecaFinal.png
   overlay_image: /assets/images/papers/DeRhamDodecaFinal.png
-excerpt: Nodal auxiliary space preconditioners for mixed virtual element methods
+excerpt: "We generalize the Hiptmair-Xu auxiliary space preconditioner to the Virtual Element Method on polyhedral grids."
 authors: W.M. Boon, E. Nilsson
 journal: "ESAIM: Mathematical Modelling and Numerical Analysis, 59(1), 363-387"
 tags: 

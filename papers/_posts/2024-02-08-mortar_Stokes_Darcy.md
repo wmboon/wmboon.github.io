@@ -1,9 +1,10 @@
 ---
 title: A mortar method for Stokes-Darcy problems
+full_title: "A mortar method for the coupled Stokes-Darcy problem using the MAC scheme for Stokes and mixed finite elements for Darcy"
 header: 
   teaser: /assets/images/papers/heterogeneous.png
   overlay_image: /assets/images/papers/heterogeneous.png
-excerpt: A mortar method for the coupled Stokes-Darcy problem using the MAC scheme for Stokes and mixed finite elements for Darcy
+excerpt: "We discretize the Stokes equations with the Marker-and-Cell (MAC) method and Darcy flow using the Raviart-Thomas pair, and couple the two schemes through a Lagrange multiplier on the Stokes-Darcy interface that enforces flux continuity."
 authors: W.M. Boon, D. Gläser, R. Helmig, K. Weishaupt, I. Yotov
 journal: Computational Geosciences 28, 413–430
 tags: 

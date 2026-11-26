@@ -1,6 +1,7 @@
 ---
 title: Mixed-dimensional exterior calculus
-excerpt: Functional Analysis and Exterior Calculus on Mixed-Dimensional Geometries
+full_title: "Functional analysis and exterior calculus on mixed-dimensional geometries"
+excerpt: "We study differential forms on mixed-dimensional geometries: hierarchical collections of manifolds of different dimensions."
 authors: W.M. Boon, J.M. Nordbotten, J.E. Vatne
 journal: Annali di Matematica Pura ed Applicata 200(2), 757-789
 tags: 

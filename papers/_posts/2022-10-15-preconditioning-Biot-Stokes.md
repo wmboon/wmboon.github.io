@@ -1,6 +1,7 @@
 ---
 title: Norm-equivalent preconditioners for Biot-Stokes
-excerpt: Parameter-robust methods for the Biot-Stokes interfacial coupling without Lagrange multipliers
+full_title: "Parameter-robust methods for the Biot–Stokes interfacial coupling without Lagrange multipliers"
+excerpt: "We consider the monolithic coupling between the free flow of a viscous fluid and a deformable porous medium, separated by an interface."
 authors: W.M. Boon, M. Hornkjøl, M. Kuchta, K.-A. Mardal, R. Ruiz-Baier
 journal: Journal of Computational Physics 67, 111464
 tags: 

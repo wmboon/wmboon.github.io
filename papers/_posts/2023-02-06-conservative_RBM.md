@@ -1,9 +1,10 @@
 ---
 title: Reduced Basis Methods with local mass conservation
+full_title: "A reduced basis method for Darcy flow systems that ensures local mass conservation by using exact discrete complexes"
 header: 
   teaser: /assets/images/midirom_papers/case3_sol.png
   overlay_image: /assets/images/midirom_papers/case3_sol.png
-excerpt: A Reduced Basis Method for Darcy flow systems that ensures local mass conservation by using exact discrete complexes
+excerpt: "We propose a reduced basis method for Darcy flow that conserves mass locally, by writing the flux as a locally conservative particular solution plus the curl of a potential field."
 authors: W.M. Boon, A. Fumagalli
 journal: Journal of Scientific Computing 94(3), 64
 tags: 

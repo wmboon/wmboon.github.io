@@ -1,6 +1,7 @@
 ---
 title: Mixed-dimensional auxiliary space preconditioners
-excerpt: Mixed-Dimensional Auxiliary Space Preconditioners
+full_title: "Mixed-dimensional auxiliary space preconditioners"
+excerpt: "We introduce nodal auxiliary space preconditioners for discretizations of mixed-dimensional partial differential equations."
 authors: A. Budiša, W.M. Boon, X. Hu
 journal: SIAM Journal on Scientific Computing 42(5), A3367-A3396
 tags: 

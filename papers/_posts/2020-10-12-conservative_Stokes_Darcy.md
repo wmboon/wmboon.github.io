@@ -1,6 +1,7 @@
 ---
 title: A mass conservative iterative solver for Stokes-Darcy
-excerpt: A Parameter-Robust Iterative Method for Coupled Stokes-Darcy Models Retaining Local Mass Conservation
+full_title: "A parameter-robust iterative method for Stokes–Darcy problems retaining local mass conservation"
+excerpt: "We consider coupled Stokes-Darcy flow in which the coupling is enforced by introducing a single interface variable representing the normal flux."
 authors: W.M. Boon
 journal: "ESAIM: Mathematical Modelling and Numerical Analysis 54(6), 2045-2067"
 tags: 

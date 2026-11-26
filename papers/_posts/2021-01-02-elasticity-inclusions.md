@@ -1,6 +1,7 @@
 ---
 title: MFEM for mixed-dimensional elasticity
-excerpt: Stable Mixed Finite Elements for Linear Elasticity with Thin Inclusions
+full_title: "Stable mixed finite elements for linear elasticity with thin inclusions"
+excerpt: "We consider the mechanics of composite materials in which thin inclusions are modeled as lower-dimensional manifolds."
 authors: W.M. Boon, J.M. Nordbotten
 journal: Computational Geosciences 25(2), 603-620
 tags: 
