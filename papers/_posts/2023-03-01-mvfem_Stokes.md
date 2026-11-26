@@ -10,9 +10,11 @@ tags:
   - MiDiROM
   - differential complexes
   - multipoint MFEM
+doi: 10.1016/j.aml.2022.108498
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1016/j.aml.2022.108498){: .btn .btn--success}
+{% include paper-links.html %}
 
 We rewrite the Stokes equations as a vector Laplacian and reformulate the equations in terms of vorticity, velocity, and pressure. The equations are discretized using low-order finite element spaces that conform to the de Rham complex, and a low-order quadrature rule eliminates the vorticity, leaving the Raviart-Thomas finite element pair of lowest order.
 

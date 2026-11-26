@@ -1,16 +1,15 @@
 ---
 title: Modeling water table evolution
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Efficient Water Table Evolution Discretization using Domain Transformation
 authors: W.M. Boon, N. Balbarini, P.J. Binning, J.M. Nordbotten
 journal: Computational Geosciences 21(1), 3-11
 tags: 
     - water table
+doi: 10.1007/s10596-016-9597-9
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1007/s10596-016-9597-9){: .btn .btn--info}
+{% include paper-links.html %}
 
 We consider the evolution of the water table in an unconfined aquifer. This nonlinear, time-dependent problem on a non-stationary domain is greatly simplified by mapping the physical domain to a reference domain, after which it reduces to a single, nonlinear partial differential equation.
 

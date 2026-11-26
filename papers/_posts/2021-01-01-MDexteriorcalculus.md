@@ -1,18 +1,17 @@
 ---
 title: Mixed-dimensional exterior calculus
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Functional Analysis and Exterior Calculus on Mixed-Dimensional Geometries
 authors: W.M. Boon, J.M. Nordbotten, J.E. Vatne
 journal: Annali di Matematica Pura ed Applicata 200(2), 757-789
 tags: 
     - mixed-dimensional
     - differential complexes
+doi: 10.1007/s10231-020-01013-1
+arxiv: 1710.00556
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1007/s10231-020-01013-1){: .btn .btn--success}
-[ArXiv (open access)](https://arxiv.org/abs/1710.00556){: .btn .btn--success}
+{% include paper-links.html %}
 
 We study differential forms on mixed-dimensional geometries: hierarchical collections of manifolds in which each $d$-dimensional manifold lies on the boundary of one or more $(d+1)$-dimensional manifolds. Differential operators tangent to each manifold are combined with jumps normal to it, giving a semi-discrete differential operator that couples manifolds of different dimensions.
 

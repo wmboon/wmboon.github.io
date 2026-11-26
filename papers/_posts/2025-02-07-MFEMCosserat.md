@@ -9,10 +9,12 @@ journal: SIAM Journal on Numerical Analysis 63(1), 306-333
 tags: 
     - Cosserat
     - differential complexes
+doi: 10.1137/24M1648387
+arxiv: 2403.15136
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1137/24M1648387){: .btn .btn--success}
-[ArXiv](https://arxiv.org/abs/2403.15136){: .btn .btn--success}
+{% include paper-links.html %}
 
 Cosserat materials form an extension of linearized elasticity by relaxing the symmetry condition on the stress tensor. With the additional rotation and couple stress variables, the Cosserat equations form a saddle point problem in four variables, which corresponds to a well-posed Hodge-Laplace problem on the Cosserat complex.
 

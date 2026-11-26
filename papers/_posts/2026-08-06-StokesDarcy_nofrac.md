@@ -9,10 +9,12 @@ journal: SIAM Journal on Scientific Computing, 48(4), A2206-A2232
 tags: 
     - Stokes-Darcy
     - preconditioners
+doi: 10.1137/25M1724821
+arxiv: 2501.06369
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1137/25M1724821){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/2501.06369){: .btn .btn--success}
+{% include paper-links.html %}
 
 We consider a mixed formulation for the coupled Stokes-Darcy problem, without introducing an interface variable. Using weighted norms, we analyze the problem and pay special attention to the cases in which one of the subproblems has solely essential (no-flux) boundary conditions.
 

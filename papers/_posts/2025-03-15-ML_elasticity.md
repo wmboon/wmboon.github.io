@@ -10,10 +10,12 @@ tags:
     - neural networks
     - spanning trees
     - weak symmetry
+doi: 10.1016/j.cma.2025.117759
+arxiv: 2410.06975
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1016/j.cma.2025.117759){: .btn .btn--success}
-[ArXiv](https://arxiv.org/abs/2410.06975){: .btn .btn--success}
+{% include paper-links.html %}
 
 We consider the Arnold-Falk-Winther finite element triplet to discretize the stress, displacement, and rotation variables. Using a spanning tree, a *particular* solution $\sigma_f = Sf$ is rapidly constructed that balances body and boundary forces and is weakly symmetric. Since $S$ is a right-inverse of $B$, the operator $(I - SB)$ is a projection onto the kernel of $B$.
 

@@ -1,0 +1,17 @@
+{%- comment -%}
+  Renders the "Published version" and "ArXiv" buttons from a post's front matter:
+    doi:         10.xxxx/yyyy        (without https://doi.org/)
+    arxiv:       2311.14554          (arXiv identifier)
+    open_access: true                (the published version is open access)
+  Button colors: green = open access, blue = not open access. ArXiv is always green.
+  Usage:
+    in a post:       {% include paper-links.html %}
+    in a list:       {% include paper-links.html post=post class="btn--small" %}
+{%- endcomment -%}
+{%- assign p = include.post | default: page -%}
+{%- if p.doi -%}
+<a href="https://doi.org/{{ p.doi }}" class="btn {% if p.open_access %}btn--success{% else %}btn--info{% endif %} {{ include.class }}">Published version</a>
+{% endif -%}
+{%- if p.arxiv -%}
+<a href="https://arxiv.org/abs/{{ p.arxiv }}" class="btn btn--success {{ include.class }}">ArXiv</a>
+{%- endif -%}

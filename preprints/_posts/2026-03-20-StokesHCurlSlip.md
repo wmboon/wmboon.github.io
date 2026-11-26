@@ -9,10 +9,10 @@ authors: W.M. Boon, R. Hiptmair, W. Tonnon, E. Zampa
 journal: 
 tags: 
     - Stokes
+arxiv: 2407.13353
 ---
 
-<!-- [Published version](){: .btn .btn--info} -->
-[ArXiv (open access)](https://arxiv.org/abs/2407.13353){: .btn .btn--success}
+{% include paper-links.html %}
 
 We consider a formulation for the Stokes problem in which the velocity is sought in H(curl). Enforcing Navier-slip boundary conditions in the H(curl)-based setting is non-trivial, but it can be done by considering it as a Robin boundary condition.
 

@@ -10,9 +10,11 @@ tags:
   - MiDiROM
   - mixed-dimensional
   - differential complexes
+doi: 10.1007/s10915-023-02119-3
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1007/s10915-023-02119-3){: .btn .btn--success}
+{% include paper-links.html %}
 
 The difference between two locally conservative flux fields is solenoidal and therefore given by the curl of a potential field. We use this to propose a three-step solution procedure:
   1. Given $f$, use a locally conservative scheme such as the TPFA finite volume method to find a $q_f$ that solves the mass balance equation: $\nabla \cdot q_f = f$.

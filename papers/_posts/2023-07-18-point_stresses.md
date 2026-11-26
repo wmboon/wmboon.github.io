@@ -8,9 +8,11 @@ authors: W.M. Boon, F.J. Vermolen
 journal: "ESAIM: Mathematical Modelling and Numerical Analysis 57(4), 2349-2370"
 tags: 
     - wound healing
+doi: 10.1051/m2an/2023055
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1051/m2an/2023055){: .btn .btn--success}
+{% include paper-links.html %}
 
 We model the contractive effects of fibroblasts on dermal tissue using point sources in an elastic medium.
 

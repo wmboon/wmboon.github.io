@@ -9,10 +9,10 @@ journal:
 tags: 
     - domain decomposition
     - water table
+arxiv: 2609.26478
 ---
 
-<!-- [Published version](){: .btn .btn--info} -->
-[ArXiv (open access)](https://arxiv.org/abs/2609.26478){: .btn .btn--success}
+{% include paper-links.html %}
 
 We introduce the mLRDD-scheme, a new domain decomposition scheme for Richards' equation in heterogeneous media. It combines non-overlapping domain decomposition, L-scheme linearization, and mixed finite elements to solve Richards' equation across domains with sharply contrasting materials, splitting the problem along material interfaces via a Robin-type coupling condition.
 

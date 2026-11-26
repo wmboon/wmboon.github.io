@@ -9,10 +9,12 @@ journal: Computers & Mathematics with Applications, 222, 69-88
 tags: 
     - multipoint MFEM
     - Cosserat
+doi: 10.1016/j.camwa.2026.08.017
+arxiv: 2511.06861
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1016/j.camwa.2026.08.017){: .btn .btn--success}
-[ArXiv](https://arxiv.org/abs/2511.06861){: .btn .btn--success}
+{% include paper-links.html %}
 
 We propose four multipoint stress mixed finite element methods for the linear Cosserat equations that are stable in the limit of linear elasticity.
 

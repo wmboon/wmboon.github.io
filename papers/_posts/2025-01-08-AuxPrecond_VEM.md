@@ -10,10 +10,11 @@ tags:
     - auxiliary space
     - differential complexes
     - preconditioners
+doi: 10.1051/m2an/2024081
+open_access: true
 ---
 
-<!-- [Published version](){: .btn .btn--info} -->
-[Published version](https://doi.org/10.1051/m2an/2024081){: .btn .btn--success}
+{% include paper-links.html %}
 
 In short, we generalize the Hiptmair-Xu auxiliary space preconditioner to the Virtual Element Method on polyhedral grids.
 

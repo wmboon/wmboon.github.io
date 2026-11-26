@@ -1,18 +1,17 @@
 ---
 title: A finite element method for flow in fractured porous media
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Robust Discretization of Flow in Fractured Porous Media
 authors: W.M. Boon, J.M. Nordbotten, I. Yotov
 journal: SIAM Journal on Numerical Analysis 56(4), 2203-2233
 tags: 
     - mortar methods
     - mixed-dimensional
+doi: 10.1137/17M1139102
+arxiv: 1601.06977
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1137/17M1139102){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/1601.06977){: .btn .btn--success}
+{% include paper-links.html %}
 
 Flow in fractured porous media is challenging to discretize because of the disparate scales and complex geometry. We propose a discretization based on the mixed finite element method and mortar methods, in which the normal fluxes are the mortar variable.
 

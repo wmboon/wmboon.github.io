@@ -1,17 +1,16 @@
 ---
 title: The flux-mortar mixed finite element method
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Flux-Mortar Mixed Finite Element Methods on Non-matching Grids
 authors: W.M. Boon, D. Gläser, R. Helmig, I. Yotov
 journal: SIAM Journal on Numerical Analysis 60(3), 1193-1225
 tags: 
     - mortar methods
+doi: 10.1137/20M1361407
+arxiv: 2008.09372
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1137/20M1361407){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/2008.09372){: .btn .btn--success}
+{% include paper-links.html %}
 
 We investigate a domain decomposition technique for mixed finite element methods on non-matching grids, in which the flux is chosen as the mortar variable.
 

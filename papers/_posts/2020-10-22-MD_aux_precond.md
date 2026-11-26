@@ -1,8 +1,5 @@
 ---
 title: Mixed-dimensional auxiliary space preconditioners
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Mixed-Dimensional Auxiliary Space Preconditioners
 authors: A. Budiša, W.M. Boon, X. Hu
 journal: SIAM Journal on Scientific Computing 42(5), A3367-A3396
@@ -10,10 +7,12 @@ tags:
     - preconditioners
     - auxiliary space
     - differential complexes
+doi: 10.1137/19M1292618
+arxiv: 1910.04704
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1137/19M1292618){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/1910.04704){: .btn .btn--success}
+{% include paper-links.html %}
 
 We introduce nodal auxiliary space preconditioners for discretizations of mixed-dimensional partial differential equations.
 

@@ -1,17 +1,16 @@
 ---
 title: Modeling thermal-induced effects using coupled geomechanics-fluid flow simulators
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Modeling thermal-induced effects using coupled geomechanics-fluid flow simulators
 authors: S. Tveit, W.M. Boon, H.M. Nilsen, and T.H. Sandve
 journal: ECMOR 2026, European Association of Geoscientists & Engineers
 tags: 
     - TPSA
     - Biot
+doi: 10.3997/2214-4609.202637080
+open_access: false
 ---
 
-[Published version](https://doi.org/10.3997/2214-4609.202637080){: .btn .btn--info}
+{% include paper-links.html %}
 
 We compare the TPSA finite volume method to the virtual element method, in the context of thermal fluid flow on corner-point grids. In applications such as cold CO2 injection or thermal effects in petroleum reservoirs, thermal fluid flow can induce significant stress and displacement effects, which require a coupled fluid and geomechanics simulator on complex reservoir grids.
 

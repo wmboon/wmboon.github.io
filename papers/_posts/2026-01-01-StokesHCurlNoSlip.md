@@ -8,10 +8,12 @@ authors: W.M. Boon, W. Tonnon, E. Zampa
 journal: Computer Methods in Applied Mechanics and Engineering 448, 118484
 tags: 
     - Stokes
+doi: 10.1016/j.cma.2025.118484
+arxiv: 2508.02861
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1016/j.cma.2025.118484){: .btn .btn--success}
-[ArXiv](https://arxiv.org/abs/2508.02861){: .btn .btn--success}
+{% include paper-links.html %}
 
 We consider a formulation for the Stokes problem in which the velocity is sought in H(curl).
 The tangential trace is well-defined in this space, but if we impose zero tangential velocity as an essential boundary condition, then the system is not guaranteed to be well-posed. 

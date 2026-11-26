@@ -1,16 +1,15 @@
 ---
 title: A 3D study on groundwater discharge to a gaining stream
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: A 3-D Numerical Model of the Influence of Meanders on Groundwater Discharge to a Gaining Stream in an Unconfined Sandy Aquifer
 authors: N. Balbarini, W.M. Boon, P.L. Bjerg, J.M. Nordbotten, P.J. Binning
 journal: Journal of Hydrology 552, 168-181
 tags: 
     - water table
+doi: 10.1016/j.jhydrol.2017.06.042
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1016/j.jhydrol.2017.06.042){: .btn .btn--info}
+{% include paper-links.html %}
 
 We use a 3D groundwater flow model to investigate the impact of meandering stream geometries on groundwater discharge to streams in an unconfined, homogeneous sandy aquifer at the reach scale (10–200 m). The simulation of multiple scenarios is made possible by a computationally efficient coordinate transform method.
 

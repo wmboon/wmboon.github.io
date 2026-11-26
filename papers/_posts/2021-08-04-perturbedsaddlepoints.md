@@ -1,18 +1,17 @@
 ---
 title: Preconditioners for perturbed saddle-point problems
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Robust preconditioners for perturbed saddle-point problems and conservative discretizations of Biot's equations utilizing total pressure
 authors: W.M. Boon, M. Kuchta, K.-A. Mardal, R. Ruiz-Baier
 journal: SIAM Journal on Scientific Computing 43(4), B961-B983
 tags: 
     - preconditioners
     - Biot
+doi: 10.1137/20M1379708
+arxiv: 2011.05236
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1137/20M1379708){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/2011.05236){: .btn .btn--success}
+{% include paper-links.html %}
 
 We develop robust solvers for a class of perturbed saddle-point problems arising from a second-order elliptic equation in mixed form and from the four-field formulation of Biot's consolidation problem.
 

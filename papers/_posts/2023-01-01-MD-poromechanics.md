@@ -11,10 +11,12 @@ tags:
     - differential complexes
     - evolutionary equations
     - Biot
+doi: 10.1007/s00707-022-03378-1
+arxiv: 2112.05038
+open_access: true
 ---
 
-[Published version (open access)](https://doi.org/10.1007/s00707-022-03378-1){: .btn .btn--success}
-[ArXiv (open access)](https://arxiv.org/abs/2112.05038){: .btn .btn--success}
+{% include paper-links.html %}
 
 We consider a poro-mechanics system in fractured media with frictional contact and show that the problem is well-posed.
 

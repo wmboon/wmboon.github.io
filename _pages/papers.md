@@ -10,9 +10,10 @@ classes: wide
 <ul style="list-style-type:square">
   {% for post in preprint_posts %}
     <li>
-      {{ post.authors }}. 
+      {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
       <a href='{{ post.url }}'>{{ post.excerpt }}</a>.
       ({{ post.date | date: '%Y' }})
+      <br>{% include paper-links.html post=post class="btn--small" %}
     </li>
   {% endfor %}
 </ul>
@@ -31,9 +32,10 @@ classes: wide
   <ul style="list-style-type:square">
     {% for post in year.items %}
       <li>
-        {{ post.authors }}. 
+        {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
         <a href='{{ post.url }}'>{{ post.excerpt }}</a>.
         <em>{{ post.journal }}.</em>
+        <br>{% include paper-links.html post=post class="btn--small" %}
       </li>
     {% endfor %}
   </ul>
@@ -51,9 +53,10 @@ classes: wide
   <ul style="list-style-type:square">
     {% for post in year.items %}
       <li>
-        {{ post.authors }}. 
+        {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
         <a href='{{ post.url }}'>{{ post.excerpt }}</a>.
         <em>{{ post.journal }}.</em>
+        <br>{% include paper-links.html post=post class="btn--small" %}
       </li>
     {% endfor %}
   </ul>

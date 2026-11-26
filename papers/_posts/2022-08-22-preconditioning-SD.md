@@ -1,18 +1,17 @@
 ---
 title: Norm-equivalent preconditioners for Stokes-Darcy
-# header: 
-#   teaser: /assets/images/*.png
-#   overlay_image: /assets/images/*.png
 excerpt: Robust monolithic solvers for the Stokes-Darcy problem with the Darcy equation in primal form
 authors: W.M. Boon, T. Koch, M. Kuchta, K.-A. Mardal
 journal: SIAM Journal on Scientific Computing 44(4), B1148-B1174
 tags: 
     - Stokes-Darcy
     - preconditioners
+doi: 10.1137/21M1452974
+arxiv: 2110.07486
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1137/21M1452974){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/2110.07486){: .btn .btn--success}
+{% include paper-links.html %}
 
 We construct mesh-independent and parameter-robust monolithic solvers for the coupled Stokes-Darcy problem with the Darcy equation in primal form.
 

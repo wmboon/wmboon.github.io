@@ -10,10 +10,12 @@ tags:
     - Stokes-Darcy
     - MiDiROM
     - mortar methods
+doi: 10.1007/s10596-023-10267-6
+arxiv: 2402.10615
+open_access: false
 ---
 
-[Published version](https://doi.org/10.1007/s10596-023-10267-6){: .btn .btn--info}
-[ArXiv (open access)](https://arxiv.org/abs/2402.10615){: .btn .btn--success}
+{% include paper-links.html %}
 
 We discretize the Stokes equations with the Marker-and-Cell (MAC) method and Darcy flow using the Raviart-Thomas pair, and couple the two schemes through a Lagrange multiplier on the Stokes-Darcy interface that enforces flux continuity.
 
