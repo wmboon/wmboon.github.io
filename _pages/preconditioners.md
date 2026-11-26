@@ -2,6 +2,8 @@
 permalink: /preconditioners/
 title: Robust Preconditioning
 layout: tag
+theme: true
+theme_title: "Robust preconditioning"
 taxonomy: preconditioners
 entries_layout: grid
 sort_by: date

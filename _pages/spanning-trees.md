@@ -2,6 +2,8 @@
 permalink: /spanning-trees/
 title: "Spanning trees"
 layout: tag
+theme: true
+theme_title: "Spanning trees"
 taxonomy: spanning trees
 entries_layout: grid
 sort_by: date

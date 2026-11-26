@@ -2,6 +2,8 @@
 permalink: /tpsa/
 title: "Two-point stress approximation (TPSA)"
 layout: tag
+theme: true
+theme_title: "Two-point stress approximation (TPSA)"
 taxonomy: TPSA
 entries_layout: grid
 sort_by: date

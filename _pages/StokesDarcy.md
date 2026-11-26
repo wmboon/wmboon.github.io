@@ -2,6 +2,8 @@
 permalink: /Stokes-Darcy/
 title: Coupled Stokes-Darcy problems
 layout: tag
+theme: true
+theme_title: "Discretizations and solvers for Stokes-Darcy systems"
 taxonomy: Stokes-Darcy
 entries_layout: grid
 sort_by: date

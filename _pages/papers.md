@@ -10,7 +10,7 @@ classes: wide
 <ul style="list-style-type:square">
   {% for post in preprint_posts %}
     <li>
-      {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
+      {{ post.authors }}. 
       <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
       ({{ post.date | date: '%Y' }})
       {% include paper-links.html post=post class="btn--pub" short=true %}
@@ -32,7 +32,7 @@ classes: wide
   <ul style="list-style-type:square">
     {% for post in year.items %}
       <li>
-        {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
+        {{ post.authors }}. 
         <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
         <em>{{ post.journal }}.</em>
         {% include paper-links.html post=post class="btn--pub" short=true %}
@@ -53,7 +53,7 @@ classes: wide
   <ul style="list-style-type:square">
     {% for post in year.items %}
       <li>
-        {{ post.authors | replace: "W.M. Boon", "<strong>W.M. Boon</strong>" }}. 
+        {{ post.authors }}. 
         <a href='{{ post.url }}'>{{ post.full_title | default: post.title }}</a>.
         <em>{{ post.journal }}.</em>
         {% include paper-links.html post=post class="btn--pub" short=true %}

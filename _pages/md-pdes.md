@@ -2,6 +2,8 @@
 permalink: /md-pdes/
 title: Mixed-dimensional PDEs
 layout: tag
+theme: true
+theme_title: "Mixed-dimensional partial differential equations"
 taxonomy: mixed-dimensional
 entries_layout: grid
 sort_by: date

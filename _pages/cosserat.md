@@ -2,6 +2,8 @@
 permalink: /cosserat/
 title: "Cosserat materials"
 layout: tag
+theme: true
+theme_title: "Cosserat materials"
 taxonomy: Cosserat
 entries_layout: grid
 sort_by: date

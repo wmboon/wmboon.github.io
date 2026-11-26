@@ -3,8 +3,6 @@ main:
     url: /papers/
   - title: "Projects"
     url: /projects/
-  - title: "MiDiROM"
-    url: /midirom/
   - title: "News"
     url: /news/
   # - title: "Tags"

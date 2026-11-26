@@ -5,6 +5,14 @@ search: false
 
 @charset "utf-8";
 
+// Link colors (override the skin defaults)
+$link-color: #8ab4f8;
+$link-color-visited: #8ab4f8;
+
+// Button colors: blue = journal (not open access), green = open access
+$info-color: #8ab4f8;
+$success-color: #81c995;
+
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
 
@@ -18,4 +26,11 @@ search: false
     margin-bottom: 0;
     border-radius: 3px;
     vertical-align: 0.1em;
+  }
+
+// Dark text on the soft green buttons (the theme would pick white here)
+.btn--success,
+.btn--success:visited,
+.btn--success:hover {
+    color: #3d4144;
   }

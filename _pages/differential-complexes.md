@@ -2,6 +2,8 @@
 permalink: /differential-complexes/
 title: "Differential complexes"
 layout: tag
+theme: true
+theme_title: "Differential complexes"
 taxonomy: differential complexes
 entries_layout: grid
 sort_by: date
