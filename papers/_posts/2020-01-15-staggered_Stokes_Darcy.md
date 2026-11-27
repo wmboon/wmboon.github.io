@@ -7,7 +7,7 @@ journal: Journal of Computational Physics 401, 109012
 tags: 
     - Stokes-Darcy
 doi: 10.1016/j.jcp.2019.109012
-arxiv: 1902.02568
+arxiv: "1902.02568"
 open_access: false
 related_papers:
   - slug: mortar_Stokes_Darcy

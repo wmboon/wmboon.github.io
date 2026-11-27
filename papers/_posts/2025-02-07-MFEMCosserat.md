@@ -10,7 +10,7 @@ tags:
     - Cosserat
     - differential complexes
 doi: 10.1137/24M1648387
-arxiv: 2403.15136
+arxiv: "2403.15136"
 open_access: true
 related_papers:
   - slug: multipoint_Cosserat

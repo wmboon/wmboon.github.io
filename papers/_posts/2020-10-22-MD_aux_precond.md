@@ -9,7 +9,7 @@ tags:
     - auxiliary space
     - differential complexes
 doi: 10.1137/19M1292618
-arxiv: 1910.04704
+arxiv: "1910.04704"
 open_access: false
 related_papers:
   - slug: MDexteriorcalculus

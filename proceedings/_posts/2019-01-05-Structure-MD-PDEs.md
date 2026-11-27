@@ -7,7 +7,7 @@ journal: International Conference on Domain Decomposition Methods 87-101
 tags: 
     - mixed-dimensional
 doi: 10.1007/978-3-319-93873-8_7
-arxiv: 1705.06876
+arxiv: "1705.06876"
 open_access: false
 related_papers:
   - slug: MDexteriorcalculus

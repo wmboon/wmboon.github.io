@@ -5,7 +5,7 @@ excerpt: "We propose an adaptive penalty method that gradually becomes the prima
 authors: W.M. Boon, J.M. Nordbotten
 journal: Numerical Mathematics and Advanced Applications ENUMATH 2019 Springer, Cham, 155-164
 doi: 10.1007/978-3-030-55874-1_14
-arxiv: 2201.02425
+arxiv: "2201.02425"
 open_access: false
 ---
 

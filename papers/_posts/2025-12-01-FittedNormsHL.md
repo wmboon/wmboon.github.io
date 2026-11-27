@@ -8,7 +8,7 @@ tags:
     - differential complexes
     - preconditioners
 doi: 10.21136/AM.2025.0185-25
-arxiv: 2507.23586
+arxiv: "2507.23586"
 open_access: true
 related_papers:
   - slug: perturbedsaddlepoints

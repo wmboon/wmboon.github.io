@@ -4,3 +4,8 @@ _site
 Gemfile.lock
 _posts_examples/
 website.code-workspace
+
+# private CV details and the private CV
+_cv/private.yml
+_cv/*.pdf
+_cv/papers.json

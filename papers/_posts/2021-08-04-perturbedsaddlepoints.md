@@ -8,7 +8,7 @@ tags:
     - preconditioners
     - Biot
 doi: 10.1137/20M1379708
-arxiv: 2011.05236
+arxiv: "2011.05236"
 open_access: false
 related_papers:
   - slug: mfem_Biot

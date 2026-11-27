@@ -9,7 +9,7 @@ journal: Computer Methods in Applied Mechanics and Engineering 448, 118484
 tags: 
     - Stokes
 doi: 10.1016/j.cma.2025.118484
-arxiv: 2508.02861
+arxiv: "2508.02861"
 open_access: true
 related_papers:
   - slug: StokesHCurlSlip

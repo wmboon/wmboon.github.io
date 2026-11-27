@@ -9,7 +9,7 @@ tags:
     - differential complexes
     - weak symmetry
 doi: 10.1007/s10596-020-10013-2
-arxiv: 1903.01757
+arxiv: "1903.01757"
 open_access: true
 related_papers:
   - slug: MDexteriorcalculus

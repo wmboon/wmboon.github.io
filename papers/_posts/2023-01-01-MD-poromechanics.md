@@ -12,7 +12,7 @@ tags:
     - evolutionary equations
     - Biot
 doi: 10.1007/s00707-022-03378-1
-arxiv: 2112.05038
+arxiv: "2112.05038"
 open_access: true
 related_papers:
   - slug: MDexteriorcalculus

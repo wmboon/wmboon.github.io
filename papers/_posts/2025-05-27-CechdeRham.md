@@ -11,7 +11,7 @@ tags:
     - MiDiROM
     - evolutionary equations
 doi: 10.1016/j.jmaa.2025.129692
-arxiv: 2211.04556
+arxiv: "2211.04556"
 open_access: true
 ---
 

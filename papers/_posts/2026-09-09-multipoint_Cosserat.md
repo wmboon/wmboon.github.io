@@ -10,7 +10,7 @@ tags:
     - multipoint MFEM
     - Cosserat
 doi: 10.1016/j.camwa.2026.08.017
-arxiv: 2511.06861
+arxiv: "2511.06861"
 open_access: true
 related_papers:
   - slug: MFEMCosserat

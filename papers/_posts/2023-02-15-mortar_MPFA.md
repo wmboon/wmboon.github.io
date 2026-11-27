@@ -8,7 +8,7 @@ tags:
     - mortar methods
     - MiDiROM
 doi: 10.1016/j.cma.2022.115870
-arxiv: 2211.16897
+arxiv: "2211.16897"
 open_access: false
 related_papers:
   - slug: fluxmortars

@@ -1,0 +1,790 @@
+\documentclass[10pt]{article}
+\usepackage{libertine}
+\usepackage[a4paper]{geometry}	% for more control over page margins
+\geometry{verbose,
+			 tmargin=1.0in,
+			 bmargin=1.0in,
+			 lmargin=1.0in,
+			 rmargin=1.0in,
+			 headsep=0.2in,
+			 headheight=0.2in,
+			 footskip=0.3in}
+\usepackage{longtable}
+\usepackage{float}              % standard package for floats
+\usepackage{booktabs}           % better construction of tables
+\usepackage{textcomp}           % LaTeX support for text companion fonts
+\usepackage{graphicx}           % For proper treatment of graphics
+\usepackage{setspace}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue]{hyperref}
+\usepackage{lastpage}
+\usepackage{enumitem}
+\usepackage{siunitx}
+
+\newcommand{\myitem}[1]{\refstepcounter{enumi}\item[\href{#1}{[\arabic{enumi}]}]}
+\setlength{\parindent}{0pt}
+%\usepackage{lastpage}
+\usepackage{fancyhdr}
+\fancyhf{} % sets both header and footer to nothing
+\renewcommand{\headrulewidth}{0pt}
+\cfoot{W.M.\ Boon, Curriculum Vitae $\cdot$ Page \thepage\ of \pageref*{LastPage}}
+
+\begin{document}
+% -------------------------------------------------------------------------
+%                          C O V E R    L E T T E R
+% -------------------------------------------------------------------------
+%\pagestyle{empty}
+%{
+%\newpage
+%\input{../CoverLetters/CoverLetter_UiB}
+%}
+
+% -------------------------------------------------------------------------
+%                       C U R R I C U L U M   V I T A E
+% -------------------------------------------------------------------------
+\newpage
+\pagestyle{fancy}
+\thispagestyle{empty}
+\setcounter{page}{1}
+\begin{center}
+	{\huge Wietse M.\ Boon} \\	
+\end{center} \vspace{10pt}
+% -------------------------------------------------------------------------
+%                            Personal Details
+% -------------------------------------------------------------------------
+\begin{minipage}{0.7\textwidth}
+	Junior Professor \\
+	University of Duisburg-Essen \\
+	Thea-Leymann-str. 9, 45127, Essen, Germany \\
+	ORCiD: \href{https://orcid.org/0000-0003-4080-2369}{\color{black}{0000-0003-4080-2369}}
+	% \phantom{0000-0003-4080-2369}
+\end{minipage}
+\begin{minipage}{0.3\textwidth}
+	Date of birth:		May 2, 1991 \\
+	% Place of birth:		Schiedam, the Netherlands \\
+	Email: wietse.boon@uni-due.de \\
+	Phone: 
+	% +39 375 784 2914 \\
+	+47 41 00 78 95 \\
+	Website: \href{https://wmboon.github.io}{\color{black}{wmboon.github.io}}
+\end{minipage} \vspace{20pt}
+
+% -------------------------------------------------------------------------
+%                          Research Interests
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Research Interests} \\[-8pt]
+\hrule 
+\vspace{8pt}
+My main research interests lie in the field of numerical methods for solving differential equations related to fluid and solid mechanics in geoscience applications. My focus has been on the analysis and discretization of coupled partial differential equations defined on domains of heterogeneous dimensionality. Such systems typically arise whenever thin inclusions are embedded in the domain, e.g.~in modeling fracture flow or mechanics of composite materials. Prominent topics in my work include structure-preserving discretization methods such as (mixed) finite elements, the underlying exterior calculus framework, and parameter-robust solving techniques for coupled problems relevant to subsurface applications such as geothermal energy storage and CO$_2$ sequestration. \\[10pt]
+
+% -------------------------------------------------------------------------
+%                          Work Experience
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Work Experience} \\[-8pt]
+\hrule
+
+\begin{longtable}{lp{130mm}}
+	Mar '26 -- & \textbf{Tenure Track Professor} \\
+			  & \emph{Numerical Mathematics and Scientific Computing} \\
+              & University of Duisburg-Essen (DE), Faculty of Mathematics \\
+	Apr '24 -- Dec '25 & \textbf{Senior Researcher} \\
+			  & \emph{Energy and Technology Division} \\
+              & NORCE Research (NO) \\
+	Jan '22 -- Jan '24 & \textbf{Marie Sk{\l}odowska-Curie Action Individual Fellowship} \\
+			  & \emph{MiDiROM: Deep learning enhanced numerical simulations} \\
+			  & \emph{of mixed-dimensional models for subsurface flow} \\
+              & Politecnico di Milano (IT), Department of Mathematics \\
+	Oct '19 -- Oct '21 & \textbf{Dahlquist Research Fellow} \\
+			  & \emph{Mixed-dimensional poromechanical models of fractured porous media} \\
+              & KTH Royal Institute of Technology (SE), Department of Mathematics \\
+	Apr '18 -- Jul '19 & \textbf{Postdoctoral Researcher} \\
+			  & \emph{Efficient iterative solution methods for coupled free- and porous-medium flow problems} \\
+              & University of Stuttgart (DE), Inst. for Modelling Hydraulic and Environmental Systems \\
+    Sep '14 -- Feb '18 & \textbf{Doctoral Research Fellow in Applied and Computational Mathematics} \\
+	          & University of Bergen (NO), Department of Mathematics                                 
+\end{longtable} 
+% \vspace{8pt}
+
+\textbf{\scshape \large Scientific recognition} \\[-8pt]
+\hrule
+\begin{longtable}{lp{130mm}}
+	% Dec '23 & \href{https://asn21.cineca.it/pubblico/miur/esito-abilitato/01%252FA5/2/6}{\color{black}{Abilitazione Scientifica Nazionale alle funzioni di professore universitario di Seconda Fascia}} \\
+	% & \emph{National Scientific qualification as associate professor in the Italian higher education system} \\
+	Jun '21 & \href{https://sinews.siam.org/Details-Page/june-2021-prize-spotlight}{\color{black}{SIAM Activity Group on Geosciences Early Career Prize}} \\
+	& \emph{“For novel and significant contributions to the challenging problem of mathematical and computational modeling of mixed-dimensional systems, such as fractured porous media.”}
+\end{longtable}
+
+% -------------------------------------------------------------------------
+%                              Education
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Education} \\[-8pt]
+\hrule
+
+\begin{longtable}{lp{130mm}} 
+	Jun '18   & \textbf{Philosophiae Doctor} \\
+				& University of Bergen (NO), Department of Mathematics \\
+				& Dissertation: \href{https://bora.uib.no/bora-xmlui/handle/1956/18159}{\color{black}{\emph{Conforming Discretizations of Mixed-Dimensional Partial Differential Equations}}} \\
+				& Supervisors: Prof. J.M. Nordbotten, Prof. I. Berre, and Dr. S.E. Gasda			\\[10pt]
+
+	Jun '14 & \textbf{Master of Science} in \textbf{Applied Mathematics} \\
+				& Delft University of Technology (NL) \\
+				& Major: Computational Science and Engineering \\
+				& Thesis: \href{https://repository.tudelft.nl/islandora/object/uuid\%3Afd95b7e1-5509-455b-9bca-febbafba72a0}{\color{black}{\emph{Incorporation of Contracture Formation during Dermal Wound Healing}}} \\ %: a Mathematical Model
+				& Thesis supervisor: Dr. ir. F.J. Vermolen \\
+	% Jul '11 & \textbf{Bachelor of Science} in \textbf{Applied Mathematics},\\
+	% 			& Delft University of Technology, Delft, the Netherlands \\
+	% 			& BSc Thesis: \emph{A Mathematical Model for Tumor Growth and Angiogenesis} \\
+	% 			& Thesis supervisor: Dr. ir. F.J. Vermolen
+\end{longtable}
+
+
+% -------------------------------------------------------------------------
+%                                Publications
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Scientific Articles} \\[-8pt]
+\hrule
+\vspace{8pt}
+%
+\begin{longtable}{rp{130mm}}
+	\emph{No. of publications} & journal: \ref*{final_journal_article}, conference proceedings: 3. \\
+	\href{https://scholar.google.com/citations?user=L1kfNQ0AAAAJ&hl=en}{\emph{Google Scholar}} & h-index: 14, citations: 1100 \\
+	\href{https://www.scopus.com/authid/detail.uri?authorId=57076076600}{\emph{Scopus}}  & h-index: 11, citations: 750 %(400 excluding self-citations)
+\end{longtable}
+%
+% \clearpage
+\subsubsection*{Publications in international journals}
+%
+\begin{enumerate}
+\myitem{https://doi.org/10.1007/s10596-026-10419-4}
+	\textbf{W.M.\ Boon}, S.E.\ Gasda, T.H.\ Sandve, S.\ Tveit. 
+	\emph{Solving Biot poroelasticity by coupling OPM Flow with the two-point stress approximation finite volume method}. Computational Geosciences 30, 23 (2026)
+\myitem{https://doi.org/10.1016/j.cma.2025.118484}
+	\textbf{W.M.\ Boon}, W.\ Tonnon, E.\ Zampa. 
+	\emph{H(curl)-based approximation of the Stokes problem with weakly enforced no-slip boundary conditions}. 
+	Computer Methods in Applied Mechanics and Engineering 448 (2026).
+\myitem{https://doi.org/10.1002/nme.70188}
+	\textbf{W.M.\ Boon}, N.R.\ Franco, A.\ Fumagalli, P.\ Zunino.
+	\emph{Deep learning based reduced order modeling of Darcy flow systems with local mass conservation}.
+	International Journal for Numerical Methods in Engineering 126(24) (2025).
+\myitem{https://doi.org/10.21136/AM.2025.0185-25}
+	\textbf{W.M.\ Boon}, J.\ Kraus, T.\ Luber, M.\ Lymbery. 
+	\emph{Fitted norm preconditioners for the Hodge-Laplacian in mixed form}. 
+	Applications of Mathematics 70, 907-927 (2025).
+\myitem{https://doi.org/10.1016/j.jmaa.2025.129692}
+	\textbf{W.M.\ Boon}, D.F.\ Holmen, J.M.\ Nordbotten, J.E.\ Vatne. 
+	\emph{The Hodge-Laplacian on the Čech-de Rham complex governs coupled problems}.
+	Journal of Mathematical Analysis and Applications, 129692 (2025)
+\myitem{https://doi.org/10.1016/j.cma.2025.117759}
+	\textbf{W.M.\ Boon}, N.R.\ Franco, A.\ Fumagalli.
+	\emph{Neural network solvers for parametrized elasticity problems that conserve linear and angular momentum}.
+	Computer Methods in Applied Mechanics and Engineering, 437, 117759 (2025).
+\myitem{https://doi.org/10.1137/24M1648387}
+	\textbf{W.M.\ Boon}, O.\ Dur\'an, J.M.\ Nordbotten.
+	\emph{Mixed finite element methods for linear Cosserat equations}.
+	SIAM Journal on Numerical Analysis 63(1), 306-333 (2025).
+\myitem{https://doi.org/10.1051/m2an/2024081}
+	\textbf{W.M.\ Boon}, E.\ Nilsson.
+	\emph{Nodal auxiliary space preconditioners for mixed virtual element methods}.
+	ESAIM: Mathematical Modelling and Numerical Analysis, 59(1), 363-387 (2025).
+\myitem{https://doi.org/10.1007/s10596-023-10267-6}
+	\textbf{W.M.\ Boon}, D.\ Gläser, R.\ Helmig, K. Weishaupt, I.\ Yotov.
+	\emph{A mortar method for the coupled Stokes-Darcy problem using the MAC scheme for Stokes and mixed finite elements for Darcy}.
+	Computational Geosciences, (2024).
+\myitem{https://doi.org/10.1137/22M154329X}
+	\textbf{W.M.\ Boon}, A.\ Fumagalli, A.\ Scotti.
+	\emph{Mixed and multipoint finite element methods for rotation-based poroelasticity}.
+	SIAM Journal on Numerical Analysis, 61(5), 2485-2508 (2023).
+\myitem{https://doi.org/10.1051/m2an/2023055}
+	\textbf{W.M.\ Boon}, F.J.\ Vermolen. 
+	\emph{Analysis of linearized elasticity models with point sources in weighted Sobolev spaces: Applications in tissue contraction}.
+	ESAIM: Mathematical Modelling and Numerical Analysis, 57(4), 2349-2370 (2023).
+\myitem{https://doi.org/10.1007/s10915-023-02119-3}
+	\textbf{W.M.\ Boon}, A.\ Fumagalli. 
+	\emph{A Reduced Basis Method for Darcy flow systems that ensures local mass conservation by using exact discrete complexes}.
+	Journal of Scientific Computing, 94(3), 64 (2023).
+\myitem{https://doi.org/10.1016/j.cma.2022.115870}
+	\textbf{W.M.\ Boon}, D.\ Gläser, R.\ Helmig, I.\ Yotov. 
+	\emph{Flux-mortar mixed finite element methods with multipoint flux approximation}.
+	Computer Methods in Applied Mechanics and Engineering, 405, 115870 (2023).
+\myitem{https://doi.org/10.1016/j.aml.2022.108498}
+	\textbf{W.M.\ Boon}, A.\ Fumagalli. 
+	\emph{A multipoint vorticity mixed finite element method for incompressible Stokes flow}.
+	Applied Mathematics Letters, 137, 108498 (2023).
+\myitem{https://doi.org/10.1007/s00707-022-03378-1}
+	\textbf{W.M.\ Boon}, J.M.\ Nordbotten.
+	\emph{Mixed-dimensional poromechanical models of fractured porous media}.
+	Acta Mechanica, 234(3), 1121-1168 (2023).
+\myitem{https://doi.org/10.1137/21M1452974}
+	\textbf{W.M.\ Boon}, T. Koch, M. Kuchta, K.-A. Mardal. 
+	\emph{Robust monolithic solvers for the Stokes-Darcy problem with the Darcy equation in primal form}.
+	SIAM Journal on Scientific Computing, 44(4), B1148-B1174 (2022).
+\myitem{https://doi.org/10.1016/j.jcp.2022.111464}
+	\textbf{W.M.\ Boon}, M. Hornkjøl, M. Kuchta, K.-A. Mardal, R. Ruiz-Baier. 
+	\emph{Parameter-robust methods for the Biot-Stokes interfacial coupling without Lagrange multipliers}.
+	Journal of Computational Physics, 467, 111464 (2022).
+\myitem{https://doi.org/10.1137/20M1361407}
+	\textbf{W.M.\ Boon}, D.\ Gläser, R.\ Helmig, I.\ Yotov. 
+	\emph{Flux-Mortar Mixed Finite Element Methods on Non-matching Grids}.
+	SIAM Journal on Numerical Analysis, 60(3), 1193-1225 (2022).
+\myitem{https://doi.org/10.1137/20M1379708}
+	\textbf{W.M.\ Boon}, M. Kuchta, K.-A. Mardal, R. Ruiz-Baier. 
+	\emph{Robust preconditioners for perturbed saddle-point problems and conservative discretizations of Biot's equations utilizing total pressure},
+	SIAM Journal on Scientific Computing, 43(4), B961-B983 (2021).
+\myitem{http://dx.doi.org/10.1007/s10596-020-10013-2}
+	\textbf{W.M.\ Boon}, J.M.\ Nordbotten. 
+	\emph{Stable Mixed Finite Elements for Linear Elasticity with Thin Inclusions},
+	Computational Geosciences, 25(2), 603-620 (2021).
+\myitem{https://doi.org/10.1007/s10231-020-01013-1}
+	\textbf{W.M.\ Boon}, J.M.\ Nordbotten, J.E.\ Vatne. 
+	\emph{Functional Analysis and Exterior Calculus on Mixed-Dimensional Geometries}, 
+	Annali di Matematica Pura ed Applicata,, 200(2), 757-789 (2021). 
+\myitem{https://doi.org/10.1016/j.advwatres.2020.103759} 
+	I.\ Berre, \textbf{W.M.\ Boon}, B.\ Flemisch, A.\ Fumagalli, D.\ Gläser, E.\ Keilegavlen, A.\ Scotti, I.\ Stefansson, A.\ Tatomir, et al.
+	\emph{Verification benchmarks for single-phase flow in three-dimensional fractured porous media}. 
+	Advances in Water Resources 147, 103759 (2021).
+\myitem{https://doi.org/10.1137/19M1292618} 
+	A.\ Budi\v{s}a, \textbf{W.M.\ Boon}, X.\ Hu. 
+	\emph{Mixed-Dimensional Auxiliary Space Preconditioners}, 
+	SIAM Journal on Scientific Computing, 42(5), A3367-A3396 (2020).
+\myitem{https://doi.org/10.1051/m2an/2020035} 
+	\textbf{W.M.\ Boon}. 
+	\emph{A Parameter-Robust Iterative Method for Coupled Stokes-Darcy Models Retaining Local Mass Conservation}. 
+	ESAIM: Mathematical Modelling and Numerical Analysis, 54(6), 2045-2067 (2020).
+\myitem{https://doi.org/10.1016/j.jcp.2019.109012}
+	 M.\ Schneider, K.\ Weishaupt, D.\ Gläser, \textbf{W.M.\ Boon}, and R.\ Helmig. 
+	\emph{Coupling staggered-grid and {MPFA} finite volume methods for free flow/porous-medium flow problems}, 
+	Journal of Computational Physics, 401 (2020). 
+\myitem{https://doi.org/10.1007/s10596-018-9778-9}
+	J.M.\ Nordbotten, \textbf{W.M.\ Boon}, A.\ Fumagalli, E.\ Keilegavlen. 
+	\emph{Unified Approach to Discretization of Flow in Fractured Porous Media}, 
+	Computational Geosciences, 23 (1), 225-237 (2019).
+\myitem{https://doi.org/10.1137/17M1139102}
+	\textbf{W.M.\ Boon}, J.M.\ Nordbotten, I.\ Yotov. 
+	\emph{Robust Discretization of Flow in Fractured Porous Media}, 
+	SIAM Journal on Numerical Analysis, 56 (4), 2203-2233 (2018).
+\myitem{https://doi.org/10.1016/j.advwatres.2017.10.036}
+	B.\ Flemisch, I.\ Berre, \textbf{W.M.\ Boon}, A.\ Fumagalli, N.\ Schwenck, A.\ Scotti, I.\ Stefansson, A.\ Tatomir. 
+	\emph{Benchmarks for Single-Phase Flow in Fractured Porous Media}, 
+	Adv. in Water Resources, 111, 239-258 (2018).
+\myitem{https://doi.org/10.1016/j.jhydrol.2017.06.042}
+	N.\ Balbarini, \textbf{W.M.\ Boon}, P.L. Bjerg, J.M.\ Nordbotten, P.J.\ Binning. 
+	\emph{A 3-D Numerical Model of the Influence of Meanders on Groundwater Discharge to a Gaining Stream in an Unconfined Sandy Aquifer}, 
+	Journal of Hydrology, 552, 168-181 (2017).
+\myitem{https://doi.org/10.1007/s10596-016-9597-9}
+	\textbf{W.M.\ Boon}, N.\ Balbarini, P.J.\ Binning, J.M.\ Nordbotten. 
+	\emph{Efficient Water Table Evolution Discretization using Domain Transformation}, 
+	Computational Geosciences, 21 (1), 3-11 (2017).
+\myitem{https://doi.org/10.1016/j.jbiomech.2015.11.058} \label{final_journal_article}
+	\textbf{W.M.\ Boon}, D.C.\ Koppenol, F.J.\ Vermolen. 
+	\emph{A Multi-Agent Cell-Based Model for Wound Contraction}, 
+	Journal of Biomechanics, 49 (8), 1388-1401 (2016).
+\end{enumerate}
+%
+\subsubsection*{Conference proceedings}
+%
+\begin{enumerate}[resume]
+\myitem{https://doi.org/10.3997/2214-4609.202437014}
+	J.M.\ Nordbotten, \textbf{W.M.\ Boon}, O.\ Durán and E.\ Keilegavlen. 
+	\emph{Mixed Finite Element and TPSA Finite Volume Methods for Linearized Elasticity and Cosserat Materials}. 
+	ECMOR 2024, European Association of Geoscientists \& Engineers (2024).
+\myitem{https://doi.org/10.1007/978-3-030-55874-1_14}
+	\textbf{W.M.\ Boon}, J.M.\ Nordbotten. 
+	\emph{An Adaptive Penalty Method for Inequality Constrained Minimization Problems}. 
+	Numerical Mathematics and Advanced Applications ENUMATH 2019. Springer, Cham, 155-164 (2021).
+\myitem{https://doi.org/10.1007/978-3-030-43651-3_40}
+	\textbf{W.M.\ Boon}, J.M.\ Nordbotten. 
+	\emph{Convergence of a TPFA Finite Volume Scheme for Mixed-Dimensional Flow Problems}, 
+	Finite Volumes for Complex Applications IX, 435-444 (2020).
+\myitem{https://doi.org/10.1007/978-3-319-93873-8_7}
+	J.M.\ Nordbotten, \textbf{W.M.\ Boon}. 
+	\emph{Modeling, Structure and Discretization of Hierarchical Mixed-Dimensional Partial Differential Equations}, 
+	{Int. Conf. on Domain Decomposition Methods}, 87-101 (2018).
+\end{enumerate}
+%
+% \subsubsection*{Submitted manuscripts and preprints}
+% %
+% \begin{enumerate}[resume, label={[\arabic*]}]
+
+% \myitem{https://arxiv.org/abs/2407.13353}
+% 	\textbf{W.M.\ Boon,} R.\ Hiptmair, W. Tonnon, E.\ Zampa.
+% 	\emph{H(curl)-based approximation of the Stokes problem with slip boundary conditions}.
+% \myitem{https://arxiv.org/abs/2410.08830}
+% 	\textbf{W.M.\ Boon.}
+% 	\emph{Solvers for mixed finite element problems using Poincaré operators based on spanning trees}.
+% \myitem{https://arxiv.org/abs/2501.06369}
+% 	\textbf{W.M.\ Boon,} X.\ Hu, X.\ Wang.
+% 	\emph{Parameter-robust Preconditioners for the Stokes-Darcy Coupled Problem without Fractional Operators}.
+% \end{enumerate}
+
+\clearpage
+
+% -------------------------------------------------------------------------
+%                          Teaching
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Research Grants} \\[-8pt]
+\hrule
+\begin{longtable}{rp{125mm}}
+	Jan 2022 -- Jan 2024 & \href{https://alumni.polimi.it/en/2021/06/14/giovani-ricercatori-al-poli-girone-eccellenza-puntata-3/}{Marie Sk{\l}odowska-Curie Action Individual Fellowship} \\
+			& \emph{MiDiROM: Deep learning enhanced numerical simulations of mixed-dimensional models for subsurface flow} \\
+			& €170,000. Proposal evaluation score by the European Commission: 96.80\%. \\
+	Oct 2019 -- Oct 2021 & \href{https://www.kth.se/math/old/the-dahlquist-resear/recipients-1.856787}{Dahlquist Research Fellowship} \\
+	Jan 2019 -- May 2020 & SFB 1313 internal research project \\
+			& \emph{Efficient iterative solution methods for coupled free-flow and porous-medium flow problems}. \\
+	Mar 2017 & Akademia Mobility Fund, NOK \num{13500}. \\
+	Oct 2016 & Meltzer Project Grant, NOK \num{22000}. \\
+	Dec 2015 & Akademia Mobility Fund, NOK \num{25000}. \\
+	Sep 2014 -- Feb 2018 & Research Fellowship in Computational and Applied Mathematics (project: \emph{PROTECT}).
+\end{longtable}
+
+\textbf{\scshape \large Teaching and Supervision} \\[-8pt]
+\hrule \vspace{8pt}
+\begin{tabular}{rp{125mm}}
+	Apr '26 --  & Supervisor of P. Biesen, MSc thesis. \\
+	Apr '26 -- Jul '26 & Lecturer of the course \emph{Mixed Finite Element methods} \\
+	Feb '25 -- Feb '28 & Co-supervisor of Å. van Brussel Synnevåg, PhD thesis. \\
+	Oct '24 -- Mar '25 & Co-supervisor of C. Tello Fachin, MSc thesis: \emph{Nitsche-based enforcement of Dirichlet boundary conditions for the Hodge Laplacian}. \\
+	Sep '23 -- Dec '23 & Co-supervisor of Federico L. Facchinetti, MSc thesis: \emph{Numerical simulations of the water table in a Darcy-Richards system}. \\
+	Sep '22 -- Dec '22 & Lab responsible for the course \emph{Advanced Numerical Methods} for MSc students in Energy Engineering at Politecnico di Milano. \\
+	Apr '19 -- Aug '19 & Lecturer of the course \emph{Modelling of Hydrosystems} for MSc students in Computational Mechanics of Materials and Structures at University of Stuttgart. \\
+	% & Evaluated with a high level of student satisfaction (``hohe Zufriedenheit''). \\
+	Feb '16 -- Nov '16 & Co-supervisor of Ivar Stefansson, MSc thesis: \emph{A Comparison of Two Numerical Models for Flow in Fractured Porous Media and the Impact of Fracture Intersection Cell Removal}.
+\end{tabular} \vspace{10pt}
+
+
+% \clearpage
+% -------------------------------------------------------------------------
+%                                Presentations
+% -------------------------------------------------------------------------
+\vspace{8pt}
+
+\textbf{\scshape \large Presentations at International Conferences} \\[-8pt]
+\hrule 
+% \vspace{8pt}
+%
+\begin{longtable}{rp{129mm}}
+\multicolumn{1}{l}{\textbf{2026}} \\
+	Mar 16 -- 20 & \emph{GAMM annual meeting}, Stuttgart, Germany. Keynote speaker in the GAMM Young Researchers Minisymposium \\
+\multicolumn{1}{l}{\textbf{2025}} \\
+	Aug 20 -- 22 & \emph{Opening Conference for Mathematical Challenges in Brain Mechanics}, Oslo, Norway. \\
+	May 25 -- 28 & \emph{Coupled Problems}, Villasimius, Italy. \textbf{MS organizer and chair} \\
+\multicolumn{1}{l}{\textbf{2024}} \\
+	Jun 3 -- 7 & {Solution Techniques for Poroelasticity that Preserve Linear and Angular Momentum}, \\
+	& \emph{ECCOMAS: 9th European Congress on Computational Methods in Applied Sciences and Engineering}, Lisbon, Portugal. Keynote presentation. \\
+	Jan 15 -- 19 & {Nodal Auxiliary Space Preconditioners for Mixed Virtual Element Methods},
+	\emph{Seventh Chilean Workshop on Numerical Analysis of Partial Differential Equations}, \\
+	&Concepci\'on, Chile. Oral presentation. \\
+\multicolumn{1}{l}{\textbf{2023}} \\
+	Aug 20 -- 25 & {Multipoint mixed finite elements for Stokes flow and Biot poroelasticity using rotation-based formulations},
+	\emph{International Congress on Industrial and Applied Mathematics}, \\
+	&Tokyo, Japan. Oral presentation. \\
+	& \textbf{MS organizer and chair}: \emph{Robust formulations for coupled multiphysics problems}. \\
+	Jun 19 -- 22 & {A domain decomposition method for the vorticity-velocity-pressure formulation of Stokes flow},
+	\emph{SIAM Conference on Mathematical and Computational Issues in the Geosciences}, \\
+	&Bergen, Norway. Oral presentation. \\
+	May 22 -- 25 & {Modeling contraction in linearly elastic tissue using point sources} \\
+	&\emph{Interpore 2023}, 
+	Edinburgh, United Kingdom. Oral presentation. \\
+	Feb 26 -- Mar 03 & {A solution technique for Darcy flow in fractured porous media that ensures local mass conservation.}
+	\emph{SIAM Conference on Computational Science and Engineering}, \\ 
+	&Amsterdam, the Netherlands. Oral presentation. \\
+\multicolumn{1}{l}{\textbf{2022}} \\
+	Jun 19 -- 23 & {Forming a well-posed model for poroelasticity in the presence of fractures} \\
+	& \emph{CMWR 2022: Computational Methods in Water Resources}, 
+	Gdansk, Poland. Oral presentation. \\
+	& \textbf{MS organizer and chair}: \emph{Multiphysics and domain decomposition methods}. \\
+	Jun 06 -- 09 & {A solution technique for Darcy flow systems ensuring local mass conservation} 
+	\\
+	& \emph{ECCOMAS: 8th European Congress on Computational Methods in Applied Sciences and Engineering}, Oslo, Norway.
+	Oral presentation. \\
+	\\
+\multicolumn{1}{l}{\textbf{2021}} \\
+	Jul 07 -- 09 & {Modelling and analysis of poroelasticity in fractured media} 
+	\\
+	& \emph{VI ECCOMAS Young Investigators Conference}, 
+	Online conference. \\
+	& \textbf{MS organizer and chair}: \emph{Analysis and Discretization of Mixed-Dimensional PDEs}. 
+	\\
+	Jun 21 -- 24 & {Mixed-Dimensional Modeling of Fractured Media: From Functional Analysis to Stable Discretization Methods} 
+	\\
+	& \emph{SIAM Conference on Mathematical and Computational Issues in the Geosciences}, 
+	Online conference. \textbf{Plenary Lecture}. 
+	\\
+	Jun 14 -- 16 & {Robust preconditioners for perturbed saddle-point problems: Application to the four-field Biot equations} 
+	\\
+	& \emph{Coupled Problems 2021}, 
+	Online conference. Oral presentation. 
+	\\
+	Jan 11 -- 15 & {Modelling and Analysis of Poroelasticity in Fractured Media} 
+	\\
+	& \emph{14th World Congress on Computational Mechanics}, 
+	Online conference. Oral presentation. 
+	\\
+\multicolumn{1}{l}{\textbf{2020}} \\
+	Dec 7 -- 12 & {Robust Preconditioners for Perturbed Saddle-point Problems: the Four-field Biot Equations}.
+	\\
+	& \emph{International Conference on Domain Decomposition Methods (DD 26)}, Online conference. Oral presentation. 
+	\\
+	Jun 15 -- 19 & {The Flux-Mortar Method: Ensuring Mass Conservation at each Iteration}. 
+	\\
+	& \emph{Finite Volumes for Complex Applications IX}, 
+	Online conference. Poster presentation. 
+	\\
+\multicolumn{1}{l}{\textbf{2019}} \\
+	Sep 30 -- Oct 04 & {Mixed-Dimensional Functional Analysis: Discretizations and Solvers}. 
+	\\
+	& \emph{European Conference on Numerical Mathematics and Advanced Applications (ENUMATH)}, Egmond aan Zee, the Netherlands. Oral presentation. 
+	\\
+	May 06 -- 10 & {Auxiliary space Preconditioners for Mixed-Dimensional H(div) Problems}. 
+	\\
+	& \emph{Interpore 2019}, Valencia, Spain. Oral presentation.
+	\\
+	Mar 11 -- 14 & {Stable Mixed Finite Elements for Linear Elasticity with Thin Inclusions}. 
+	\\
+	& \emph{SIAM Conference on Mathematical and Computational Issues in the Geosciences}, Houston, USA. Oral presentation \\
+	& \textbf{MS organizer and chair}: \emph{Mixed-dimensional Partial Differential Equations in the Geosciences}. 
+	\\
+\multicolumn{1}{l}{\textbf{2018}} \\
+	Jul 22 -- 27 & {Flow and Mechanics in Fractured Media as Mixed-Dimensional PDEs}. 
+	\\
+	& \emph{13th World Congress on Computational Mechanics}, NY, USA. Oral presentation.
+	\\
+	Jun 11 -- 15 & {Flow and Mechanics in Fractured Media as Mixed-Dimensional PDEs}. 
+	\\
+	& \emph{ECCOMAS: European Conference on Computational Mechanics - European Conference on Computational Fluid Dynamics}, Glasgow, UK. Oral presentation 
+	\\
+	May 14 -- 17 & {Flow and Mechanics in Fractured Media as Mixed-Dimensional PDEs}. 
+	\\
+	& \emph{Interpore 2018}, New Orleans, USA. Oral presentation 
+	\\
+\multicolumn{1}{l}{\textbf{2017}} \\
+	Sep 25 -- 29 & {Mixed-Dimensional Approach to Flows in Fractured, Deformable Media}. 
+	\\
+	& \emph{European Conference on Numerical Mathematics and Advanced Applications (ENUMATH)}, Voss, Norway. Oral presentation. \\
+	& Session chair: \emph{Porous Media}. 
+	\\
+	Sep 11 -- 14 & {Mixed-Dimensional Approach to Flows in Fractured, Deformable Media}. 
+	\\
+	& \emph{SIAM Conference on Mathematical and Computational Issues in the Geosciences}, Erlangen, Germany. Oral presentation. 
+	\\
+	Jun 19 -- 21 & {Conservative Discretization of Mixed-Dimensional, Linear Elasticity}. 
+	\\
+	& \emph{eXtended Discretization MethodS (X-DMS)}, Ume\aa, Sweden. Oral presentation. \\
+	& \textbf{MS organizer and chair}: \emph{Conservative Methods for Lower-Dimensional Embedded Domains}. 
+	\\
+	Jun 12 -- 14 & {Mixed-Dimensional Linear Elasticity with Relaxed Symmetry}. 
+	\\
+	& \emph{The FEniCS 2017 Conference}, Luxembourg, Luxembourg. Oral presentation. \\
+	& \textbf{Awarded best PhD presentation}. 
+	\\
+	Feb 06 -- 10 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{International Conference on Domain Decomposition Methods (DD 24)}, Longyearbyen, Norway. Oral presentation. 
+	\\
+\multicolumn{1}{l}{\textbf{2016}} \\
+	Oct 03 -- 07 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{Advanced Numerical Methods: Recent Developments, Analysis and Applications}, Paris, France. Oral presentation. 
+	\\
+	Aug 01 -- 05 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{Gordon Research Conference on Flow \& Transport in Permeable Media}, Girona, Spain. Poster presentation. 
+	\\
+	Jun 14 -- 17 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{The Mathematics of Finite Elements and Applications}, London, UK. Oral presentation. 
+	\\
+\multicolumn{1}{l}{\textbf{2015}} \\
+	Sep 09 -- 11 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{eXtended Discretization MethodS (X-DMS)}, Ferrara, Italy. Oral presentation. 
+	\\
+	Sep 01 -- 04 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{IMA Conference on Numerical Methods for Simulation}, Oxford, UK. Oral presentation. 
+	\\
+	Jun 29 -- Jul 02 & {Robust Discretization of Flow in Fractured Porous Media}. 
+	\\
+	& \emph{SIAM Conference on Mathematical and Computational Issues in the Geosciences}, Stanford University, USA. Poster presentation. 
+	\\
+	% \phantom{ } \\
+\multicolumn{1}{l}{\textbf{2013}} \\
+	Jun 03 -- 07 & {Use of a Surrogate Model to Optimize Flow through a Turbulent Channel}. 
+	\\
+	& \emph{6th International Conference on Water Resources and Environment Research: Water and Environmental Dynamics (ICWRER)}, Koblenz, Germany. Oral presentation.
+\end{longtable} %\vspace{10pt}
+
+% -------------------------------------------------------------------------
+%                              Training
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Workshop and Seminar Participation} \\[-8pt]
+\hrule
+\begin{longtable}{rp{130mm}}
+\multicolumn{1}{l}{\textbf{2025} \phantom{May 03 ----}} \\
+	Nov 25 -- 26
+			& \emph{Multiphysics and mixed-dimensional modeling and discretizations}. Oslo, Norway \\
+	Oct 30
+			& \emph{MuPSI workshop}. Delft, Netherlands \\
+\multicolumn{1}{l}{\textbf{2024} \phantom{May 03 ----}} \\
+	Sep 18 -- 19
+			& \emph{CSSR: Annual meeting}.
+			Bergen, Norway. \\
+	May 07 -- 08
+			& \emph{CSSR: Partner workshop}.
+			Bergen, Norway. \\
+\multicolumn{1}{l}{\textbf{2023} \phantom{May 03 ----}} \\
+	Jul 05 -- 07
+			& \emph{SuPreNum: Structure Preserving Numerical Methods}.
+			Lausanne, Switzerland. \\
+	Jul 03 -- 05
+			& \emph{INTRuSioN}.
+			Bari, Italy. \textbf{Scientific organizing committee.}\\
+\multicolumn{1}{l}{\textbf{2022} \phantom{May 03 ----}} \\
+	Dec 12 -- 14
+			& \emph{POEMS: Polytopal Element Methods in Mathematics and Engineering}.
+			Milan, Italy. \\
+	Oct 05 -- 07
+			& \emph{Simula's Workshop on Computational Mechanics Models on Domains of Heterogeneous Dimensionality}.
+			Split, Croatia. \\
+	Sep 29 -- 30
+			& \emph{GIMC SIMAI Young 2022 Workshop}.
+			Pavia, Italy. \\
+	May 17 -- 20
+			& \emph{FRAME 2020+2. Fractured media: numerical methods for fluid flow and mechanics}.
+			Turin, Italy. \\
+\multicolumn{1}{l}{\textbf{2019}} \\
+	Nov 27 -- 29
+			& \emph{Kalv\r{a}g Workshop: Analysis and Computation of Coupled Problems}.
+			Kalv\r{a}g, Norway. \\
+	Nov 25
+			& \emph{Workshop flow in live tissue}.
+			Bergen, Norway. \\
+	Mar 19 -- 21
+			& \emph{SFB 1313 Status Seminar}.
+			Blaubeuren, Germany. \\[3pt]
+\multicolumn{1}{l}{\textbf{2018}} \\	
+	Dec 12 -- 14
+			& \emph{SimTech Status Seminar}.
+			Bad Boll, Germany. \\
+	Nov 01 -- 03
+			& \emph{Celebrating 75 Years of Mathematics of Computation}.
+			ICERM, Providence, USA. \\
+	Sep 24 -- 26
+			& \emph{SFB 1313 Doctoral Workshop}.
+			Hechingen, Germany.  \\	
+	Sep 11 -- 15
+			& \emph{$LH^2$ group excursion}.
+			Mont Terri, UNIL Lausanne, ESRF Grenoble, Universit\'e Nice, \\
+			& Politecnico di Milano. \\
+	Aug 26 -- 31 
+			& \emph{Reactive Flows in Deformable, Complex Media}.
+			Oberwolfach, Germany. \\
+	Jun 04 -- 05 
+			& \emph{Data assimilation and ice/crack dynamics workshop}.
+			Edinburgh, UK. \\
+	May 22 -- 25 
+			& \emph{The Computational Mathematics Aspects of Porous Media, and Fluid Flow}. \\
+			& 
+			Leiden, the Netherlands. \\
+	Jan 09 -- 11 
+			& \emph{Workshop on Solvers for Materials with High-Aspect-Ratio Inclusions}.
+			Finse, Norway. \\[3pt]
+\multicolumn{1}{l}{\textbf{2017}} \\
+	Jun 08 -- 09 
+			& \emph{Modeling and Benchmarking of Fractured Porous Media}.
+			Bergen, Norway. \\
+			& \textbf{Local organizing committee} member and moderator of panel discussion. \\
+	May 29 -- 30 
+			& \emph{Qualitative and Numerical Aspects of Mathematical Modelling}.
+			Bergen, Norway. \\
+	May 12 
+			& \emph{NUPUS Day}.
+			Delft, the Netherlands. \\[3pt]
+\multicolumn{1}{l}{\textbf{2016}} \\
+	Mar 07 -- 09
+			& \emph{Biot Equations and a Posteriori Error Estimates}.
+			Voss, Norway. \\[3pt]
+\multicolumn{1}{l}{\textbf{2015}} \\
+	Feb 16 -- 18 
+			& \emph{Robust Discretizations for Elasticity and Poroelasticity}.
+			Finse, Norway. \\
+	Jan 12 -- 16 
+			& \emph{NUPUS Student Tour}.
+			Pennsylvania State University, Princeton University, Tufts University, Massachussetts Institute of Technology. 
+\end{longtable} %\vspace{10pt}
+
+
+
+ % \clearpage
+
+\textbf{\scshape \large Mobility and Collaborative Visits} \\[-8pt]
+\hrule
+\begin{longtable}{llp{120mm}}
+    & 2025/2026 
+	&
+	\textbf{Affiliated researcher},
+	\emph{Mathematical Challenges in Brain Mechanics}, Center of Advanced Study, Oslo, NO. \\
+2025 &
+	Feb 03 -- Feb 04 & 
+	Prof. J. Kraus,
+	University of Duisburg-Essen, Germany. \\
+2024 &
+	Oct 22 -- Oct 25 & 
+	Prof. S. Zahedi,
+	KTH Royal Institute of Technology, Sweden. \\
+2023 &
+	Nov 27 -- Dec 1 & 
+	Prof. R. Hiptmair,
+	ETH Zürich, Switzerland. \\
+2023 &
+	Apr 25 -- Apr 28 & 
+	Prof. I.S. Pop,
+	Hasselt University, Belgium. \\
+2019 &
+	Nov 01 -- Nov 08 & 
+	Prof. X. Hu,
+	Tufts University, Medford, USA. \\
+2018 &
+	Oct 23 -- Nov 05 & 
+	Prof. X. Hu,
+	Tufts University, Medford, USA. \\
+2016 &
+	Sep 05 -- Dec 16 & 
+	\textbf{Academic Quarter on Numerical Methods for PDEs}, \\
+& & 
+	Institut Henri Poincar\'e, France. \\
+2015 &
+	Oct 26 -- Dec 22 & 
+	Prof. I. Yotov,
+	University of Pittsburgh, USA. \\
+2015 &
+	Jun 15 -- Jun 19 & 
+	Prof. F.J. Gaspar,
+	University of Zaragoza, Spain. \\
+2014 &
+	Oct 27 -- Oct 31 & 
+	Prof. M. Bause,
+	Helmut Schmidt Universität, Hamburg, Germany. \\
+2012 &
+	Sep 04 -- Dec 01 & 
+	Prof. K. Ponnambalam,
+	University of Waterloo, Canada.  \\
+\end{longtable}
+
+
+% \clearpage
+
+% -------------------------------------------------------------------------
+%                          Peer Review
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Scientific Community} \\[-8pt]
+\hrule %\vspace{8pt}
+\begin{itemize}
+	\setlength\itemsep{0em}
+	\item Member of the \textbf{Scientific organizing committee} for the SIAM Conference on Mathematical and Computational Issues in the Geosciences (GS23).
+	\item Member of \emph{Interpore}, the International Society for Porous Media.
+	\item Referee for international journals in numerical analysis and mathematical modeling:
+\emph{SIAM Journal on Numerical Analysis},
+\emph{SIAM Journal on Scientific Computing},
+\emph{ESAIM: Mathematical Modelling and Numerical Analysis}, 
+\emph{Journal of Computational and Applied Mathematics}, 
+\emph{Computational Geosciences}, 
+\emph{Water Resources Research}, and 
+\emph{International Journal on Geomathematics}.
+\end{itemize}
+\vspace{10pt}
+
+% \clearpage
+% -------------------------------------------------------------------------
+%                          Software Competencies
+% -------------------------------------------------------------------------
+\textbf{\scshape \large Software Competencies} \\[-8pt]
+\hrule \vspace{10pt}
+
+\begin{tabular}{lp{110mm}}
+	Open-source software projects 	& Core developer of \href{https://github.com/compgeo-mox/pygeon}{\emph{PyGeoN: a Python package for Geo-Numerics}} \\
+	& Contributor to \href{https://github.com/pmgbergen/porepy/tree/develop/src/porepy}{\emph{PorePy: a Simulation Tool for Fractured and Deformable Porous Media written in Python}} \\
+	& Proficient user of \emph{FEniCS} \\% Office Suites				&  \\
+	Programming languages		& Python, Julia, Matlab
+	% \\
+	% Typesetting software		& Microsoft Office, LaTeX 
+\end{tabular} \\[10pt]
+% -------------------------------------------------------------------------
+%                         Language Proficiencies
+% -------------------------------------------------------------------------
+
+% \clearpage
+
+\textbf{\scshape \large Language Proficiencies} \\[-8pt]
+\hrule \vspace{8pt}
+
+\begin{tabular}{ll}
+	English: & Fluent \emph{(TOEFL-score: 114/120)}\\
+	Dutch: & Native language \\
+	German: & Basic communication skills \\
+	French: & Basic communication skills \\
+	Norwegian \& Swedish: & Novice
+\end{tabular} \\[10pt]
+
+% -------------------------------------------------------------------------
+%                          Personal Interests
+% -------------------------------------------------------------------------
+%\textbf{\scshape \large Personal Interests} \\[-8pt]
+%\hrule \vspace{8pt}
+% \vspace{10pt}
+
+% -------------------------------------------------------------------------
+%                         Character References
+% -------------------------------------------------------------------------
+% % \clearpage
+% \textbf{\scshape \large References} \\[-8pt]
+% \hrule \vspace{8pt}
+
+% \begin{longtable}{llp{125mm}}
+% 	Prof. Jan M. Nordbotten 
+% 	& Affiliation:		& Department of Mathematics, \\
+% 	& 					& University of Bergen, \\
+% 	&					& Bergen, Norway. \\
+% 	& Phone:			& +47 909 65 990 \\
+% 	& Email: 			& Jan.Nordbotten@uib.no \\
+% 	& Relation:			& Main advisor PhD. \\[8pt]
+% 	%
+% 	Prof. Ivan Yotov 
+% 	& Affiliation:		& Department of Mathematics, \\
+% 	& 					& University of Pittsburgh, \\
+% 	&					& Pittsburgh, PA, USA. \\
+% 	& Phone: 			& +1 412 624 8338 \\
+% 	& Email: 			& Yotov@math.pitt.edu \\
+% 	& Relation:			& Collaborator. \\[8pt]
+% 	%
+% 	Prof. Rainer Helmig
+% 	& Affiliation:		& Institute for Modelling Hydraulic and Environmental Systems, \\
+% 	& 					& University of Stuttgart, \\
+% 	&					& Stuttgart, Germany. \\
+% 	& Phone: 			& +49 711 685-64741 \\
+% 	& Email: 			& Rainer.Helmig@iws.uni-stuttgart.de \\
+% 	& Relation:			& Collaborator. \\[8pt]
+% 	%
+% 	Prof. Inga Berre
+% 	& Affiliation:		& Department of Mathematics, \\
+% 	& 					& University of Bergen, \\
+% 	&					& Bergen, Norway. \\
+% 	& Phone:			& +47 555 82 856 \\
+% 	& Email: 			& Inga.Berre@uib.no \\
+% 	& Relation:			& Co-advisor PhD. \\[8pt]
+% 	%
+% 	Prof. Fred J. Vermolen
+% 	& Affiliation:		& Research group Computational mathematics, \\
+% 	& 					& Hasselt University, \\
+% 	&					& Diepenbeek, Belgium. \\
+% 	& Phone: 			& +32 112 68 205 \\
+% 	& Email: 			& Fred.Vermolen@uhasselt.be \\
+% 	& Relation:			& Advisor MSc thesis. \\[8pt]
+% 	% %
+% 	% Dr. Sarah E. Gasda
+% 	% & Affiliation:		& Uni Research CIPR, \\
+% 	% &					& Bergen, Norway. \\
+% 	% & Phone: 			& +47 555 83 394 \\
+% 	% & Email: 			& Sarah.Gasda@uni.no \\
+% 	% & Relation:			& Project leader PhD. \\[8pt]
+% \end{longtable}
+
+\end{document}

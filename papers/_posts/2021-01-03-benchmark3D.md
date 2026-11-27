@@ -8,7 +8,7 @@ tags:
     - benchmarks
     - mixed-dimensional
 doi: 10.1016/j.advwatres.2020.103759
-arxiv: 2002.07005
+arxiv: "2002.07005"
 open_access: false
 related_papers:
   - slug: benchmark2D

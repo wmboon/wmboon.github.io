@@ -11,7 +11,7 @@ tags:
     - spanning trees
     - weak symmetry
 doi: 10.1016/j.cma.2025.117759
-arxiv: 2410.06975
+arxiv: "2410.06975"
 open_access: true
 related_papers:
   - slug: ConservativeML

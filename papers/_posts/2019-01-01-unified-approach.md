@@ -7,7 +7,7 @@ journal: Computational Geosciences 23(1), 225-237
 tags: 
     - mixed-dimensional
 doi: 10.1007/s10596-018-9778-9
-arxiv: 1802.05961
+arxiv: "1802.05961"
 open_access: true
 related_papers:
   - slug: robust-discretization

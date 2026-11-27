@@ -8,7 +8,7 @@ tags:
     - mixed-dimensional
     - differential complexes
 doi: 10.1007/s10231-020-01013-1
-arxiv: 1710.00556
+arxiv: "1710.00556"
 open_access: true
 related_papers:
   - slug: MD-poromechanics

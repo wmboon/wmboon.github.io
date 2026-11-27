@@ -9,7 +9,7 @@ authors: W.M. Boon, R. Hiptmair, W. Tonnon, E. Zampa
 journal: 
 tags: 
     - Stokes
-arxiv: 2407.13353
+arxiv: "2407.13353"
 related_papers:
   - slug: StokesHCurlNoSlip
     note: "the companion study on no-slip conditions."

@@ -1,7 +1,7 @@
 # Talks and workshops (source for the Talks page, and later for the CV).
 # Newest first. Fields: start (YYYY-MM-DD), end (optional; omit for a one-day event),
 # title (optional, talk title), event, location ("City (CC)", ISO country code), type (optional; omit for an oral
-# presentation, otherwise e.g. Poster presentation, Keynote presentation, Plenary lecture),
+# presentation, otherwise e.g. Poster presentation, Keynote presentation, Plenary lecture), inline_note (optional, short note after the location),
 # notes (optional list; **bold** and *italic* allowed). Year and date text are generated.
 
 conferences:
@@ -165,8 +165,7 @@ conferences:
     title: "Mixed-dimensional linear elasticity with relaxed symmetry"
     event: "The FEniCS Conference"
     location: "Luxembourg (LU)"
-    notes:
-      - "**Awarded best PhD presentation**"
+    inline_note: "**Awarded best PhD presentation**"
   - start: 2017-02-06
     end: 2017-02-10
     title: "Robust discretization of flow in fractured porous media"
@@ -265,8 +264,7 @@ workshops:
     end: 2023-07-05
     event: "INTRuSioN"
     location: "Bari (IT)"
-    notes:
-      - "**Scientific organizing committee**"
+    inline_note: "**Scientific organizing committee**"
   - start: 2022-12-12
     end: 2022-12-14
     event: "POEMS: Polytopal Element Methods in Mathematics and Engineering"

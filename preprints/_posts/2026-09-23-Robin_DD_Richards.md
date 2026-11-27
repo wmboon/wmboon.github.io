@@ -9,7 +9,7 @@ journal:
 tags: 
     - domain decomposition
     - water table
-arxiv: 2609.26478
+arxiv: "2609.26478"
 related_papers:
   - slug: efficientwatertable
     note: "water table evolution modeling."

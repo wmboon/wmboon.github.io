@@ -8,7 +8,7 @@ tags:
     - TPSA
     - Cosserat
 doi: 10.3997/2214-4609.202437014
-arxiv: 2409.13273
+arxiv: "2409.13273"
 open_access: false
 related_papers:
   - slug: MFEMCosserat

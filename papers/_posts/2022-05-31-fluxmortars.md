@@ -7,7 +7,7 @@ journal: SIAM Journal on Numerical Analysis 60(3), 1193-1225
 tags: 
     - mortar methods
 doi: 10.1137/20M1361407
-arxiv: 2008.09372
+arxiv: "2008.09372"
 open_access: false
 related_papers:
   - slug: mortar_MPFA

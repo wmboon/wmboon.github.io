@@ -10,7 +10,7 @@ tags:
     - Stokes-Darcy
     - preconditioners
 doi: 10.1137/25M1724821
-arxiv: 2501.06369
+arxiv: "2501.06369"
 open_access: false
 related_papers:
   - slug: preconditioning-SD

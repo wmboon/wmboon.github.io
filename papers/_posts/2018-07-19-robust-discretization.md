@@ -8,7 +8,7 @@ tags:
     - mortar methods
     - mixed-dimensional
 doi: 10.1137/17M1139102
-arxiv: 1601.06977
+arxiv: "1601.06977"
 open_access: false
 related_papers:
   - slug: unified-approach

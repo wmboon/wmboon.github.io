@@ -188,7 +188,7 @@ def front_matter(meta):
     if meta.get("doi"):
         lines.append(f"doi: {meta['doi']}")
     if meta.get("arxiv"):
-        lines.append(f"arxiv: {meta['arxiv']}")
+        lines.append(f"arxiv: {q(meta['arxiv'])}")
     if meta.get("doi"):
         oa = meta.get("open_access")
         lines.append(f"open_access: {'true' if oa else 'false'}" + ("" if oa is not None else "  # TODO: check"))

@@ -12,7 +12,7 @@ tags:
     - MiDiROM
     - spanning trees
 doi: 10.1002/nme.70188
-arxiv: 2311.14554
+arxiv: "2311.14554"
 open_access: false
 related_papers:
   - slug: ML_elasticity

@@ -8,7 +8,7 @@ tags:
     - benchmarks
     - mixed-dimensional
 doi: 10.1016/j.advwatres.2017.10.036
-arxiv: 1701.01496
+arxiv: "1701.01496"
 open_access: false
 related_papers:
   - slug: benchmark3D

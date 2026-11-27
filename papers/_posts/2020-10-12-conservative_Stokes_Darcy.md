@@ -8,7 +8,7 @@ tags:
     - mortar methods
     - Stokes-Darcy
 doi: 10.1051/m2an/2020035
-arxiv: 2209.13421
+arxiv: "2209.13421"
 open_access: false
 related_papers:
   - slug: fluxmortars

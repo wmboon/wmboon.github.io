@@ -1,0 +1,193 @@
+# CV sections that are not on the website elsewhere (read by _cv/cv.typ).
+# Papers come from the paper posts, talks from _data/talks.yml.
+# Dates: "YYYY-MM" (or "YYYY"). A period has start and end; omit end for an ongoing one
+# ("since Mar 2026"). A single moment has date instead. The CV formats them.
+# Text fields may use **bold** and *italic*.
+
+name: "Wietse M. Boon"
+position: "Junior Professor"
+affiliation: "University of Duisburg-Essen"
+orcid: "0000-0003-4080-2369"
+website: "wmboon.github.io"
+
+research_interests: >-
+  My main research interests lie in the field of numerical methods for solving differential
+  equations related to fluid and solid mechanics in geoscience applications. My focus has been
+  on the analysis and discretization of coupled partial differential equations defined on
+  domains of heterogeneous dimensionality. Such systems typically arise whenever thin inclusions
+  are embedded in the domain, e.g. in modeling fracture flow or mechanics of composite materials.
+  Prominent topics in my work include structure-preserving discretization methods such as
+  (mixed) finite elements, the underlying exterior calculus framework, and parameter-robust
+  solving techniques for coupled problems relevant to subsurface applications such as geothermal
+  energy storage and CO₂ sequestration.
+
+work:
+  - start: "2026-03"
+    role: "Tenure Track Professor"
+    topic: "Numerical Mathematics and Scientific Computing"
+    place: "University of Duisburg-Essen (DE), Faculty of Mathematics"
+  - start: "2024-04"
+    end: "2025-12"
+    role: "Senior Researcher"
+    topic: "Energy and Technology Division"
+    place: "NORCE Research (NO)"
+  - start: "2022-01"
+    end: "2024-01"
+    role: "Marie Skłodowska-Curie Action Individual Fellowship"
+    topic: "MiDiROM: Deep learning enhanced numerical simulations of mixed-dimensional models for subsurface flow"
+    place: "Politecnico di Milano (IT), Department of Mathematics"
+  - start: "2019-10"
+    end: "2021-10"
+    role: "Dahlquist Research Fellow"
+    topic: "Mixed-dimensional poromechanical models of fractured porous media"
+    place: "KTH Royal Institute of Technology (SE), Department of Mathematics"
+  - start: "2018-04"
+    end: "2019-07"
+    role: "Postdoctoral Researcher"
+    topic: "Efficient iterative solution methods for coupled free- and porous-medium flow problems"
+    place: "University of Stuttgart (DE), Institute for Modelling Hydraulic and Environmental Systems"
+  - start: "2014-09"
+    end: "2018-02"
+    role: "Doctoral Research Fellow in Applied and Computational Mathematics"
+    place: "University of Bergen (NO), Department of Mathematics"
+
+recognition:
+  - date: "2021-06"
+    title: "SIAM Activity Group on Geosciences Early Career Prize"
+    url: "https://sinews.siam.org/Details-Page/june-2021-prize-spotlight"
+    citation: "“For novel and significant contributions to the challenging problem of mathematical and computational modeling of mixed-dimensional systems, such as fractured porous media.”"
+
+education:
+  - date: "2018-06"
+    degree: "Philosophiae Doctor"
+    place: "University of Bergen (NO), Department of Mathematics"
+    thesis: "Conforming Discretizations of Mixed-Dimensional Partial Differential Equations"
+    thesis_url: "https://bora.uib.no/bora-xmlui/handle/1956/18159"
+    supervisors: "Prof. J.M. Nordbotten, Prof. I. Berre, and Dr. S.E. Gasda"
+  - date: "2014-06"
+    degree: "Master of Science in Applied Mathematics"
+    place: "Delft University of Technology (NL)"
+    major: "Computational Science and Engineering"
+    thesis: "Incorporation of Contracture Formation during Dermal Wound Healing"
+    thesis_url: "https://repository.tudelft.nl/islandora/object/uuid%3Afd95b7e1-5509-455b-9bca-febbafba72a0"
+    supervisors: "Dr. ir. F.J. Vermolen"
+
+# Citation metrics: update by hand.
+metrics:
+  - name: "Google Scholar"
+    url: "https://scholar.google.com/citations?user=L1kfNQ0AAAAJ&hl=en"
+    text: "h-index: 14, citations: 1100"
+  - name: "Scopus"
+    url: "https://www.scopus.com/authid/detail.uri?authorId=57076076600"
+    text: "h-index: 11, citations: 750"
+
+grants:
+  - start: "2022-01"
+    end: "2024-01"
+    title: "Marie Skłodowska-Curie Action Individual Fellowship"
+    url: "https://alumni.polimi.it/en/2021/06/14/giovani-ricercatori-al-poli-girone-eccellenza-puntata-3/"
+    details:
+      - "*MiDiROM: Deep learning enhanced numerical simulations of mixed-dimensional models for subsurface flow*"
+      - "€170,000. Proposal evaluation score by the European Commission: 96.80%."
+  - start: "2019-10"
+    end: "2021-10"
+    title: "Dahlquist Research Fellowship"
+    url: "https://www.kth.se/math/old/the-dahlquist-resear/recipients-1.856787"
+  - start: "2019-01"
+    end: "2020-05"
+    title: "SFB 1313 internal research project"
+    details:
+      - "*Efficient iterative solution methods for coupled free-flow and porous-medium flow problems*"
+  - date: "2017-03"
+    title: "Akademia Mobility Fund, NOK 13,500"
+  - date: "2016-10"
+    title: "Meltzer Project Grant, NOK 22,000"
+  - date: "2015-12"
+    title: "Akademia Mobility Fund, NOK 25,000"
+  - start: "2014-09"
+    end: "2018-02"
+    title: "Research Fellowship in Computational and Applied Mathematics"
+    details:
+      - "Project: *PROTECT*"
+
+teaching:
+  - start: "2026-04"
+    text: "Supervisor of P. Biesen, MSc thesis."
+  - start: "2026-04"
+    end: "2026-07"
+    text: "Lecturer of the course *Mixed Finite Element Methods*."
+  - start: "2025-02"
+    end: "2028-02"
+    text: "Co-supervisor of Å. van Brussel Synnevåg, PhD thesis."
+  - start: "2024-10"
+    end: "2025-03"
+    text: "Co-supervisor of C. Tello Fachin, MSc thesis: *Nitsche-based enforcement of Dirichlet boundary conditions for the Hodge Laplacian*."
+  - start: "2023-09"
+    end: "2023-12"
+    text: "Co-supervisor of F.L. Facchinetti, MSc thesis: *Numerical simulations of the water table in a Darcy-Richards system*."
+  - start: "2022-09"
+    end: "2022-12"
+    text: "Lab responsible for the course *Advanced Numerical Methods* for MSc students in Energy Engineering at Politecnico di Milano."
+  - start: "2019-04"
+    end: "2019-08"
+    text: "Lecturer of the course *Modelling of Hydrosystems* for MSc students in Computational Mechanics of Materials and Structures at the University of Stuttgart."
+  - start: "2016-02"
+    end: "2016-11"
+    text: "Co-supervisor of I. Stefansson, MSc thesis: *A Comparison of Two Numerical Models for Flow in Fractured Porous Media and the Impact of Fracture Intersection Cell Removal*."
+
+visits:
+  - start: "2025"
+    end: "2026"
+    text: "**Affiliated researcher**, *Mathematical Challenges in Brain Mechanics*, Centre for Advanced Study, Oslo (NO)"
+  - date: "2025-02"
+    text: "Prof. J. Kraus, University of Duisburg-Essen (DE)"
+  - date: "2024-10"
+    text: "Prof. S. Zahedi, KTH Royal Institute of Technology (SE)"
+  - date: "2023-11"
+    text: "Prof. R. Hiptmair, ETH Zürich (CH)"
+  - date: "2023-04"
+    text: "Prof. I.S. Pop, Hasselt University (BE)"
+  - date: "2019-11"
+    text: "Prof. X. Hu, Tufts University (US)"
+  - date: "2018-10"
+    text: "Prof. X. Hu, Tufts University (US)"
+  - start: "2016-09"
+    end: "2016-12"
+    text: "**Academic Quarter on Numerical Methods for PDEs**, Institut Henri Poincaré (FR)"
+  - start: "2015-10"
+    end: "2015-12"
+    text: "Prof. I. Yotov, University of Pittsburgh (US)"
+  - date: "2015-06"
+    text: "Prof. F.J. Gaspar, University of Zaragoza (ES)"
+  - date: "2014-10"
+    text: "Prof. M. Bause, Helmut Schmidt University, Hamburg (DE)"
+  - start: "2012-09"
+    end: "2012-12"
+    text: "Prof. K. Ponnambalam, University of Waterloo (CA)"
+
+community:
+  - "Member of the **scientific organizing committee** of the SIAM Conference on Mathematical and Computational Issues in the Geosciences (GS23)."
+  - "Member of *InterPore*, the International Society for Porous Media."
+  - "Referee for *SIAM Journal on Numerical Analysis*, *SIAM Journal on Scientific Computing*, *ESAIM: Mathematical Modelling and Numerical Analysis*, *Journal of Computational and Applied Mathematics*, *Computational Geosciences*, *Water Resources Research*, and *International Journal on Geomathematics*."
+
+software:
+  - label: "Open-source software"
+    items:
+      - "Core developer of [*PyGeoN*: a Python package for Geo-Numerics](https://github.com/compgeo-mox/pygeon)"
+      - "Contributor to [*PorePy*: a simulation tool for fractured and deformable porous media](https://github.com/pmgbergen/porepy)"
+      - "Proficient user of *FEniCS*"
+  - label: "Programming"
+    items:
+      - "Python, Julia, Matlab"
+
+languages:
+  - language: "Dutch"
+    level: "Native"
+  - language: "English"
+    level: "Fluent *(TOEFL score: 114/120)*"
+  - language: "German"
+    level: "Basic communication skills"
+  - language: "French"
+    level: "Basic communication skills"
+  - language: "Norwegian & Swedish"
+    level: "Novice"

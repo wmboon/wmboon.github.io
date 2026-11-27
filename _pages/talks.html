@@ -18,7 +18,7 @@ permalink: /talks/
     <span class="talks__dates">{% include talk-dates.html talk=t %}</span>
     <div class="talks__body">
     {% if t.title %}<span class="talks__title">{{ t.title }}</span><br>{% endif %}
-    <em>{{ t.event }}</em>, {{ t.location }}.{% if t.type %} <strong>{{ t.type }}</strong>.{% endif %}
+    <em>{{ t.event }}</em>, {{ t.location }}.{% if t.type %} <strong>{{ t.type }}</strong>.{% endif %}{% if t.inline_note %} {{ t.inline_note | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endif %}
     {%- for n in t.notes %}<br>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endfor %}
     </div>
   </li>
@@ -35,7 +35,7 @@ permalink: /talks/
   <li>
     <span class="talks__dates">{% include talk-dates.html talk=t %}</span>
     <div class="talks__body">
-    <em>{{ t.event }}</em>, {{ t.location }}.
+    <em>{{ t.event }}</em>, {{ t.location }}.{% if t.inline_note %} {{ t.inline_note | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endif %}
     {%- for n in t.notes %}<br>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endfor %}
     </div>
   </li>
