@@ -58,8 +58,10 @@ $success-color: #81c995;
     }
 
     .talks__dates {
-      flex: 0 0 8.5em;
-      font-weight: bold;
+      flex: 0 0 7.5em;
+      font-size: 0.85em;
+      padding-top: 0.15em;
+      color: mix($text-color, $background-color, 65%);
     }
 
     @media (max-width: 600px) {
