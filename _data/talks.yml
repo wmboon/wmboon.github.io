@@ -34,7 +34,7 @@ conferences:
   - start: 2024-01-15
     end: 2024-01-19
     title: "Nodal auxiliary space preconditioners for mixed virtual element methods"
-    event: "Chilean Workshop on Numerical Analysis of Partial Differential Equations"
+    event: "WONAPDE: Chilean Workshop on Numerical Analysis of Partial Differential Equations"
     location: "Concepción (CL)"
   - start: 2023-08-20
     end: 2023-08-25
@@ -56,7 +56,7 @@ conferences:
   - start: 2023-05-22
     end: 2023-05-25
     title: "Modeling contraction in linearly elastic tissue using point sources"
-    event: "Interpore"
+    event: "InterPore: Annual Meeting of the International Society for Porous Media"
     location: "Edinburgh (UK)"
   - start: 2023-02-26
     end: 2023-03-03
@@ -117,7 +117,7 @@ conferences:
   - start: 2019-05-06
     end: 2019-05-10
     title: "Auxiliary space preconditioners for mixed-dimensional H(div) problems"
-    event: "Interpore"
+    event: "InterPore: Annual Meeting of the International Society for Porous Media"
     location: "Valencia (ES)"
   - start: 2019-03-11
     end: 2019-03-14
@@ -139,7 +139,7 @@ conferences:
   - start: 2018-05-14
     end: 2018-05-17
     title: "Flow and mechanics in fractured media as mixed-dimensional PDEs"
-    event: "Interpore"
+    event: "InterPore: Annual Meeting of the International Society for Porous Media"
     location: "New Orleans (US)"
   - start: 2017-09-25
     end: 2017-09-29
@@ -163,7 +163,7 @@ conferences:
   - start: 2017-06-12
     end: 2017-06-14
     title: "Mixed-dimensional linear elasticity with relaxed symmetry"
-    event: "The FEniCS Conference"
+    event: "FEniCS Conference"
     location: "Luxembourg (LU)"
     inline_note: "**Awarded best PhD presentation**"
   - start: 2017-02-06
@@ -179,7 +179,7 @@ conferences:
   - start: 2016-08-01
     end: 2016-08-05
     title: "Robust discretization of flow in fractured porous media"
-    event: "Gordon Research Conference on Flow & Transport in Permeable Media"
+    event: "GRC: Gordon Research Conference on Flow and Transport in Permeable Media"
     location: "Girona (ES)"
     type: "Poster"
   - start: 2016-06-14
@@ -248,6 +248,9 @@ workshops:
   - start: 2025-05-12
     event: "MuPSI Workshop"
     location: "Bergen (NO)"
+  - start: 2024-10-24
+    event: "Numerical Analysis Seminar"
+    location: "KTH Royal Institute of Technology (SE)"
   - start: 2024-09-18
     end: 2024-09-19
     event: "CSSR: Annual Meeting"
@@ -281,6 +284,9 @@ workshops:
     end: 2022-05-20
     event: "FRAME 2020+2: Fractured Media: Numerical Methods for Fluid Flow and Mechanics"
     location: "Turin (IT)"
+  - start: 2021-04-23
+    event: "MMHM Seminar"
+    location: "University of Nottingham (UK), online"
   - start: 2019-11-27
     end: 2019-11-29
     event: "Kalvåg Workshop: Analysis and Computation of Coupled Problems"
@@ -288,6 +294,12 @@ workshops:
   - start: 2019-11-25
     event: "Workshop on Flow in Live Tissue"
     location: "Bergen (NO)"
+  - start: 2019-07-11
+    event: "Department Seminar"
+    location: "Friedrich-Alexander-Universität Erlangen-Nürnberg (DE)"
+  - start: 2019-07-10
+    event: "Department Seminar"
+    location: "TU Chemnitz (DE)"
   - start: 2019-03-19
     end: 2019-03-21
     event: "SFB 1313 Status Seminar"
@@ -307,7 +319,7 @@ workshops:
   - start: 2018-09-11
     end: 2018-09-15
     event: "LH² Group Excursion"
-    location: "Mont Terri (CH), Lausanne (CH), Grenoble (FR), Nice (FR), Milan (IT)"
+    location: "Mont Terri (CH), UNIL Lausanne (CH), ESRF Grenoble (FR), Université Nice (FR), Politecnico di Milano (IT)"
   - start: 2018-08-26
     end: 2018-08-31
     event: "Reactive Flows in Deformable, Complex Media"
@@ -348,4 +360,4 @@ workshops:
   - start: 2015-01-12
     end: 2015-01-16
     event: "NUPUS Student Tour"
-    location: "State College, Princeton, Medford, Cambridge (US)"
+    location: "Pennsylvania State University, Princeton University, Tufts University, Massachusetts Institute of Technology (US)"
