@@ -1,6 +1,8 @@
 main:
   - title: "Papers"
     url: /papers/
+  - title: "Talks"
+    url: /talks/
   - title: "Projects"
     url: /projects/
   - title: "News"

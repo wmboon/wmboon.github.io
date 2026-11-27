@@ -1,0 +1,13 @@
+{%- comment -%}
+  Formats the dates of a talk from its start and (optional) end date:
+  "16 Mar", "3–7 Jun", "26 Feb – 3 Mar". Usage: {% include talk-dates.html talk=t %}
+{%- endcomment -%}
+{%- assign s = include.talk.start -%}
+{%- assign e = include.talk.end -%}
+{%- if e == nil or e == s -%}
+{{ s | date: "%-d %b" }}
+{%- else -%}
+{%- assign sm = s | date: "%m" -%}{%- assign em = e | date: "%m" -%}
+{%- if sm == em -%}{{ s | date: "%-d" }}–{{ e | date: "%-d %b" }}
+{%- else -%}{{ s | date: "%-d %b" }} – {{ e | date: "%-d %b" }}{%- endif -%}
+{%- endif -%}

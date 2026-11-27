@@ -1,0 +1,353 @@
+# Talks and workshops (source for the Talks page, and later for the CV).
+# Newest first. Fields: start (YYYY-MM-DD), end (optional; omit for a one-day event),
+# title (optional, talk title), event, location ("City (CC)", ISO country code), type (optional; omit for an oral
+# presentation, otherwise e.g. Poster presentation, Keynote presentation, Plenary lecture),
+# notes (optional list; **bold** and *italic* allowed). Year and date text are generated.
+
+conferences:
+  - start: 2026-03-16
+    end: 2026-03-20
+    title: "Solvers for mixed finite element methods based on spanning trees"
+    event: "GAMM Annual Meeting"
+    location: "Stuttgart (DE)"
+    type: "Keynote presentation"
+    notes:
+      - "In the Young Researchers Minisymposium"
+  - start: 2025-11-25
+    end: 2025-11-26
+    title: "Solvers for mixed finite element problems based on spanning trees"
+    event: "Multiphysics and Mixed-Dimensional Modeling and Discretizations"
+    location: "Oslo (NO)"
+  - start: 2025-05-25
+    end: 2025-05-28
+    title: "Solvers for mixed finite element methods based on spanning trees"
+    event: "COUPLED: International Conference on Computational Methods for Coupled Problems in Science and Engineering"
+    location: "Villasimius (IT)"
+    notes:
+      - "Minisymposium organizer: *Efficient solvers for coupled flow and deformation in porous media*"
+  - start: 2024-06-03
+    end: 2024-06-07
+    title: "Solution techniques for poroelasticity that preserve linear and angular momentum"
+    event: "ECCOMAS: European Congress on Computational Methods in Applied Sciences and Engineering"
+    location: "Lisbon (PT)"
+    type: "Keynote presentation"
+  - start: 2024-01-15
+    end: 2024-01-19
+    title: "Nodal auxiliary space preconditioners for mixed virtual element methods"
+    event: "Chilean Workshop on Numerical Analysis of Partial Differential Equations"
+    location: "Concepción (CL)"
+  - start: 2023-08-20
+    end: 2023-08-25
+    title: "Multipoint mixed finite elements for Stokes flow and Biot poroelasticity using rotation-based formulations"
+    event: "ICIAM: International Congress on Industrial and Applied Mathematics"
+    location: "Tokyo (JP)"
+    notes:
+      - "Minisymposium organizer: *Robust formulations for coupled multiphysics problems*"
+  - start: 2023-06-19
+    end: 2023-06-22
+    title: "A domain decomposition method for the vorticity-velocity-pressure formulation of Stokes flow"
+    event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
+    location: "Bergen (NO)"
+  - start: 2023-06-04
+    end: 2023-06-07
+    title: "Ensuring local mass conservation in reduced order models by using exact discrete complexes"
+    event: "COUPLED: International Conference on Computational Methods for Coupled Problems in Science and Engineering"
+    location: "Chania (GR)"
+  - start: 2023-05-22
+    end: 2023-05-25
+    title: "Modeling contraction in linearly elastic tissue using point sources"
+    event: "Interpore"
+    location: "Edinburgh (UK)"
+  - start: 2023-02-26
+    end: 2023-03-03
+    title: "A solution technique for Darcy flow in fractured porous media that ensures local mass conservation"
+    event: "SIAM CSE: SIAM Conference on Computational Science and Engineering"
+    location: "Amsterdam (NL)"
+  - start: 2022-06-19
+    end: 2022-06-23
+    title: "Forming a well-posed model for poroelasticity in the presence of fractures"
+    event: "CMWR: Computational Methods in Water Resources"
+    location: "Gdansk (PL)"
+    notes:
+      - "Minisymposium organizer: *Multiphysics and domain decomposition methods*"
+  - start: 2022-06-06
+    end: 2022-06-09
+    title: "A solution technique for Darcy flow systems ensuring local mass conservation"
+    event: "ECCOMAS: European Congress on Computational Methods in Applied Sciences and Engineering"
+    location: "Oslo (NO)"
+  - start: 2021-07-07
+    end: 2021-07-09
+    title: "Modelling and analysis of poroelasticity in fractured media"
+    event: "ECCOMAS: Young Investigators Conference"
+    location: "Online"
+    notes:
+      - "Minisymposium organizer: *Analysis and discretization of mixed-dimensional PDEs*"
+  - start: 2021-06-21
+    end: 2021-06-24
+    title: "Mixed-dimensional modeling of fractured media: from functional analysis to stable discretization methods"
+    event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
+    location: "Online"
+    type: "Plenary lecture"
+  - start: 2021-06-14
+    end: 2021-06-16
+    title: "Robust preconditioners for perturbed saddle-point problems: application to the four-field Biot equations"
+    event: "COUPLED: International Conference on Computational Methods for Coupled Problems in Science and Engineering"
+    location: "Online"
+  - start: 2021-01-11
+    end: 2021-01-15
+    title: "Modelling and analysis of poroelasticity in fractured media"
+    event: "WCCM: World Congress on Computational Mechanics"
+    location: "Online"
+  - start: 2020-12-07
+    end: 2020-12-12
+    title: "Robust preconditioners for perturbed saddle-point problems: the four-field Biot equations"
+    event: "DD: International Conference on Domain Decomposition Methods"
+    location: "Online"
+  - start: 2020-06-15
+    end: 2020-06-19
+    title: "The flux-mortar method: ensuring mass conservation at each iteration"
+    event: "FVCA: Finite Volumes for Complex Applications"
+    location: "Online"
+    type: "Poster"
+  - start: 2019-09-30
+    end: 2019-10-04
+    title: "Mixed-dimensional functional analysis: discretizations and solvers"
+    event: "ENUMATH: European Conference on Numerical Mathematics and Advanced Applications"
+    location: "Egmond aan Zee (NL)"
+  - start: 2019-05-06
+    end: 2019-05-10
+    title: "Auxiliary space preconditioners for mixed-dimensional H(div) problems"
+    event: "Interpore"
+    location: "Valencia (ES)"
+  - start: 2019-03-11
+    end: 2019-03-14
+    title: "Stable mixed finite elements for linear elasticity with thin inclusions"
+    event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
+    location: "Houston (US)"
+    notes:
+      - "Minisymposium organizer: *Mixed-dimensional partial differential equations in the geosciences*"
+  - start: 2018-07-22
+    end: 2018-07-27
+    title: "Flow and mechanics in fractured media as mixed-dimensional PDEs"
+    event: "WCCM: World Congress on Computational Mechanics"
+    location: "New York (US)"
+  - start: 2018-06-11
+    end: 2018-06-15
+    title: "Flow and mechanics in fractured media as mixed-dimensional PDEs"
+    event: "ECCOMAS – ECFD"
+    location: "Glasgow (UK)"
+  - start: 2018-05-14
+    end: 2018-05-17
+    title: "Flow and mechanics in fractured media as mixed-dimensional PDEs"
+    event: "Interpore"
+    location: "New Orleans (US)"
+  - start: 2017-09-25
+    end: 2017-09-29
+    title: "Mixed-dimensional approach to flows in fractured, deformable media"
+    event: "ENUMATH: European Conference on Numerical Mathematics and Advanced Applications"
+    location: "Voss (NO)"
+    notes:
+      - "Session chair: *Porous media*"
+  - start: 2017-09-11
+    end: 2017-09-14
+    title: "Mixed-dimensional approach to flows in fractured, deformable media"
+    event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
+    location: "Erlangen (DE)"
+  - start: 2017-06-19
+    end: 2017-06-21
+    title: "Conservative discretization of mixed-dimensional, linear elasticity"
+    event: "X-DMS: eXtended Discretization MethodS"
+    location: "Umeå (SE)"
+    notes:
+      - "Minisymposium organizer: *Conservative methods for lower-dimensional embedded domains*"
+  - start: 2017-06-12
+    end: 2017-06-14
+    title: "Mixed-dimensional linear elasticity with relaxed symmetry"
+    event: "The FEniCS Conference"
+    location: "Luxembourg (LU)"
+    notes:
+      - "**Awarded best PhD presentation**"
+  - start: 2017-02-06
+    end: 2017-02-10
+    title: "Robust discretization of flow in fractured porous media"
+    event: "DD: International Conference on Domain Decomposition Methods"
+    location: "Longyearbyen (NO)"
+  - start: 2016-10-03
+    end: 2016-10-07
+    title: "Robust discretization of flow in fractured porous media"
+    event: "Advanced Numerical Methods: Recent Developments, Analysis and Applications"
+    location: "Paris (FR)"
+  - start: 2016-08-01
+    end: 2016-08-05
+    title: "Robust discretization of flow in fractured porous media"
+    event: "Gordon Research Conference on Flow & Transport in Permeable Media"
+    location: "Girona (ES)"
+    type: "Poster"
+  - start: 2016-06-14
+    end: 2016-06-17
+    title: "Robust discretization of flow in fractured porous media"
+    event: "The Mathematics of Finite Elements and Applications"
+    location: "London (UK)"
+  - start: 2015-09-09
+    end: 2015-09-11
+    title: "Robust discretization of flow in fractured porous media"
+    event: "X-DMS: eXtended Discretization MethodS"
+    location: "Ferrara (IT)"
+  - start: 2015-09-01
+    end: 2015-09-04
+    title: "Robust discretization of flow in fractured porous media"
+    event: "IMA Conference on Numerical Methods for Simulation"
+    location: "Oxford (UK)"
+  - start: 2015-06-29
+    end: 2015-07-02
+    title: "Robust discretization of flow in fractured porous media"
+    event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
+    location: "Stanford (US)"
+    type: "Poster"
+  - start: 2013-06-03
+    end: 2013-06-07
+    title: "Use of a surrogate model to optimize flow through a turbulent channel"
+    event: "ICWRER: International Conference on Water Resources and Environment Research"
+    location: "Koblenz (DE)"
+
+workshops:
+  - start: 2026-11-04
+    event: "Dresdner Mathematisches Seminar"
+    location: "Dresden (DE)"
+  - start: 2026-10-19
+    end: 2026-10-21
+    event: "PMG Student Trip"
+    location: "Essen (DE)"
+  - start: 2026-10-05
+    end: 2026-10-06
+    event: "MuPSI Workshop"
+    location: "Barcelona (ES)"
+  - start: 2026-06-03
+    end: 2026-06-05
+    event: "Mathematical Challenges in Brain Mechanics Final Conference"
+    location: "Oslo (NO)"
+  - start: 2026-05-04
+    end: 2026-05-08
+    event: "ESI: Workshop on Theory of Differential Complexes and Related Models"
+    location: "Vienna (AT)"
+    notes:
+      - "Part of the thematic programme *Differential complexes: theory, discretization, and applications*"
+  - start: 2025-10-30
+    event: "MuPSI Workshop"
+    location: "Delft (NL)"
+  - start: 2025-08-20
+    end: 2025-08-22
+    event: "Opening Conference for Mathematical Challenges in Brain Mechanics"
+    location: "Oslo (NO)"
+  - start: 2025-07-10
+    event: "MATHGEO: Workshop on Mathematical Geosciences"
+    location: "Nottingham (UK)"
+  - start: 2025-05-13
+    end: 2025-05-14
+    event: "Bergen Conference on Modelling and Simulation of Coupled Subsurface Dynamics"
+    location: "Bergen (NO)"
+  - start: 2025-05-12
+    event: "MuPSI Workshop"
+    location: "Bergen (NO)"
+  - start: 2024-09-18
+    end: 2024-09-19
+    event: "CSSR: Annual Meeting"
+    location: "Bergen (NO)"
+  - start: 2024-05-07
+    end: 2024-05-08
+    event: "CSSR: Partner Workshop"
+    location: "Bergen (NO)"
+  - start: 2023-07-05
+    end: 2023-07-07
+    event: "SuPreNum: Structure Preserving Numerical Methods"
+    location: "Lausanne (CH)"
+  - start: 2023-07-03
+    end: 2023-07-05
+    event: "INTRuSioN"
+    location: "Bari (IT)"
+    notes:
+      - "**Scientific organizing committee**"
+  - start: 2022-12-12
+    end: 2022-12-14
+    event: "POEMS: Polytopal Element Methods in Mathematics and Engineering"
+    location: "Milan (IT)"
+  - start: 2022-10-05
+    end: 2022-10-07
+    event: "Simula's Workshop on Computational Mechanics Models on Domains of Heterogeneous Dimensionality"
+    location: "Split (HR)"
+  - start: 2022-09-29
+    end: 2022-09-30
+    event: "GIMC SIMAI Young Workshop"
+    location: "Pavia (IT)"
+  - start: 2022-05-17
+    end: 2022-05-20
+    event: "FRAME 2020+2: Fractured Media: Numerical Methods for Fluid Flow and Mechanics"
+    location: "Turin (IT)"
+  - start: 2019-11-27
+    end: 2019-11-29
+    event: "Kalvåg Workshop: Analysis and Computation of Coupled Problems"
+    location: "Kalvåg (NO)"
+  - start: 2019-11-25
+    event: "Workshop on Flow in Live Tissue"
+    location: "Bergen (NO)"
+  - start: 2019-03-19
+    end: 2019-03-21
+    event: "SFB 1313 Status Seminar"
+    location: "Blaubeuren (DE)"
+  - start: 2018-12-12
+    end: 2018-12-14
+    event: "SimTech Status Seminar"
+    location: "Bad Boll (DE)"
+  - start: 2018-11-01
+    end: 2018-11-03
+    event: "Celebrating 75 Years of Mathematics of Computation"
+    location: "ICERM, Providence (US)"
+  - start: 2018-09-24
+    end: 2018-09-26
+    event: "SFB 1313 Doctoral Workshop"
+    location: "Hechingen (DE)"
+  - start: 2018-09-11
+    end: 2018-09-15
+    event: "LH² Group Excursion"
+    location: "Mont Terri (CH), Lausanne (CH), Grenoble (FR), Nice (FR), Milan (IT)"
+  - start: 2018-08-26
+    end: 2018-08-31
+    event: "Reactive Flows in Deformable, Complex Media"
+    location: "Oberwolfach (DE)"
+  - start: 2018-06-04
+    end: 2018-06-05
+    event: "Data Assimilation and Ice/Crack Dynamics Workshop"
+    location: "Edinburgh (UK)"
+  - start: 2018-05-22
+    end: 2018-05-25
+    event: "The Computational Mathematics Aspects of Porous Media, and Fluid Flow"
+    location: "Leiden (NL)"
+  - start: 2018-01-09
+    end: 2018-01-11
+    event: "Workshop on Solvers for Materials with High-Aspect-Ratio Inclusions"
+    location: "Finse (NO)"
+  - start: 2017-06-08
+    end: 2017-06-09
+    event: "Modeling and Benchmarking of Fractured Porous Media"
+    location: "Bergen (NO)"
+    notes:
+      - "**Local organizing committee** and moderator of panel discussion"
+  - start: 2017-05-29
+    end: 2017-05-30
+    event: "Qualitative and Numerical Aspects of Mathematical Modelling"
+    location: "Bergen (NO)"
+  - start: 2017-05-12
+    event: "NUPUS Day"
+    location: "Delft (NL)"
+  - start: 2016-03-07
+    end: 2016-03-09
+    event: "Biot Equations and a Posteriori Error Estimates"
+    location: "Voss (NO)"
+  - start: 2015-02-16
+    end: 2015-02-18
+    event: "Robust Discretizations for Elasticity and Poroelasticity"
+    location: "Finse (NO)"
+  - start: 2015-01-12
+    end: 2015-01-16
+    event: "NUPUS Student Tour"
+    location: "State College, Princeton, Medford, Cambridge (US)"

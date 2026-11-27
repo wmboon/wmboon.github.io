@@ -1,0 +1,44 @@
+---
+title: "Talks"
+permalink: /talks/
+---
+{% comment %}
+  Generated from _data/talks.yml: conference presentations and workshop participation,
+  grouped by year (newest first). Talks without a type are oral presentations; the type
+  (poster, keynote, plenary) is only shown when it is set.
+{% endcomment %}
+
+<h2 id="conferences">Presentations at international conferences ({{ site.data.talks.conferences.size }})</h2>
+{% assign years = site.data.talks.conferences | group_by_exp: "t", "t.start | date: '%Y'" %}
+{% for y in years %}
+<h4>{{ y.name }}</h4>
+<ul class="talks">
+  {%- for t in y.items %}
+  <li>
+    <span class="talks__dates">{% include talk-dates.html talk=t %}</span>
+    <div class="talks__body">
+    {% if t.title %}<span class="talks__title">{{ t.title }}</span><br>{% endif %}
+    <em>{{ t.event }}</em>, {{ t.location }}.{% if t.type %} <strong>{{ t.type }}</strong>.{% endif %}
+    {%- for n in t.notes %}<br>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endfor %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+{% endfor %}
+
+<h2 id="workshops">Workshop and seminar participation ({{ site.data.talks.workshops.size }})</h2>
+{% assign years = site.data.talks.workshops | group_by_exp: "t", "t.start | date: '%Y'" %}
+{% for y in years %}
+<h4>{{ y.name }}</h4>
+<ul class="talks">
+  {%- for t in y.items %}
+  <li>
+    <span class="talks__dates">{% include talk-dates.html talk=t %}</span>
+    <div class="talks__body">
+    <em>{{ t.event }}</em>, {{ t.location }}.
+    {%- for n in t.notes %}<br>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endfor %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>
+{% endfor %}
