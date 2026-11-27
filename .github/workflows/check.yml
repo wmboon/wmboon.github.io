@@ -1,0 +1,28 @@
+# Checks the website on every push: builds it with Jekyll and checks all internal
+# links and images. This does not deploy anything; GitHub Pages deploys as before.
+# If a check fails, GitHub sends an email and shows a red cross next to the commit.
+name: Check site
+
+on: push
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      # --strict_front_matter: fail on invalid front matter (e.g. YAML indentation errors)
+      - name: Build site
+        run: bundle exec jekyll build --strict_front_matter
+
+      # Internal links and images only: publisher websites often block automated
+      # requests, which would give false alarms for DOI links.
+      - name: Check links
+        run: |
+          gem install html-proofer -v "~> 5.0" --no-document
+          htmlproofer ./_site --disable-external --no-enforce-https
