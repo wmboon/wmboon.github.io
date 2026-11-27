@@ -9,17 +9,13 @@ tags:
 doi: 10.1007/978-3-319-93873-8_7
 arxiv: 1705.06876
 open_access: false
-related:
+related_papers:
   - slug: MDexteriorcalculus
     note: "the functional analysis of differential forms on mixed-dimensional geometries."
 ---
-
-{% include paper-links.html %}
 
 We survey the structure of mixed-dimensional partial differential equations, which arise when parts of the domain have extreme aspect ratios and are modeled as lower-dimensional manifolds. Examples are fractured and composite materials, wells, plant roots, and arteries and veins.
 
 **Contributions**
 - An introduction to mixed-dimensional problems arising from conservation laws, covering the mathematical modeling, differential geometry, and discretization.
 - Sub-manifolds are a single dimension lower than the full domain, and intersections lead to a hierarchy of successively lower-dimensional sub-manifolds.
-
-{% include related.html %}

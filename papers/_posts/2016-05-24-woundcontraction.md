@@ -8,12 +8,10 @@ tags:
     - wound healing
 doi: 10.1016/j.jbiomech.2015.11.058
 open_access: false
-related:
+related_papers:
   - slug: point_stresses
     note: "models the contractive effects of fibroblasts using point sources in an elastic medium."
 ---
-
-{% include paper-links.html %}
 
 We present a mathematical model for wound contraction, based on a cell-based formalism that takes fibroblasts, myofibroblasts, and the immune reaction into account.
 
@@ -21,5 +19,3 @@ We present a mathematical model for wound contraction, based on a cell-based for
 - Contraction of the wound is simulated using point forces on the cell boundary, and the model determines the orientation of collagen after restoration of the damage.
 - The model predicts that the amount of final contraction is larger if the migration velocity of the leukocytes is larger. Hence, it is important that the immune system functions well to prevent contractures.
 - This is one of the first cell-based model that connects the immune system to final contractions.
-
-{% include related.html %}

@@ -178,6 +178,7 @@ def slugify(title):
 
 def front_matter(meta):
     lines = ["---", f"title: {q(meta['title'])}", f"full_title: {q(meta['full_title'])}",
+             "header:", "  overlay_image:   # optional: /assets/images/papers/<image> (banner and card image; default card: pygeon.png)",
              f"excerpt: {q(meta['excerpt'])}", f"authors: {meta['authors']}"]
     if meta.get("journal"):
         lines.append(f"journal: {q(meta['journal'])}")
@@ -198,8 +199,6 @@ def front_matter(meta):
 def body(meta):
     abstract = meta.get("abstract") or "(no abstract found)"
     return f"""
-{{% include paper-links.html %}}
-
 <!-- TODO: write the summary. Abstract, for reference:
 {abstract}
 -->
@@ -208,8 +207,6 @@ TODO: lead paragraph.
 
 **Contributions**
 - TODO
-
-{{% include related.html %}}
 """
 
 

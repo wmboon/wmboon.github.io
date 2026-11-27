@@ -1,0 +1,30 @@
+{% comment %}
+  Override of the theme's tag-list.html: a tag that has its own page (a page in _pages
+  with layout "tag" and that tag as taxonomy) links to that page instead of /tags/.
+{% endcomment %}
+{% assign locale = include.locale | default: site.locale %}
+{% case site.tag_archive.type %}
+  {% when "liquid" %}
+    {% assign path_type = "#" %}
+  {% when "jekyll-archives" %}
+    {% assign path_type = nil %}
+{% endcase %}
+
+{% if site.tag_archive.path %}
+  {% assign tags_sorted = page.tags | sort_natural %}
+
+  <p class="page__taxonomy">
+    <strong><i class="fas fa-fw fa-tags" aria-hidden="true"></i> {{ site.data.ui-text[locale].tags_label | default: "Tags:" }} </strong>
+    <span itemprop="keywords">
+    {% for tag_word in tags_sorted %}
+      {%- assign tag_page = site.pages | where: "layout", "tag" | where: "taxonomy", tag_word | first -%}
+      {%- if tag_page -%}
+        {%- assign tag_url = tag_page.url | relative_url -%}
+      {%- else -%}
+        {%- assign tag_url = tag_word | slugify | prepend: path_type | prepend: site.tag_archive.path | relative_url -%}
+      {%- endif %}
+      <a href="{{ tag_url }}" class="page__taxonomy-item p-category" rel="tag">{{ tag_word }}</a>{% unless forloop.last %}<span class="sep">, </span>{% endunless %}
+    {% endfor %}
+    </span>
+  </p>
+{% endif %}

@@ -5,7 +5,7 @@ classes: wide
 ---
 
 {% assign preprint_posts = site.posts | where_exp:"post", "post.categories contains 'preprints'"%}
-<h2> Preprints ({{ preprint_posts.size }}) </h2>
+<h2 id="preprints"> Preprints ({{ preprint_posts.size }}) </h2>
 
 <ul style="list-style-type:square">
   {% for post in preprint_posts %}
@@ -21,7 +21,7 @@ classes: wide
 
 {% assign paper_posts = site.posts | where_exp:"post", "post.categories contains 'papers'"%}
 
-<h2> Journal articles ({{ paper_posts.size }}) </h2>
+<h2 id="papers"> Journal articles ({{ paper_posts.size }}) </h2>
 
 {% assign years = paper_posts
    | group_by_exp: "post", "post.date | date: '%Y'"
@@ -43,7 +43,7 @@ classes: wide
 
 
 {% assign proceeding_posts = site.posts | where_exp:"post", "post.categories contains 'proceedings'"%}
-<h2> Conference proceedings ({{ proceeding_posts.size }})</h2>
+<h2 id="proceedings"> Conference proceedings ({{ proceeding_posts.size }})</h2>
 {% assign years = proceeding_posts
    | group_by_exp: "post", "post.date | date: '%Y'"
 %}
@@ -62,7 +62,7 @@ classes: wide
   </ul>
 {% endfor %} 
 
-<h2> Theses </h2>
+<h2 id="theses"> Theses </h2>
 
 - Doctoral thesis. \
     [Conforming Discretizations of Mixed-Dimensional Partial Differential Equations](https://bora.uib.no/bora-xmlui/handle/1956/18159)\

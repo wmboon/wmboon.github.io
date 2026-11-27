@@ -2,7 +2,6 @@
 title: Elasticity with point sources
 full_title: "Analysis of linearized elasticity models with point sources in weighted Sobolev spaces: applications in tissue contraction"
 header: 
-  teaser: /assets/images/papers/point_stresses.png
   overlay_image: /assets/images/papers/point_stresses.png
 excerpt: "We model the contractive effects of fibroblasts on dermal tissue using point sources in an elastic medium."
 authors: W.M. Boon, F.J. Vermolen
@@ -11,12 +10,10 @@ tags:
     - wound healing
 doi: 10.1051/m2an/2023055
 open_access: true
-related:
+related_papers:
   - slug: woundcontraction
     note: "an earlier, cell-based model of wound contraction."
 ---
-
-{% include paper-links.html %}
 
 We model the contractive effects of fibroblasts on dermal tissue using point sources in an elastic medium.
 
@@ -24,7 +21,6 @@ We model the contractive effects of fibroblasts on dermal tissue using point sou
 - The equations are analyzed using weighted Sobolev spaces.
 - Two finite element methods are proposed.
 
-{% include related.html %}
 
 ### Corrigendum
 

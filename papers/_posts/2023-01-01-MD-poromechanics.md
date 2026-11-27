@@ -2,7 +2,6 @@
 title: Mixed-dimensional poromechanics
 full_title: "Mixed-dimensional poromechanical models of fractured porous media"
 header: 
-  teaser: /assets/images/papers/Biot_coupling.png
   overlay_image: /assets/images/papers/Biot_coupling.png
 excerpt: "We consider a poro-mechanics system in fractured media with frictional contact and show that the problem is well-posed."
 authors: W.M. Boon, J.M. Nordbotten
@@ -15,12 +14,10 @@ tags:
 doi: 10.1007/s00707-022-03378-1
 arxiv: 2112.05038
 open_access: true
-related:
+related_papers:
   - slug: MDexteriorcalculus
     note: "the mixed-dimensional exterior calculus used in this work."
 ---
-
-{% include paper-links.html %}
 
 We consider a poro-mechanics system in fractured media with frictional contact and show that the problem is well-posed.
 
@@ -29,5 +26,3 @@ We consider a poro-mechanics system in fractured media with frictional contact a
   * Finite strain theory
   * Mixed-dimensional exterior calculus
   * Evolutionary equations
-
-{% include related.html %}

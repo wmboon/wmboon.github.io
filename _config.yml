@@ -21,6 +21,7 @@ twitter_username: username
 github_username: wmboon
 locale: "en-US"
 url: "https://wmboon.github.io"
+teaser: "/assets/images/pygeon.png"  # default card image for posts without header.overlay_image
 minimal_mistakes_skin: dark
 search: true
 masthead_title: "Personal homepage"
@@ -128,6 +129,22 @@ defaults:
       show_date: true
       header:
         show_overlay_excerpt: false
+  # paper posts: buttons and related papers come from _layouts/paper.html
+  - scope:
+      path: "papers"
+      type: posts
+    values:
+      layout: paper
+  - scope:
+      path: "preprints"
+      type: posts
+    values:
+      layout: paper
+  - scope:
+      path: "proceedings"
+      type: posts
+    values:
+      layout: paper
   # _pages
   - scope:
       path: "_pages"

@@ -10,14 +10,12 @@ tags:
 doi: 10.1016/j.jcp.2022.111464
 arxiv: 2111.05653
 open_access: false
-related:
+related_papers:
   - slug: perturbedsaddlepoints
     note: "robust preconditioners for the total pressure formulation of Biot's equations."
   - slug: preconditioning-SD
     note: "robust preconditioners with fractional interface operators for Stokes-Darcy."
 ---
-
-{% include paper-links.html %}
 
 We consider the monolithic coupling between the free flow of a viscous fluid and a deformable porous medium, separated by an interface. We propose a finite element scheme for the five-field formulation of the coupled Stokes-Biot problem. The coupling is done without Lagrange multipliers.
 
@@ -25,5 +23,3 @@ We consider the monolithic coupling between the free flow of a viscous fluid and
 - Inf-sup conditions and stability that are robust in all material parameters.
 - Robust preconditioners using weighted operators in fractional Sobolev spaces at the interface.
 - Test cases including interfacial flow in the brain.
-
-{% include related.html %}

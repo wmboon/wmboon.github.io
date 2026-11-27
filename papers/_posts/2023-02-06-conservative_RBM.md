@@ -2,7 +2,6 @@
 title: Reduced Basis Methods with local mass conservation
 full_title: "A reduced basis method for Darcy flow systems that ensures local mass conservation by using exact discrete complexes"
 header: 
-  teaser: /assets/images/midirom_papers/case3_sol.png
   overlay_image: /assets/images/midirom_papers/case3_sol.png
 excerpt: "We propose a reduced basis method for Darcy flow that conserves mass locally, by writing the flux as a locally conservative particular solution plus the curl of a potential field."
 authors: W.M. Boon, A. Fumagalli
@@ -13,14 +12,12 @@ tags:
   - differential complexes
 doi: 10.1007/s10915-023-02119-3
 open_access: true
-related:
+related_papers:
   - slug: ConservativeML
     note: "the same splitting, with a neural network instead of a reduced basis method for the homogeneous part."
   - slug: MDexteriorcalculus
     note: "mixed-dimensional differential operators, including the curl."
 ---
-
-{% include paper-links.html %}
 
 The difference between two locally conservative flux fields is solenoidal and therefore given by the curl of a potential field. We use this to propose a three-step solution procedure:
   1. Given $f$, use a locally conservative scheme such as the TPFA finite volume method to find a $q_f$ that solves the mass balance equation: $\nabla \cdot q_f = f$.
@@ -35,5 +32,3 @@ The difference between two locally conservative flux fields is solenoidal and th
 $$\nabla \cdot q = \nabla \cdot q_f + \nabla \cdot (\nabla \times r) = \nabla \cdot q_f = f.$$
 - The original saddle point problem is reduced to three smaller, symmetric positive definite systems.
 - The procedure is valid for mixed-dimensional fracture flow by using the mixed-dimensional curl operator.
-
-{% include related.html %}

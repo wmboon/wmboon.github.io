@@ -9,12 +9,10 @@ tags:
     - Biot
 doi: 10.3997/2214-4609.202637080
 open_access: false
-related:
+related_papers:
   - slug: TPSA_OPM
     note: "couples TPSA to OPM Flow for Biot poroelasticity on corner-point grids."
 ---
-
-{% include paper-links.html %}
 
 We compare the TPSA finite volume method to the virtual element method, in the context of thermal fluid flow on corner-point grids. In applications such as cold CO2 injection or thermal effects in petroleum reservoirs, thermal fluid flow can induce significant stress and displacement effects, which require a coupled fluid and geomechanics simulator on complex reservoir grids.
 
@@ -24,5 +22,3 @@ We compare the TPSA finite volume method to the virtual element method, in the c
   * The two-point stress approximation (TPSA) finite volume method, which uses a minimal stencil and places degrees of freedom at the cell centers, so the coupling to finite volume reservoir simulators follows naturally.
 - Both geomechanics solvers are coupled to the open-source reservoir simulator OPM Flow, giving a uniform framework for reservoir simulation with and without mechanical effects.
 - Numerical experiments on injection scenarios with high temperature gradients, where thermal-induced geomechanical effects are predominant.
-
-{% include related.html %}

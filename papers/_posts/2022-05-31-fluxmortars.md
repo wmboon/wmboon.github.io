@@ -9,7 +9,7 @@ tags:
 doi: 10.1137/20M1361407
 arxiv: 2008.09372
 open_access: false
-related:
+related_papers:
   - slug: mortar_MPFA
     note: "extends the method to multipoint flux approximations."
   - slug: conservative_Stokes_Darcy
@@ -18,13 +18,9 @@ related:
     note: "a flux-mortar method for flow in fractured porous media."
 ---
 
-{% include paper-links.html %}
-
 We investigate a domain decomposition technique for mixed finite element methods on non-matching grids, in which the flux is chosen as the mortar variable.
 
 **Contributions**
 - Well-posedness and error analysis in an abstract setting, with the flux-mortar incorporated through a discrete extension operator.
 - A non-overlapping domain decomposition algorithm that reduces the problem to a positive definite interface problem.
 - Applications to Darcy flow, with the normal flux as mortar variable, and to Stokes flow, with the velocity as mortar variable.
-
-{% include related.html %}

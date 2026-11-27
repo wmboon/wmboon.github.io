@@ -9,8 +9,6 @@ arxiv: 2201.02425
 open_access: false
 ---
 
-{% include paper-links.html %}
-
 The primal-dual active set method can be seen as the limit of a sequence of penalty formulations. Using this perspective, we propose an adaptive penalty method (APM) that gradually becomes the active set method as the residual of the iterate decreases.
 
 **Contributions**

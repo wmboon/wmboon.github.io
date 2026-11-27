@@ -1,0 +1,12 @@
+---
+layout: single
+---
+{% comment %}
+  Layout for posts in papers/, preprints/ and proceedings/ (set in _config.yml defaults):
+  the "Published version"/"arXiv" buttons above the text, "Related papers" below it.
+{% endcomment %}
+{% include paper-links.html %}
+
+{{ content }}
+
+{% include related.html %}

@@ -1,0 +1,18 @@
+{%- comment -%}
+  One card in the "Related papers" grid (used by related.html), styled like the theme's
+  archive grid: teaser image, title, and a line of text (the note, or else the excerpt).
+{%- endcomment -%}
+{%- assign c = include.post -%}
+{%- assign teaser = c.header.teaser | default: c.header.overlay_image | default: site.teaser -%}
+{%- assign text = include.note | default: c.excerpt | markdownify | strip_html | strip | truncate: 160 -%}
+<div class="grid__item">
+  <article class="archive__item">
+    {%- if teaser %}
+    <div class="archive__item-teaser"><img src="{{ teaser | relative_url }}" alt=""></div>
+    {%- endif %}
+    <h2 class="archive__item-title no_toc"><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h2>
+    {%- if text != "" %}
+    <p class="archive__item-excerpt">{{ text | slice: 0 | upcase }}{{ text | slice: 1, 1000 }}</p>
+    {%- endif %}
+  </article>
+</div>

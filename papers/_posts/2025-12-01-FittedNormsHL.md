@@ -10,12 +10,10 @@ tags:
 doi: 10.21136/AM.2025.0185-25
 arxiv: 2507.23586
 open_access: true
-related:
+related_papers:
   - slug: perturbedsaddlepoints
     note: "robust preconditioners for perturbed saddle-point problems."
 ---
-
-{% include paper-links.html %}
 
 We consider the Hodge-Laplace problem in mixed form: Find $(u, p) \in H\Lambda^{k - 1} \times H \Lambda^k$ such that
 
@@ -47,5 +45,3 @@ $$
 $$
 
 - Numerical experiments in 2D and 3D confirm that the preconditioner is robust with respect to $h$ and $\alpha$. 
-
-{% include related.html %}

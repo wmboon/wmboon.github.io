@@ -2,7 +2,6 @@
 title: Multipoint stress MFEM for Cosserat
 full_title: "Multipoint stress mixed finite element methods for the linear Cosserat equations"
 header: 
-  teaser: /assets/images/papers/cosserat_sigma.jpeg
   overlay_image: /assets/images/papers/cosserat_sigma.jpeg
 excerpt: "We propose four multipoint stress mixed finite element methods for the linear Cosserat equations that are stable in the limit of linear elasticity."
 authors: W.M. Boon, A. Fumagalli, J.M. Nordbotten, I. Yotov
@@ -13,12 +12,10 @@ tags:
 doi: 10.1016/j.camwa.2026.08.017
 arxiv: 2511.06861
 open_access: true
-related:
+related_papers:
   - slug: MFEMCosserat
     note: "the mixed finite element methods that this work builds on."
 ---
-
-{% include paper-links.html %}
 
 We propose four multipoint stress mixed finite element methods for the linear Cosserat equations that are stable in the limit of linear elasticity.
 
@@ -27,5 +24,3 @@ We propose four multipoint stress mixed finite element methods for the linear Co
 - Linear convergence is proven for all methods using a priori error estimates.
 - For the methods based on $RT_1$ elements, we show quadratic convergence in some of the variables.
 - Numerical experiments in 2D and 3D confirm the theoretical findings and we even observe higher orders of convergence than expected.
-
-{% include related.html %}

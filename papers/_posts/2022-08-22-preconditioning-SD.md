@@ -10,14 +10,12 @@ tags:
 doi: 10.1137/21M1452974
 arxiv: 2110.07486
 open_access: false
-related:
+related_papers:
   - slug: StokesDarcy_nofrac
     note: "parameter-robust Stokes-Darcy preconditioners without fractional operators."
   - slug: preconditioning-Biot-Stokes
     note: "robust preconditioners with fractional interface operators for the Biot-Stokes coupling."
 ---
-
-{% include paper-links.html %}
 
 We construct mesh-independent and parameter-robust monolithic solvers for the coupled Stokes-Darcy problem with the Darcy equation in primal form.
 
@@ -25,5 +23,3 @@ We construct mesh-independent and parameter-robust monolithic solvers for the co
 - Three formulations, discretized with conforming and non-conforming finite element methods and finite volume methods.
 - Robust preconditioners for each case, derived in a unified theoretical framework and using operators in fractional Sobolev spaces.
 - Numerical experiments confirming parameter-robustness.
-
-{% include related.html %}

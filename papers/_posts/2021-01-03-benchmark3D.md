@@ -10,17 +10,13 @@ tags:
 doi: 10.1016/j.advwatres.2020.103759
 arxiv: 2002.07005
 open_access: false
-related:
+related_papers:
   - slug: benchmark2D
     note: "the 2D predecessor."
 ---
-
-{% include paper-links.html %}
 
 We present four benchmark cases for single-phase flow in three-dimensional fractured porous media, designed to test how well numerical methods handle the geometric complexities common in fracture networks.
 
 **Contributions**
 - Results from 17 numerical methods, collected through an open call for participation.
 - The underlying mathematical model, an overview of the participating methods, and their performance on the benchmark cases.
-
-{% include related.html %}

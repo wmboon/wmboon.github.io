@@ -10,12 +10,10 @@ tags:
 doi: 10.1016/j.advwatres.2017.10.036
 arxiv: 1701.01496
 open_access: false
-related:
+related_papers:
   - slug: benchmark3D
     note: "the 3D follow-up."
 ---
-
-{% include paper-links.html %}
 
 We present several test cases intended as benchmarks for numerical schemes for single-phase flow in fractured porous media, and use them to compare a number of solution strategies.
 
@@ -24,5 +22,3 @@ We present several test cases intended as benchmarks for numerical schemes for s
 - A comparison of vertex and cell-centered finite volume methods, a non-conforming embedded discrete fracture model, primal and dual extended finite element formulations, and a mortar discrete fracture model.
 - For each method: the number of unknowns, the approximation errors in the matrix and the fractures, and the sparsity and condition number of the linear system.
 - All data and meshes are publicly available for further comparisons.
-
-{% include related.html %}

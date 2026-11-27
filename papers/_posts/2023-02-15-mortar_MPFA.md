@@ -10,12 +10,10 @@ tags:
 doi: 10.1016/j.cma.2022.115870
 arxiv: 2211.16897
 open_access: false
-related:
+related_papers:
   - slug: fluxmortars
     note: "the general method that this work builds on."
 ---
-
-{% include paper-links.html %}
 
 We develop the flux-mortar mixed finite element method for Darcy flow, using the multipoint flux approximation (MPFA) on each subdomain. The normal flux on the subdomain interfaces is the mortar variable, which weakly imposes continuity of pressure.
 
@@ -24,5 +22,3 @@ We develop the flux-mortar mixed finite element method for Darcy flow, using the
 - Well-posedness and error analysis, by rewriting the method as a mixed finite element method with a quadrature rule.
 - A non-overlapping domain decomposition algorithm that reduces the system to an interface problem for the flux-mortar, with an efficient interface preconditioner.
 - Numerical experiments on general grids, including flow in complex porous media.
-
-{% include related.html %}

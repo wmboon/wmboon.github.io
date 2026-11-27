@@ -11,14 +11,12 @@ tags:
 doi: 10.1137/19M1292618
 arxiv: 1910.04704
 open_access: false
-related:
+related_papers:
   - slug: MDexteriorcalculus
     note: "the analysis of differential forms on mixed-dimensional geometries."
   - slug: AuxPrecond_VEM
     note: "Hiptmair-Xu auxiliary space preconditioners for virtual elements on polyhedral grids."
 ---
-
-{% include paper-links.html %}
 
 We introduce nodal auxiliary space preconditioners for discretizations of mixed-dimensional partial differential equations.
 
@@ -26,5 +24,3 @@ We introduce nodal auxiliary space preconditioners for discretizations of mixed-
 - A generalization of the regular decomposition to the mixed-dimensional setting, first in the continuous case and then, using conforming mixed finite element spaces, in terms of nodal Lagrange elements.
 - Nodal preconditioners analogous to the auxiliary space preconditioners of Hiptmair and Xu (2007).
 - Numerical experiments showing their performance for flow in fractured porous media.
-
-{% include related.html %}

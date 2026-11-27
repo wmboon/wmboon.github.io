@@ -10,14 +10,12 @@ tags:
 doi: 10.1051/m2an/2020035
 arxiv: 2209.13421
 open_access: false
-related:
+related_papers:
   - slug: fluxmortars
     note: "the normal flux as mortar variable in a general domain decomposition setting."
   - slug: mortar_Stokes_Darcy
     note: "a Stokes-Darcy coupling through an interface flux variable, using MAC and Raviart-Thomas."
 ---
-
-{% include paper-links.html %}
 
 We consider coupled Stokes-Darcy flow in which the coupling is enforced by introducing a single interface variable representing the normal flux. The problem is reduced to an interface problem in terms of this flux, which we solve iteratively such that mass is conserved at each iteration.
 
@@ -25,5 +23,3 @@ We consider coupled Stokes-Darcy flow in which the coupling is enforced by intro
 - Well-posedness of the reduced interface problem in appropriately weighted norms.
 - A preconditioner based on these weighted norms, making the iterative scheme robust with respect to material and discretization parameters.
 - Applicable to a wide range of locally conservative discretizations, illustrated with mixed finite element methods.
-
-{% include related.html %}
