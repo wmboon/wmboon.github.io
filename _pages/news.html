@@ -1,0 +1,18 @@
+---
+title: "News"
+permalink: /news/
+layout: archive
+---
+{% comment %}
+  Lists all posts in updates/ except the PyGeoN releases, which have their own page.
+{% endcomment %}
+<p>News about my research and career: new positions and projects, prizes, presentations, and interviews.
+Releases of PyGeoN are listed on the <a href="{{ '/pygeon/' | relative_url }}">PyGeoN page</a>.</p>
+
+<div class="entries-list">
+{%- for post in site.categories.updates -%}
+  {%- unless post.tags contains "PyGeoN" -%}
+    {% include archive-single.html type="list" %}
+  {%- endunless -%}
+{%- endfor -%}
+</div>

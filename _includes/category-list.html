@@ -1,6 +1,7 @@
 {% comment %}
   Override of the theme's category-list.html: papers, preprints and proceedings link to
-  their section of the publication list, and updates to the News page.
+  their section of the publication list, and updates to the News page (PyGeoN releases
+  to the PyGeoN page).
 {% endcomment %}
 {% assign locale = include.locale | default: site.locale %}
 {% case site.category_archive.type %}
@@ -21,7 +22,11 @@
         {%- when "papers", "preprints", "proceedings" -%}
           {%- assign category_url = "/papers/#" | append: category_word | relative_url -%}
         {%- when "updates" -%}
-          {%- assign category_url = "/news/" | relative_url -%}
+          {%- if page.tags contains "PyGeoN" -%}
+            {%- assign category_url = "/pygeon/" | relative_url -%}
+          {%- else -%}
+            {%- assign category_url = "/news/" | relative_url -%}
+          {%- endif -%}
         {%- else -%}
           {%- assign category_url = category_word | slugify | prepend: path_type | prepend: site.category_archive.path | relative_url -%}
       {%- endcase %}

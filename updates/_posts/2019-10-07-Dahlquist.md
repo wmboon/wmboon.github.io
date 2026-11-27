@@ -1,6 +1,5 @@
 ---
 title: "Dahlquist fellowship at KTH"
-tag: news
 ---
 
 For the next two years, I will work as the Dahlquist Fellow at the Numerical Analysis division of the KTH Royal Institute of Technology.

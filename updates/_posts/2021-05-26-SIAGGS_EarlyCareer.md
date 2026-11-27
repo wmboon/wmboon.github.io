@@ -1,6 +1,5 @@
 ---
 title: "SIAM Activity Group on Geosciences Early Career Prize 2021"
-tag: news
 last_modified_at: 2021-09-29
 ---
 
