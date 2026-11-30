@@ -1,0 +1,16 @@
+{%- comment -%}
+  Links from a talk to its paper pages: "Paper", or "Paper 1 · Paper 2" for several.
+  Usage: {% include talk-papers.html talk=t %}. A slug that matches no post becomes a
+  broken link, which the GitHub check reports.
+{%- endcomment -%}
+{%- assign n = include.talk.papers.size -%}
+{%- if n > 0 %}
+<span class="talks__papers">
+  {%- for s in include.talk.papers -%}
+    {%- assign q = site.posts | where: "slug", s | first -%}
+    {%- if q %}{% assign url = q.url | relative_url %}{% else %}{% assign url = "/related-post-not-found/" | append: s | append: "/" %}{% endif -%}
+    {%- unless forloop.first %} · {% endunless -%}
+    <a href="{{ url }}">Paper{% if n > 1 %} {{ forloop.index }}{% endif %}</a>
+  {%- endfor -%}
+</span>
+{%- endif -%}

@@ -2,12 +2,13 @@
 # Newest first. Fields: start (YYYY-MM-DD), end (optional; omit for a one-day event),
 # title (optional, talk title), event, location ("City (CC)", ISO country code), type (optional; omit for an oral
 # presentation, otherwise e.g. Poster presentation, Keynote presentation, Plenary lecture), inline_note (optional, short note after the location),
-# notes (optional list; **bold** and *italic* allowed). Year and date text are generated.
+# papers (optional list of paper slugs, shown as links), notes (optional list; **bold** and *italic* allowed). Year and date text are generated.
 
 conferences:
   - start: 2026-03-16
     end: 2026-03-20
     title: "Solvers for mixed finite element methods based on spanning trees"
+    papers: [Poincare]
     event: "GAMM Annual Meeting"
     location: "Stuttgart (DE)"
     type: "Keynote presentation"
@@ -16,11 +17,13 @@ conferences:
   - start: 2025-11-25
     end: 2025-11-26
     title: "Solvers for mixed finite element problems based on spanning trees"
+    papers: [Poincare]
     event: "Multiphysics and Mixed-Dimensional Modeling and Discretizations"
     location: "Oslo (NO)"
   - start: 2025-05-25
     end: 2025-05-28
     title: "Solvers for mixed finite element methods based on spanning trees"
+    papers: [Poincare]
     event: "COUPLED: International Conference on Computational Methods for Coupled Problems in Science and Engineering"
     location: "Villasimius (IT)"
     notes:
@@ -28,17 +31,20 @@ conferences:
   - start: 2024-06-03
     end: 2024-06-07
     title: "Solution techniques for poroelasticity that preserve linear and angular momentum"
+    papers: [ML_elasticity]
     event: "ECCOMAS: European Congress on Computational Methods in Applied Sciences and Engineering"
     location: "Lisbon (PT)"
     type: "Keynote presentation"
   - start: 2024-01-15
     end: 2024-01-19
     title: "Nodal auxiliary space preconditioners for mixed virtual element methods"
+    papers: [AuxPrecond_VEM]
     event: "WONAPDE: Chilean Workshop on Numerical Analysis of Partial Differential Equations"
     location: "Concepción (CL)"
   - start: 2023-08-20
     end: 2023-08-25
     title: "Multipoint mixed finite elements for Stokes flow and Biot poroelasticity using rotation-based formulations"
+    papers: [mvfem_Stokes, mfem_Biot]
     event: "ICIAM: International Congress on Industrial and Applied Mathematics"
     location: "Tokyo (JP)"
     notes:
@@ -46,26 +52,31 @@ conferences:
   - start: 2023-06-19
     end: 2023-06-22
     title: "A domain decomposition method for the vorticity-velocity-pressure formulation of Stokes flow"
+    papers: [mvfem_Stokes]
     event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
     location: "Bergen (NO)"
   - start: 2023-06-04
     end: 2023-06-07
     title: "Ensuring local mass conservation in reduced order models by using exact discrete complexes"
+    papers: [conservative_RBM]
     event: "COUPLED: International Conference on Computational Methods for Coupled Problems in Science and Engineering"
     location: "Chania (GR)"
   - start: 2023-05-22
     end: 2023-05-25
     title: "Modeling contraction in linearly elastic tissue using point sources"
+    papers: [point_stresses]
     event: "InterPore: Annual Meeting of the International Society for Porous Media"
     location: "Edinburgh (UK)"
   - start: 2023-02-26
     end: 2023-03-03
     title: "A solution technique for Darcy flow in fractured porous media that ensures local mass conservation"
+    papers: [conservative_RBM, ConservativeML]
     event: "SIAM CSE: SIAM Conference on Computational Science and Engineering"
     location: "Amsterdam (NL)"
   - start: 2022-06-19
     end: 2022-06-23
     title: "Forming a well-posed model for poroelasticity in the presence of fractures"
+    papers: [MD-poromechanics]
     event: "CMWR: Computational Methods in Water Resources"
     location: "Gdansk (PL)"
     notes:
@@ -73,11 +84,13 @@ conferences:
   - start: 2022-06-06
     end: 2022-06-09
     title: "A solution technique for Darcy flow systems ensuring local mass conservation"
+    papers: [conservative_RBM, ConservativeML]
     event: "ECCOMAS: European Congress on Computational Methods in Applied Sciences and Engineering"
     location: "Oslo (NO)"
   - start: 2021-07-07
     end: 2021-07-09
     title: "Modelling and analysis of poroelasticity in fractured media"
+    papers: [MD-poromechanics]
     event: "ECCOMAS: Young Investigators Conference"
     location: "Online"
     notes:
@@ -85,43 +98,51 @@ conferences:
   - start: 2021-06-21
     end: 2021-06-24
     title: "Mixed-dimensional modeling of fractured media: from functional analysis to stable discretization methods"
+    papers: [MDexteriorcalculus]
     event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
     location: "Online"
     type: "Plenary lecture"
   - start: 2021-06-14
     end: 2021-06-16
     title: "Robust preconditioners for perturbed saddle-point problems: application to the four-field Biot equations"
+    papers: [perturbedsaddlepoints]
     event: "COUPLED: International Conference on Computational Methods for Coupled Problems in Science and Engineering"
     location: "Online"
   - start: 2021-01-11
     end: 2021-01-15
     title: "Modelling and analysis of poroelasticity in fractured media"
+    papers: [MD-poromechanics]
     event: "WCCM: World Congress on Computational Mechanics"
     location: "Online"
   - start: 2020-12-07
     end: 2020-12-12
     title: "Robust preconditioners for perturbed saddle-point problems: the four-field Biot equations"
+    papers: [perturbedsaddlepoints]
     event: "DD: International Conference on Domain Decomposition Methods"
     location: "Online"
   - start: 2020-06-15
     end: 2020-06-19
     title: "The flux-mortar method: ensuring mass conservation at each iteration"
+    papers: [fluxmortars]
     event: "FVCA: Finite Volumes for Complex Applications"
     location: "Online"
     type: "Poster"
   - start: 2019-09-30
     end: 2019-10-04
     title: "Mixed-dimensional functional analysis: discretizations and solvers"
+    papers: [MDexteriorcalculus]
     event: "ENUMATH: European Conference on Numerical Mathematics and Advanced Applications"
     location: "Egmond aan Zee (NL)"
   - start: 2019-05-06
     end: 2019-05-10
     title: "Auxiliary space preconditioners for mixed-dimensional H(div) problems"
+    papers: [MD_aux_precond]
     event: "InterPore: Annual Meeting of the International Society for Porous Media"
     location: "Valencia (ES)"
   - start: 2019-03-11
     end: 2019-03-14
     title: "Stable mixed finite elements for linear elasticity with thin inclusions"
+    papers: [elasticity-inclusions]
     event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
     location: "Houston (US)"
     notes:
@@ -156,6 +177,7 @@ conferences:
   - start: 2017-06-19
     end: 2017-06-21
     title: "Conservative discretization of mixed-dimensional, linear elasticity"
+    papers: [elasticity-inclusions]
     event: "X-DMS: eXtended Discretization MethodS"
     location: "Umeå (SE)"
     notes:
@@ -163,43 +185,51 @@ conferences:
   - start: 2017-06-12
     end: 2017-06-14
     title: "Mixed-dimensional linear elasticity with relaxed symmetry"
+    papers: [elasticity-inclusions]
     event: "FEniCS Conference"
     location: "Luxembourg (LU)"
     inline_note: "**Awarded best PhD presentation**"
   - start: 2017-02-06
     end: 2017-02-10
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "DD: International Conference on Domain Decomposition Methods"
     location: "Longyearbyen (NO)"
   - start: 2016-10-03
     end: 2016-10-07
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "Advanced Numerical Methods: Recent Developments, Analysis and Applications"
     location: "Paris (FR)"
   - start: 2016-08-01
     end: 2016-08-05
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "GRC: Gordon Research Conference on Flow and Transport in Permeable Media"
     location: "Girona (ES)"
     type: "Poster"
   - start: 2016-06-14
     end: 2016-06-17
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "The Mathematics of Finite Elements and Applications"
     location: "London (UK)"
   - start: 2015-09-09
     end: 2015-09-11
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "X-DMS: eXtended Discretization MethodS"
     location: "Ferrara (IT)"
   - start: 2015-09-01
     end: 2015-09-04
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "IMA Conference on Numerical Methods for Simulation"
     location: "Oxford (UK)"
   - start: 2015-06-29
     end: 2015-07-02
     title: "Robust discretization of flow in fractured porous media"
+    papers: [robust-discretization]
     event: "SIAM GS: SIAM Conference on Mathematical and Computational Issues in the Geosciences"
     location: "Stanford (US)"
     type: "Poster"

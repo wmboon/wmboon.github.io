@@ -20,6 +20,7 @@ permalink: /talks/
     {% if t.title %}<span class="talks__title">{{ t.title }}</span><br>{% endif %}
     <em>{{ t.event }}</em>, {{ t.location }}.{% if t.type %} <strong>{{ t.type }}</strong>.{% endif %}{% if t.inline_note %} {{ t.inline_note | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endif %}
     {%- for n in t.notes %}<br>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endfor %}
+    {%- include talk-papers.html talk=t %}
     </div>
   </li>
   {%- endfor %}
@@ -37,6 +38,7 @@ permalink: /talks/
     <div class="talks__body">
     <em>{{ t.event }}</em>, {{ t.location }}.{% if t.inline_note %} {{ t.inline_note | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endif %}
     {%- for n in t.notes %}<br>{{ n | markdownify | remove: "<p>" | remove: "</p>" | strip }}.{% endfor %}
+    {%- include talk-papers.html talk=t %}
     </div>
   </li>
   {%- endfor %}
