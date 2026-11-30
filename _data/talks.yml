@@ -261,6 +261,9 @@ workshops:
     location: "Vienna (AT)"
     notes:
       - "Part of the thematic programme *Differential complexes: theory, discretization, and applications*"
+  - start: 2026-04-20
+    event: "GAMM Student Chapter"
+    location: "Essen (DE)"
   - start: 2025-10-30
     event: "MuPSI Workshop"
     location: "Delft (NL)"
