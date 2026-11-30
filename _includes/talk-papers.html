@@ -4,7 +4,7 @@
   broken link, which the GitHub check reports.
 {%- endcomment -%}
 {%- assign n = include.talk.papers.size -%}
-{%- if n > 0 %}
+{%- if n > 0 -%}
 <span class="talks__papers">
   {%- for s in include.talk.papers -%}
     {%- assign q = site.posts | where: "slug", s | first -%}

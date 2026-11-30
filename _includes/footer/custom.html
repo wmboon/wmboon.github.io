@@ -1,0 +1,15 @@
+{%- comment -%}
+  The theme's hook for extra footer content (included on every page).
+  MathJax 3 renders $...$ and $$...$$ (also \(...\) and \[...\]) in paper summaries.
+  The configuration must come before the MathJax script.
+{%- endcomment -%}
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    }
+  };
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
